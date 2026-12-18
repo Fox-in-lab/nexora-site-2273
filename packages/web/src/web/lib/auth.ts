@@ -10,4 +10,4 @@ export const authClient=createAuthClient({
   fetchOptions:{auth:{type:'Bearer',token:()=>sessionStorage.getItem('nexora-session')??''}},
   plugins:import.meta.env.VITE_APPLICATION_ID?[managedAuthClient({applicationId:import.meta.env.VITE_APPLICATION_ID,issuer:import.meta.env.VITE_RUNABLE_AUTH_ISSUER})]:[],
 });
-export function sessionHeaders(){const token=(authClient as any).managedAuth?.getToken?.() || sessionStorage.getItem('nexora-session');return token?{Authorization:`Bearer ${token}`}:{ };}
+export function sessionHeaders(){const token=(import.meta.env.VITE_APPLICATION_ID?(authClient as any).managedAuth.getToken():'') || sessionStorage.getItem('nexora-session');return token?{Authorization:`Bearer ${token}`}:{ };}

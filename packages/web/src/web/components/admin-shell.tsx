@@ -149,7 +149,7 @@ function AdminLogin() {
             <ArrowUpRight size={16} />
           </button>
         </form>
-        {(authClient as any).managedAuth && <button
+        {import.meta.env.VITE_APPLICATION_ID && <button
           className="bo-secondary"
           disabled={loading}
           onClick={async () => {
