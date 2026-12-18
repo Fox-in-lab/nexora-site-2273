@@ -4,7 +4,7 @@ import { ContactDialog } from '../components/contact-dialog';
 import { Sculpture } from '../components/sculpture';
 import { FutureScene } from '../components/future-scene';
 import { NoraParticles } from '../components/nora-particles';
-import { ImageParticles } from '../components/image-particles';
+import { BlueprintPhotos } from '../components/blueprint-photos';
 const VILLAGE = [
   { src: '/aldeia/guia.jpg', label: 'Casa da Guia · Fox Village' },
   { src: '/aldeia/piscina.jpg', label: 'The pool and the village' },
@@ -78,7 +78,7 @@ export default function Home() {
           <p>Around them, the tools change every month. We follow that pace on purpose, and we bring it to every project we build.</p>
           <div className="evolve-nora"><figure><img src="/nora/nora-loop-poster.webp" alt="Nora, first version" loading="lazy" /><figcaption>Nora · v1</figcaption></figure><span aria-hidden="true">→</span><figure><img src="/nora/nora-natural.jpg" alt="Nora, current version" loading="lazy" /><figcaption>Nora · today</figcaption></figure></div>
         </div>
-        <ImageParticles shots={VILLAGE} />
+        <BlueprintPhotos shots={VILLAGE} />
       </section>}
       <section className="studio container" id="studio">
         <div className="studio-top"><span className="eyebrow">03 / {copy.studio.label}</span><span className="small-label">PURPOSE BEFORE CODE.</span></div>
