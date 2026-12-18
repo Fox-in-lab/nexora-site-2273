@@ -10,8 +10,7 @@
 <meta property="og:title" content="O que fazemos · Nexora">
 <meta property="og:description" content="O cliente pergunta. O seu negócio responde. Assistentes de IA no site e no WhatsApp.">
 <meta property="og:image" content="https://nexora-labs.tech/pt/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&family=Lora:ital,wght@1,400..600&display=swap">
+<link rel="stylesheet" href="/pt/nexora-theme.css?v=1">
 <style>
 :root{--k:#060709;--k2:#0d1013;--k3:#151a1e;--l:#262d33;--c:#f3f2ee;--s:#aeb5ba;--lima:#bdf069;--ciano:#53dce9;--areia:#e7dfcb}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -117,15 +116,104 @@ footer a{text-decoration:none}footer a:hover{color:var(--c)}
 .final{padding:36px}.final img.nora{display:none}
 section{padding:80px 0}
 }
+/* Afinação ao estilo da página inicial */
+body{font-family:Poppins,system-ui,sans-serif;font-size:15px;line-height:1.7;font-weight:400}
+.grid-bg{display:none}
+.glow{opacity:.12;filter:blur(140px)}
+.it{font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:-.01em}
+.lima,.it.lima{color:var(--tx)}
+h1{font-weight:400;font-size:clamp(44px,6.2vw,96px);line-height:.98;letter-spacing:-.035em}
+h1 .it{display:block;margin-top:.08em;line-height:1.02}
+h2{font-weight:400;font-size:clamp(32px,4.2vw,56px);line-height:1.08;letter-spacing:-.025em}
+h3{font-weight:400;font-size:22px;letter-spacing:-.015em;line-height:1.3}
+.lead{color:#C9CACD;font-size:15px;line-height:1.75;max-width:460px}
+.eyebrow{font-size:11px;font-weight:400;letter-spacing:.22em;color:var(--mu)}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--li)}
+section{padding:clamp(80px,11vw,140px) 0}
+.wrap{width:auto;max-width:1300px;padding:0 var(--pad)}
+main{padding-top:88px}
+.hero{min-height:calc(100svh - 88px);padding:60px var(--pad) 90px;align-items:center}
+.btn{background:var(--tx);color:var(--bg)!important;font-weight:500;font-size:13.5px;padding:15px 26px;gap:26px;box-shadow:none}
+.btn:hover{transform:translateY(-2px);box-shadow:none}
+.btn.ghost{background:transparent;color:var(--tx)!important;border:1px solid #3a3c40}
+.btn.ghost:hover{background:var(--tx);color:var(--bg)!important}
+/* conversa */
+.chat{border-radius:0;background:linear-gradient(160deg,#0d1012,#0a0c0e 60%,#0e1214);border:1px solid var(--ln);box-shadow:none;padding:26px}
+.chat-top{border-color:var(--ln)}
+.chat-top b{font-weight:500;font-size:14px}.chat-top small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.chat-top img{border-color:#3a3c40}
+.dot{box-shadow:none;width:6px;height:6px}
+.m{font-size:14px;border-radius:14px}
+.m.c{background:transparent;color:var(--tx);border:1px solid rgba(83,220,233,.55)}
+.m.a{background:#121519;border-color:var(--ln)}
+.m.a small{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
+.m.n{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cy);border-color:rgba(83,220,233,.35)}
+/* blocos */
+.card{border-radius:0;background:transparent;border:1px solid var(--ln);backdrop-filter:none}
+.card p{color:#C9CACD;font-size:14px;line-height:1.75}
+.k{font-size:10.5px;font-weight:400;letter-spacing:.22em;color:var(--mu)}
+.flow{gap:0;grid-template-columns:repeat(3,1fr)}.flow .card{border-right:0}.flow .card:last-child{border-right:1px solid var(--ln)}
+.flow .arrow{display:none}
+.offers{gap:0;border-top:1px solid var(--ln)}
+.offer,.offer.o1,.offer.o2,.offer.o3{border-radius:0;background:transparent;color:var(--tx);border:0;border-bottom:1px solid var(--ln);border-right:1px solid var(--ln);padding:40px 34px}
+.offer:first-child{border-left:1px solid var(--ln)}
+.offer:hover{transform:none;background:linear-gradient(180deg,rgba(83,220,233,.04),transparent)}
+.offer h3{font-size:30px;font-weight:400}
+.offer ul{font-size:14px;color:#C9CACD;gap:10px}
+.offer li:before{height:1px;width:10px;top:.85em;background:var(--mu)}
+.pill{font-size:9.5px;font-weight:400;letter-spacing:.18em;border:1px solid var(--ln);background:transparent!important;color:var(--li);padding:4px 11px}
+.o3 .pill{color:var(--mu)}
+.who{font-size:12.5px;color:var(--mu);opacity:1}
+.note{font-size:13px;color:var(--mu)}
+.note a{color:var(--tx);border-bottom:1px solid #4a4c50;text-decoration:none}
+.loop{gap:0;border-top:1px solid var(--ln);border-left:1px solid var(--ln)}
+.loop .card{border:0;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:34px}
+.loop .card:before{content:"0" counter(n) " /";font-size:11px;font-weight:400;color:var(--mu);letter-spacing:.12em}
+.loop .card h3{font-size:22px}
+.loop .hl{box-shadow:none;background:linear-gradient(180deg,rgba(189,240,105,.035),transparent)}
+.loop .hl:before{color:var(--li)}
+.tags span{font-size:12.5px;background:transparent;color:#C9CACD;border-color:#2e3034}
+.photo,.photo figcaption{border-radius:0}
+.photo figcaption{font-size:9.5px;font-weight:400;letter-spacing:.2em;background:rgba(6,7,9,.7)}
+.steps{gap:24px}
+.step{border-top:1px solid var(--ln);padding-top:20px;position:relative}
+.step:before{content:"";position:absolute;top:-1px;left:0;width:28px;height:1px;background:var(--li)}
+.step b{font-size:11px;font-weight:400;color:var(--mu);letter-spacing:.12em}
+.step b:after{content:" /"}
+.step h3{font-size:18px}
+.step p{font-size:13.5px;color:#C9CACD}
+.split{gap:0}.split .card{padding:40px}.split .card+.card{border-left:0}
+.split ul{font-size:14.5px;color:#C9CACD}
+.split .yes li:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--li);margin-right:14px;vertical-align:middle}
+.split .no li:before{color:var(--mu)}
+.final{border-radius:0;background:linear-gradient(120deg,#0d1012,#0a0c0e 60%,#0e1214);border:1px solid var(--ln);padding:clamp(36px,6vw,80px)}
+.final img.nora{filter:saturate(.85)}
+.contact{font-size:14px;gap:14px}
+.contact a{display:inline-flex;align-self:flex-start;border-bottom:1px solid #4a4c50;padding-bottom:6px}
+.contact a:hover{color:var(--cy)}
+.small{font-size:12px;color:var(--mu);line-height:1.7}
+@media (max-width:980px){
+ .flow{grid-template-columns:1fr}.flow .card{border-right:1px solid var(--ln);border-bottom:0}.flow .card:last-child{border-bottom:1px solid var(--ln)}
+ .offer:first-child{border-left:0}.offer,.offer.o1,.offer.o2,.offer.o3{border-left:1px solid var(--ln)}
+ .split .card+.card{border-left:1px solid var(--ln);border-top:0}
+ .hero{min-height:0;padding-top:40px}
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
 <div class="grid-bg" aria-hidden="true"></div>
-<header><div class="wrap nav">
-<a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/apresentacao/logo.svg" alt="Nexora"></a>
-<nav aria-label="Navegação principal"><a href="#o-que-fazemos">O que fazemos</a><a href="#como-funciona">Como funciona</a><a href="#passos">Passos</a><a class="btn sm" href="#contacto">Análise gratuita</a></nav>
-</div></header>
+<header id="hdr">
+ <div class="hwrap">
+  <a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/apresentacao/logo.svg" alt="Nexora" width="146" height="20"></a>
+  <nav class="main" aria-label="Navegação principal">
+   <a href="/pt/">Início</a><a href="#o-que-fazemos">O que fazemos</a><a href="#como-funciona">Como funciona</a><a href="#passos">Passos</a>
+   <a class="hpill" href="#contacto">Análise gratuita <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+ </div>
+ <div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="#o-que-fazemos">O que fazemos</a><a href="#como-funciona">Como funciona</a><a href="#passos">Passos</a><a href="#contacto">Análise gratuita</a></div>
+</header>
 
 <main id="conteudo">
 <div class="glow" style="width:620px;height:620px;background:var(--ciano);right:-200px;top:-140px" aria-hidden="true"></div>
@@ -224,10 +312,18 @@ section{padding:80px 0}
 </section>
 </main>
 
-<footer><div class="wrap">
-<a href="/pt/"><img src="/pt/apresentacao/logo.svg" alt="Nexora" style="height:18px;display:block"></a>
-<nav aria-label="Ligações de rodapé"><a href="/pt/">Início</a><a href="/pt/informacao-legal">Informação legal</a><a href="/pt/privacidade">Privacidade</a><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener">Livro de Reclamações</a></nav>
-</div></footer>
+<footer class="nx-foot">
+ <div class="fwrap">
+ <div class="ft">
+  <div><a href="/pt/"><img src="/pt/apresentacao/logo.svg" alt="Nexora" width="131" height="18"></a><p style="color:var(--mu)">Pensamento independente.<br>Tecnologia ligada.</p></div>
+  <div><h4>Nexora</h4><ul><li><a href="/pt/#estudio">O estúdio</a></li><li><a href="/pt/#capacidades">O que construímos</a></li><li><a href="/pt/#nora">A Nora</a></li><li><a href="/pt/#contacto">Contacto</a></li></ul></div>
+  <div><h4>Soluções</h4><ul><li><a href="/pt/solucoes/">Assistentes de IA</a></li><li><a href="/pt/alojamento-local/">Alojamento local</a></li><li><a href="/pt/escritorio/">Escritório no telemóvel</a></li><li><a href="/pt/visita-virtual/">Visita virtual</a></li></ul></div>
+  <div><h4>Informação</h4><ul><li><a href="/pt/informacao-legal">Informação legal</a></li><li><a href="/pt/privacidade">Privacidade</a></li><li><a href="https://www.livroreclamacoes.pt/Inicio/" rel="noopener">Livro de Reclamações</a></li><li><a href="/" hreflang="en" lang="en">English</a></li></ul></div>
+ </div>
+ <div class="fb"><span>© 2026 Nexora</span><a href="#">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
 
 <script>
 (function(){
@@ -239,6 +335,7 @@ if(reduce){ms.forEach(function(m){m.classList.add('on')});return}
 ms.forEach(function(m,i){setTimeout(function(){m.classList.add('on')},500+i*1100)});
 })();
 </script>
+<script src="/pt/nexora-theme.js?v=1"></script>
 </body>
 </html>
 
