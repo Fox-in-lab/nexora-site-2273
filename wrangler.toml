@@ -1,0 +1,10 @@
+# Cloudflare Pages (project nexora-labs). Bindings and runtime flags live here.
+name = "nexora-labs"
+pages_build_output_dir = "packages/web/dist"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nexora"
+database_id = "9d1ca794-7a82-4b54-b919-d1608ec45930"
