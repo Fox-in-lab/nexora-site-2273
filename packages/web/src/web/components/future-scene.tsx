@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 
 /* Ensaio «design de futuro»: o X da Nexora feito de dois feixes de luz (lima e ciano),
    rochas a flutuar à volta, poeira no ar, câmara que segue o rato e mergulha com o scroll. */
-export function FutureScene() {
+export function FutureScene({ soft = false }: { soft?: boolean }) {
   const host = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let dead = false, stop = () => {};
@@ -40,7 +40,7 @@ export function FutureScene() {
       const mats: THREE.ShaderMaterial[] = [];
       for (const [c, a] of [[LIME, Math.PI / 4], [CYAN, -Math.PI / 4]] as const) {
         for (const [h, w, k] of [[0.04, 6, 1.7], [0.5, 9, 0.32], [2, 14, 0.07]]) {
-          const m = beamMat(c, w, k);
+          const m = beamMat(c, w, soft ? k * 0.6 : k);
           mats.push(m);
           const p = new THREE.Mesh(new THREE.PlaneGeometry(26, h), m);
           p.rotation.z = a;
@@ -142,7 +142,7 @@ export function FutureScene() {
           r.m.position.set(ox + Math.cos(a) * r.r, oy + r.y + Math.sin(t * 0.4 + r.a * 3) * 0.12 + Math.sin(a) * r.r * 0.55, r.z + Math.sin(a) * 1.2);
           r.m.rotation.x += r.spin.x * 0.008; r.m.rotation.y += r.spin.y * 0.008; r.m.rotation.z += r.spin.z * 0.008;
         }
-        gl.domElement.style.opacity = String(Math.max(0.28, 1 - Math.max(0, sy - 0.55) * 1.1));
+        gl.domElement.style.opacity = String(soft ? Math.max(0.22, 0.55 - sy * 0.25) : Math.max(0.28, 1 - Math.max(0, sy - 0.55) * 1.1));
         gl.render(sc, cam);
       };
       raf = requestAnimationFrame(frame);
@@ -153,6 +153,6 @@ export function FutureScene() {
       };
     })();
     return () => { dead = true; stop(); };
-  }, []);
+  }, [soft]);
   return <div ref={host} className="future-scene" aria-hidden="true" />;
 }
