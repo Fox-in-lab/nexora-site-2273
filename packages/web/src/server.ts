@@ -1,3 +1,4 @@
+import "./api/database/libsql";
 import app from "./api";
 import { servePortugueseSite } from "./portuguese-site";
 

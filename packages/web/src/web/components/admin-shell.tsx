@@ -149,14 +149,14 @@ function AdminLogin() {
             <ArrowUpRight size={16} />
           </button>
         </form>
-        <button
+        {(authClient as any).managedAuth && <button
           className="bo-secondary"
           disabled={loading}
           onClick={async () => {
             setLoading(true);
             setError("");
             try {
-              const result = await authClient.managedAuth.signIn({ provider: "google" });
+              const result = await (authClient as any).managedAuth.signIn({ provider: "google" });
               if (result.error)
                 setError("Não foi possível entrar com Google. Usa a palavra-passe.");
             } catch {
@@ -167,7 +167,7 @@ function AdminLogin() {
           }}
         >
           Entrar com Google
-        </button>
+        </button>}
         {error && (
           <p className="bo-error" role="alert">
             {error}

@@ -8,6 +8,6 @@ export function captureSession({response}:{response:Response}) {
 export const authClient=createAuthClient({
   baseURL:window.location.origin,basePath:'/api/auth',
   fetchOptions:{auth:{type:'Bearer',token:()=>sessionStorage.getItem('nexora-session')??''}},
-  plugins:[managedAuthClient({applicationId:import.meta.env.VITE_APPLICATION_ID,issuer:import.meta.env.VITE_RUNABLE_AUTH_ISSUER})],
+  plugins:import.meta.env.VITE_APPLICATION_ID?[managedAuthClient({applicationId:import.meta.env.VITE_APPLICATION_ID,issuer:import.meta.env.VITE_RUNABLE_AUTH_ISSUER})]:[],
 });
-export function sessionHeaders(){const token=authClient.managedAuth.getToken() || sessionStorage.getItem('nexora-session');return token?{Authorization:`Bearer ${token}`}:{ };}
+export function sessionHeaders(){const token=(authClient as any).managedAuth?.getToken?.() || sessionStorage.getItem('nexora-session');return token?{Authorization:`Bearer ${token}`}:{ };}
