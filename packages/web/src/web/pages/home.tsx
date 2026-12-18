@@ -2,6 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUpRight, ArrowRight, Menu, X } from 'lucide-react';
 import { ContactDialog } from '../components/contact-dialog';
 import { Sculpture } from '../components/sculpture';
+import { FutureScene } from '../components/future-scene';
+import { NoraParticles } from '../components/nora-particles';
+const FUTURE = typeof location !== 'undefined' && /[?&]futuro\b/.test(location.search);
 import { NoraPortrait } from '../components/nora-portrait';
 import { NexoraMark } from '../components/nexora-mark';
 import { BrandEntrance, shouldShowEntrance } from '../components/brand-entrance';
@@ -35,9 +38,10 @@ export default function Home() {
       <div className="langs"><a href="/pt/" hrefLang="pt-PT" lang="pt-PT" aria-label="Português"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="12" height="20" fill="#046A38"/><rect x="12" width="18" height="20" fill="#DA291C"/><circle cx="12" cy="10" r="4.4" fill="none" stroke="#FFE900" strokeWidth="1.4"/><path d="M10 7.6h4v3.6a2 2 0 0 1-4 0z" fill="#fff" stroke="#DA291C" strokeWidth=".9"/></svg></a><a href="/" hrefLang="en" lang="en" aria-label="English" aria-current="page"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uke"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30M60 0L0 30" stroke="#fff" strokeWidth="6"/><path d="M0 0l60 30M60 0L0 30" clipPath="url(#uke)" stroke="#C8102E" strokeWidth="4"/><path d="M30 0v30M0 15h60" stroke="#fff" strokeWidth="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" strokeWidth="6"/></svg></a></div>
       <button className="mobile-menu icon-button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
     </header>
-    <main id="main" tabIndex={-1}>
+    {FUTURE && <FutureScene />}
+    <main id="main" tabIndex={-1} className={FUTURE ? 'is-future' : undefined}>
       <section className="hero">
-        <Sculpture />
+        {FUTURE ? null : <Sculpture />}
         <div className="hero-inner container">
           <span className="eyebrow hero-label"><span className="signal-dot" />{copy.hero.label}</span>
           <div className="hero-main">
@@ -56,7 +60,7 @@ export default function Home() {
       </section>
 
       <section className="nora-section container" id="nora">
-        <NoraPortrait />
+        {FUTURE ? <NoraParticles caption="Hello. I’m Nora, an AI. I observe humans." /> : <NoraPortrait />}
         <div className="nora-copy"><span className="eyebrow">02 / {copy.nora.label}</span><h2><em>{copy.nora.serif}</em><br />{copy.nora.title}</h2><p className="lead">{copy.nora.description}</p><p>{copy.nora.detail}</p><blockquote>{copy.nora.quote}</blockquote><button onClick={openContact} className="text-link">{copy.nora.cta}<ArrowUpRight size={18} /></button></div>
       </section>
 

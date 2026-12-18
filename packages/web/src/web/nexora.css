@@ -9,3 +9,9 @@
 main{overflow:clip}.email-status{display:block}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 .langs{display:flex;gap:8px;align-items:center;margin-left:22px}.langs a{display:block;width:24px;height:16px;border-radius:3px;overflow:hidden;opacity:.45;transition:opacity .2s}.langs a[aria-current]{opacity:1}.langs a:hover,.langs a:focus-visible{opacity:1}.langs svg{display:block;width:100%;height:100%}@media(max-width:760px){.langs{margin-left:auto;margin-right:10px}}
+
+/* ensaio «design de futuro» (?futuro) */
+.future-scene{position:fixed;inset:0;z-index:0;pointer-events:none}.future-scene canvas{display:block;width:100%;height:100%;transition:opacity .2s}
+.is-future{position:relative;z-index:1}.is-future .hero{min-height:100svh}.is-future .hero-title{text-shadow:0 0 40px rgba(6,7,9,.6)}.is-future .hero-copy p{color:#c9ccd0}
+.is-future section:not(.hero){background:linear-gradient(180deg,rgba(6,7,9,0),rgba(6,7,9,.55) 12%,rgba(6,7,9,.55) 88%,rgba(6,7,9,0))}
+.nora-particles{position:relative;aspect-ratio:3/4;min-width:0;cursor:crosshair}.nora-particles canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.nora-sub{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:12px;letter-spacing:.06em;color:#d7f6f8;margin:0;pointer-events:none;min-height:1.6em}.nora-sub span{color:#53dce9;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
