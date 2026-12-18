@@ -4,6 +4,14 @@ import { ContactDialog } from '../components/contact-dialog';
 import { Sculpture } from '../components/sculpture';
 import { FutureScene } from '../components/future-scene';
 import { NoraParticles } from '../components/nora-particles';
+import { ImageParticles } from '../components/image-particles';
+const VILLAGE = [
+  { src: '/aldeia/guia.jpg', label: 'Casa da Guia · Fox Village' },
+  { src: '/aldeia/piscina.jpg', label: 'The pool and the village' },
+  { src: '/aldeia/beiras.jpg', label: 'Casa das Beiras · granite paths' },
+  { src: '/aldeia/altar.jpg', label: 'Casa do Altar · stone courtyard' },
+  { src: '/aldeia/domingos.jpg', label: 'Casa S. Domingos' },
+];
 const FUTURE = typeof location !== 'undefined' && /[?&]futuro\b/.test(location.search);
 import { NoraPortrait } from '../components/nora-portrait';
 import { NexoraMark } from '../components/nexora-mark';
@@ -64,6 +72,14 @@ export default function Home() {
         <div className="nora-copy"><span className="eyebrow">02 / {copy.nora.label}</span><h2><em>{copy.nora.serif}</em><br />{copy.nora.title}</h2><p className="lead">{copy.nora.description}</p><p>{copy.nora.detail}</p><blockquote>{copy.nora.quote}</blockquote><button onClick={openContact} className="text-link">{copy.nora.cta}<ArrowUpRight size={18} /></button></div>
       </section>
 
+      {FUTURE && <section className="evolve-section container" id="evolve">
+        <div className="evolve-copy"><span className="eyebrow">NOW / EVOLVING, CONSTANTLY</span><h2><em>The village stays.</em><br />The technology moves.</h2>
+          <p className="lead">Fox Village, four stone houses in Portugal’s Serra do Caramulo and run by the same founder, is where we try everything first. The granite, the paths and the houses stay true to how they began.</p>
+          <p>Around them, the tools change every month. We follow that pace on purpose, and we bring it to every project we build.</p>
+          <div className="evolve-nora"><figure><img src="/nora/nora-loop-poster.webp" alt="Nora, first version" loading="lazy" /><figcaption>Nora · v1</figcaption></figure><span aria-hidden="true">→</span><figure><img src="/nora/nora-natural.jpg" alt="Nora, current version" loading="lazy" /><figcaption>Nora · today</figcaption></figure></div>
+        </div>
+        <ImageParticles shots={VILLAGE} />
+      </section>}
       <section className="studio container" id="studio">
         <div className="studio-top"><span className="eyebrow">03 / {copy.studio.label}</span><span className="small-label">PURPOSE BEFORE CODE.</span></div>
         <div className="studio-panel"><div className="connection-art" aria-hidden="true"><i /><i /><i /><i /><span /></div><h2><em>{copy.studio.serif}</em><br />{copy.studio.title}</h2><div className="studio-description"><p>{copy.studio.description}</p><p>{copy.studio.detail}</p></div></div>
