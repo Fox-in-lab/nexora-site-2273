@@ -15,6 +15,7 @@ function App() {
         <Route path="/" component={Index} />
         <Route path="/assinatura" component={EmailSignature}/>
         <Route path="/backoffice" component={AdminDashboard}/>
+        <Route path="/admin" component={AdminDashboard}/>
         <Route path="/backoffice/new" component={AdminQuote}/>
         <Route path="/backoffice/settings" component={AdminSettings}/>
         <Route path="/backoffice/quotes/:id" component={AdminQuote}/>

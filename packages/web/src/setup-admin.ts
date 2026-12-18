@@ -21,5 +21,5 @@ export async function setupAdmin(request: Request, env: Record<string, unknown>)
   const ctx = await auth.$context;
   const created = await ctx.internalAdapter.createUser({ email: adminEmail, name: "Nexora", emailVerified: true });
   await ctx.internalAdapter.linkAccount({ userId: created.id, providerId: "credential", accountId: created.id, password: await ctx.password.hash(password) });
-  return page(`<div><h1>Conta criada ✓</h1><p>Já podes entrar no backoffice em <a style="color:#53DCE9" href="/admin">/admin</a>.</p></div>`);
+  return page(`<div><h1>Conta criada ✓</h1><p>Já podes entrar no backoffice em <a style="color:#53DCE9" href="/backoffice">/backoffice</a>.</p></div>`);
 }
