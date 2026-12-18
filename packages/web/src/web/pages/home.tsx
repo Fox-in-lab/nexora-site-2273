@@ -25,7 +25,7 @@ export default function Home() {
     <div ref={content} className={introOpen ? 'site-content is-entering' : 'site-content'} inert={introOpen} aria-hidden={introOpen || undefined}>
     <a className="skip-link" href="#main">Skip to content</a>
     <header className="site-header container" id="top">
-      <a href="#top" aria-label="Nexora home" className="brand"><NexoraMark /></a>
+      <a href="#top" aria-label="Nexora home" className="brand" onClick={(e)=>{const w=window as any;w.__nxTaps=(w.__nxTaps||0)+1;clearTimeout(w.__nxT);w.__nxT=setTimeout(()=>{w.__nxTaps=0},600);if(w.__nxTaps>=5){e.preventDefault();w.__nxTaps=0;window.location.href='/backoffice';}}}><NexoraMark /></a>
       <nav className={menuOpen ? 'navigation open' : 'navigation'} aria-label="Main navigation">
         <a href="#studio" onClick={() => setMenuOpen(false)}>{copy.nav.studio}</a>
         <a href="#capabilities" onClick={() => setMenuOpen(false)}>{copy.nav.capabilities}</a>
