@@ -1,0 +1,19 @@
+.signature-workspace{max-width:1040px;margin:auto;padding:36px 48px 80px;font-family:Poppins,Arial,sans-serif}
+.signature-workspace>header{display:flex;justify-content:space-between;align-items:center;margin-bottom:68px}.signature-workspace>header a{width:153px}.signature-workspace>header>span{font-size:9px;letter-spacing:2px;color:#8d9a9e}
+.signature-workspace h1{font-size:48px;font-weight:400;line-height:1.15;letter-spacing:-1.5px;margin:20px 0}.signature-workspace h1 em{font-size:1.3em}.signature-workspace main>p{font-size:12px;max-width:540px}
+.signature-preview{background:#fff;padding:34px;margin:35px 0 24px;min-height:160px;overflow:auto;max-width:640px}.signature-preview table{margin:0}.signature-preview img{display:block}
+.signature-actions{display:flex;gap:10px;flex-wrap:wrap}.signature-actions button,.signature-actions a{border:1px solid #344045;background:#101416;padding:11px 16px;font-size:11px}.signature-actions button:first-child{background:#53dce9;color:#060709;border-color:#53dce9}.signature-actions a{display:inline-block}
+.signature-workspace .signature-status{min-height:24px;margin-top:16px;color:#bdf069}.signature-help{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}.signature-help section{border-top:1px solid #25272a;padding-top:22px}.signature-help h2{font-size:18px;letter-spacing:-.3px;margin-bottom:16px}.signature-help p{font-size:12px;line-height:1.9}.signature-help p+p{margin-top:14px}.signature-help pre{white-space:pre-wrap;font-family:Arial,sans-serif;font-size:13px;line-height:1.8;color:#c5cccf}
+@media(max-width:650px){.signature-workspace{padding:25px 24px 50px}.signature-workspace>header{margin-bottom:45px}.signature-workspace>header>span{font-size:7px;letter-spacing:1px}.signature-workspace h1{font-size:33px}.signature-preview{padding:16px}.signature-preview{overflow-x:auto}.signature-preview>div{min-width:480px}.signature-help{grid-template-columns:1fr}.signature-actions{flex-direction:column}.signature-actions a{text-align:center}}.signature-artwork-source{position:absolute;left:-10000px;top:0;width:600px;pointer-events:none}
+.signature-artwork{width:600px;height:220px;background:#060709;position:relative;isolation:isolate;overflow:hidden;font-family:Poppins,sans-serif;color:#f3f2ee}
+.signature-artwork .sculpture{position:absolute;top:-143px;left:55px;width:820px;height:540px;opacity:.75;z-index:-1}
+.signature-artwork .ribbon-top{animation:none}
+.signature-artwork-logo{position:absolute;top:23px;left:28px;width:117px}
+.signature-artwork-label{position:absolute;top:69px;left:29px;font-size:5.5px;letter-spacing:1.45px;display:flex;align-items:center;gap:7px;color:#b8bfc0}
+.signature-artwork-label>span{width:3px;height:3px;border-radius:50%;background:#bdf069;box-shadow:0 0 6px #bdf06950}
+.signature-artwork-title{position:absolute;left:26px;top:91px;line-height:.9;letter-spacing:-1.6px}
+.signature-artwork-title em{display:block;font-size:57px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;letter-spacing:-1px}
+.signature-artwork-title>span{display:block;font-size:43px;letter-spacing:-1.6px;margin-top:4px}
+.signature-artwork-foot{position:absolute;left:29px;right:28px;bottom:19px;display:flex;align-items:center;justify-content:space-between;font-size:7px;color:#939da1}
+.signature-artwork-foot>span:last-child{font-size:5px;letter-spacing:1.4px}
+.signature-preview{max-width:680px;padding:20px}.signature-preview>div{width:600px}

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexora | Building what comes next</title>
+<meta name="description" content="A Nexora é um estúdio internacional de desenvolvimento de plataformas, aplicações e SaaS. Em Portugal, cria assistentes de inteligência artificial para pequenos negócios e alojamento local. Conheça a Nora, o rosto da Nexora.">
+<link rel="canonical" href="https://nexora-labs.tech/pt/">
+<link rel="alternate" hreflang="pt-PT" href="https://nexora-labs.tech/pt/">
+<link rel="alternate" hreflang="en" href="https://nexora-labs.tech/">
+<link rel="alternate" hreflang="x-default" href="https://nexora-labs.tech/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#060709">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Nexora">
+<meta property="og:title" content="Nexora | Building what comes next">
+<meta property="og:description" content="Estúdio internacional de plataformas, aplicações e SaaS. Assistentes de IA para pequenos negócios em Portugal.">
+<meta property="og:url" content="https://nexora-labs.tech/pt/">
+<meta property="og:image" content="https://nexora-labs.tech/images/nexora-social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/poppins-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/fonts/cormorant-italic.ttf" as="font" type="font/ttf" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://nexora-labs.tech/#org","name":"Nexora","url":"https://nexora-labs.tech/","logo":"https://nexora-labs.tech/pt/apresentacao/logo.svg","email":"mail@nexora-labs.tech","slogan":"Independent thinking. Connected technology.","areaServed":["PT","Worldwide"],"knowsLanguage":["pt-PT","en"]},
+ {"@type":"WebSite","@id":"https://nexora-labs.tech/pt/#site","url":"https://nexora-labs.tech/pt/","name":"Nexora","inLanguage":"pt-PT","publisher":{"@id":"https://nexora-labs.tech/#org"}},
+ {"@type":"ItemList","name":"Soluções Nexora em Portugal","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Assistentes de IA no site e no WhatsApp","url":"https://nexora-labs.tech/pt/solucoes/"},
+  {"@type":"ListItem","position":2,"name":"Alojamento local e turismo rural","url":"https://nexora-labs.tech/pt/alojamento-local/"},
+  {"@type":"ListItem","position":3,"name":"Escritório no telemóvel","url":"https://nexora-labs.tech/pt/escritorio/"},
+  {"@type":"ListItem","position":4,"name":"Visita virtual","url":"https://nexora-labs.tech/pt/visita-virtual/"}]}
+]}
+</script>
+<style>
+@font-face{font-family:"Poppins";src:url(/fonts/poppins-regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(/fonts/poppins-medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(/fonts/cormorant-italic.ttf) format("truetype");font-style:italic;font-weight:400;font-display:swap}
+:root{--bg:#060709;--tx:#F3F2EE;--mu:#A2A4AA;--ln:#25272A;--cy:#53DCE9;--li:#BDF069;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font-family:Poppins,system-ui,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+em,.serif{font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:400}
+.wrap{max-width:1300px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--tx);color:var(--bg);padding:8px 14px;border-radius:99px;z-index:99}.skip:focus{left:12px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mu)}
+.eyebrow.cy{color:var(--cy)}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--li);margin-right:12px;vertical-align:middle}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(6,7,9,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--ln)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:88px}
+.hd img{height:20px;width:auto;display:block}
+nav.main{display:flex;align-items:center;gap:30px;font-size:13px}
+nav.main a{color:var(--tx);opacity:.85;transition:opacity .2s}nav.main a:hover{opacity:1}
+.pill{display:inline-flex;align-items:center;gap:22px;border:1px solid #3a3c40;border-radius:99px;padding:12px 20px;font-size:13px;transition:background .2s,color .2s}
+.pill:hover{background:var(--tx);color:var(--bg)}
+.burger{display:none;background:none;border:0;color:var(--tx);width:44px;height:44px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;margin:6px 10px;border-radius:2px}
+.drawer{display:none}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:130px 0 60px;overflow:hidden}
+.ribbon{position:absolute;inset:0;pointer-events:none;opacity:.95}
+.ribbon svg{position:absolute;right:-8%;top:6%;width:85%;height:90%}
+.ribbon path{animation:drift 14s ease-in-out infinite alternate;transform-origin:center}
+@keyframes drift{from{transform:rotate(-2deg) translateY(0)}to{transform:rotate(2deg) translateY(-12px)}}
+.hero .wrap{position:relative;width:100%}
+.hgrid{display:grid;grid-template-columns:1.7fr .7fr;align-items:end;gap:40px;margin-top:50px}
+h1{font-weight:400;line-height:.95;letter-spacing:-.035em}
+h1 em{display:block;font-size:clamp(50px,7.6vw,118px);letter-spacing:-.02em;line-height:1.02;white-space:nowrap}
+h1 span{display:block;font-size:clamp(46px,7vw,108px);white-space:nowrap}
+.hero p.lead{color:#C9CACD;font-size:15px;max-width:300px;line-height:1.75}
+.under{display:inline-flex;gap:46px;align-items:center;font-size:13px;margin-top:22px;padding-bottom:14px;border-bottom:1px solid #4a4c50}
+.hfoot{display:flex;justify-content:space-between;align-items:center;margin-top:clamp(70px,12vh,150px);font-size:12px;color:var(--mu)}
+.star{color:var(--cy);font-size:20px;margin-left:24px;vertical-align:middle}
+/* sections */
+section{position:relative}
+.sec{padding:clamp(80px,12vw,150px) 0}
+.shead{display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;gap:30px;margin-bottom:clamp(40px,6vw,80px)}
+h2{font-weight:400;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.025em}
+h2 em{font-size:1.1em}
+.side{color:#C9CACD;font-size:13px;line-height:1.7}
+.rows{border-top:1px solid var(--ln)}
+.row{display:grid;grid-template-columns:80px 1.5fr 1fr 40px;gap:20px;align-items:start;padding:36px 0;border-bottom:1px solid var(--ln);transition:background .3s}
+a.row:hover{background:linear-gradient(90deg,transparent,rgba(83,220,233,.05),transparent)}
+.row .n{font-size:11px;color:var(--mu);padding-top:10px}
+.row h3{font-weight:400;font-size:clamp(24px,2.6vw,32px);letter-spacing:-.02em;line-height:1.2}
+.row .tags{font-size:9.5px;letter-spacing:.2em;color:var(--mu);margin-top:10px;text-transform:uppercase}
+.row p{color:#C9CACD;font-size:14px;line-height:1.7;max-width:300px}
+.arrow{width:18px;height:18px;margin-top:8px;color:var(--mu);transition:transform .3s,color .3s}
+a.row:hover .arrow{transform:translate(3px,-3px);color:var(--cy)}
+.badge{display:inline-block;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--ln);border-radius:99px;padding:3px 10px;margin-left:12px;vertical-align:middle;color:var(--li)}
+.proof{margin-top:34px;font-size:13px;color:var(--mu)}
+.proof a{color:var(--tx);border-bottom:1px solid #4a4c50}
+/* nora */
+.nora{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,100px);align-items:center}
+.frame{position:relative;border:1px solid var(--ln);aspect-ratio:3/4;overflow:hidden;background:#000}
+.frame video,.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.frame .cap{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-between;font-size:9.5px;letter-spacing:.18em;color:#d8d9db}
+.play{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.35);color:#fff;cursor:pointer;display:grid;place-items:center}
+.nora h2{margin:28px 0 30px}
+.nora p.big{font-size:16px;line-height:1.7;margin-bottom:22px}
+.nora p.sm{color:var(--mu);font-size:13.5px;line-height:1.8}
+blockquote{margin:34px 0;padding-left:18px;border-left:1px solid #4a4c50;font-family:Cormorant,Georgia,serif;font-style:italic;font-size:22px;color:#C9CACD}
+/* mindset */
+.mbar{display:flex;justify-content:space-between;margin-bottom:28px}
+.mbox{border:1px solid var(--ln);background:linear-gradient(120deg,#0d1012,#0a0c0e 60%,#0e1214);display:grid;grid-template-columns:auto 1fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center;padding:clamp(30px,5vw,64px) clamp(24px,4vw,46px)}
+.rings{display:grid;grid-template-columns:repeat(2,46px);gap:8px;position:relative}
+.rings i{width:46px;height:46px;border-radius:50%;border:1px solid #9a9ca0}
+.rings i:nth-child(2){border-color:var(--cy)}.rings i:nth-child(3){border-color:#7d8a48}
+.rings b{position:absolute;left:47px;top:47px;width:5px;height:5px;border-radius:50%;background:var(--cy);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(83,220,233,0)}0%{box-shadow:0 0 0 0 rgba(83,220,233,.6)}}
+.mbox h2{font-size:clamp(30px,3.1vw,44px)}
+.mbox p{color:#C9CACD;font-size:13.5px;line-height:1.75}.mbox p+p{margin-top:16px}
+.mfoot{display:flex;justify-content:space-between;margin-top:26px}
+/* contact */
+.contact{text-align:center;padding:clamp(110px,14vw,200px) 0;overflow:hidden}
+.orbit{position:absolute;left:50%;top:50%;width:min(680px,150vw);aspect-ratio:1.18;transform:translate(-50%,-50%) rotate(-28deg);border:1px solid #23262a;border-radius:50%;pointer-events:none}
+.orbit.two{width:min(480px,110vw);aspect-ratio:1;transform:translate(-50%,-50%);border-color:#202326}
+.orbit.two::after{content:"";position:absolute;width:6px;height:6px;border-radius:50%;background:var(--cy);top:12%;right:17%;box-shadow:0 0 12px var(--cy)}
+.contact .in{position:relative}
+.contact h2{font-size:clamp(38px,4.6vw,60px);margin:30px 0 22px}
+.contact h2 em{display:block}
+.contact p{color:#C9CACD;font-size:14px}
+.cta{display:inline-flex;align-items:center;gap:26px;background:var(--tx);color:var(--bg);border-radius:99px;padding:15px 26px;font-size:13.5px;margin-top:32px;font-weight:500;transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.links{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:24px;font-size:13px;color:#C9CACD}
+.links a:hover{color:var(--tx)}
+.note{max-width:520px;margin:30px auto 0;font-size:12px!important;color:var(--mu)!important;line-height:1.7}
+/* footer */
+footer .wrap>div:first-child{border-top:1px solid var(--ln)}
+.ft{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:30px;padding:46px 0 30px;font-size:12.5px}
+.ft h4{font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mu);margin-bottom:14px}
+.ft li{list-style:none;margin:8px 0}.ft li a{color:#C9CACD}.ft li a:hover{color:var(--tx)}
+.ft img{height:18px;margin-bottom:16px}
+.fb{display:flex;justify-content:space-between;padding:20px 0 34px;border-top:1px solid var(--ln);font-size:11.5px;color:var(--mu)}
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:980px){
+ nav.main{display:none}.burger{display:block}
+ .drawer{position:fixed;inset:76px 0 auto 0;background:rgba(6,7,9,.97);border-bottom:1px solid var(--ln);padding:16px var(--pad) 26px;flex-direction:column;gap:4px;z-index:39}
+ .drawer.open{display:flex}.drawer a{padding:12px 0;border-bottom:1px solid var(--ln);font-size:15px}
+ .hd{height:76px}
+ .hgrid{grid-template-columns:1fr}h1 em,h1 span{white-space:normal}.hero p.lead{max-width:440px}
+ .ribbon svg{width:150%;right:-60%;top:4%;opacity:.7}
+ .shead{grid-template-columns:1fr}.row{grid-template-columns:36px 1fr 24px}.row p{grid-column:2/3}.row .arrow{grid-row:1;grid-column:3}
+ .nora{grid-template-columns:1fr}.frame{max-width:520px}
+ .mbox{grid-template-columns:1fr}.mbar,.mfoot{flex-wrap:wrap;gap:10px}
+ .ft{grid-template-columns:1fr 1fr}.fb{flex-direction:column;gap:8px}
+}
+</style>
+</head>
+<body id="topo">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header id="hdr">
+ <div class="wrap hd">
+  <a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/apresentacao/logo.svg" alt="Nexora" width="146" height="20"></a>
+  <nav class="main" aria-label="Navegação principal">
+   <a href="#estudio">O estúdio</a>
+   <a href="#capacidades">O que construímos</a>
+   <a href="#solucoes">Soluções</a>
+   <a href="#nora">A Nora</a>
+   <a href="/" hreflang="en" lang="en">English</a>
+   <a class="pill" href="#contacto">Vamos conversar <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+ </div>
+ <div class="drawer" id="drawer">
+  <a href="#estudio">O estúdio</a><a href="#capacidades">O que construímos</a><a href="#solucoes">Soluções</a><a href="#nora">A Nora</a><a href="#contacto">Vamos conversar</a><a href="/" hreflang="en" lang="en">English</a>
+ </div>
+</header>
+
+<main id="conteudo">
+ <section class="hero" aria-label="Apresentação">
+  <div class="ribbon" aria-hidden="true">
+   <svg viewBox="0 0 900 800" preserveAspectRatio="xMidYMid slice">
+    <defs>
+     <linearGradient id="g1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#53DCE9" stop-opacity="0"/><stop offset=".35" stop-color="#3b6f74"/><stop offset=".6" stop-color="#cfe9ea"/><stop offset=".8" stop-color="#2f5a5e"/><stop offset="1" stop-color="#53DCE9" stop-opacity=".1"/></linearGradient>
+     <linearGradient id="g2" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1c2b2d"/><stop offset=".5" stop-color="#8fb9bd"/><stop offset="1" stop-color="#1a2224" stop-opacity="0"/></linearGradient>
+     <filter id="bl"><feGaussianBlur stdDeviation="1.2"/></filter>
+    </defs>
+    <path d="M40 790 C 260 420, 620 260, 900 230" fill="none" stroke="url(#g1)" stroke-width="22" stroke-linecap="round" filter="url(#bl)"/>
+    <path d="M40 790 C 260 420, 620 260, 900 230" fill="none" stroke="#e9fbfc" stroke-opacity=".25" stroke-width="2"/>
+    <path d="M330 0 C 230 120, 300 290, 520 330 C 700 360, 790 300, 720 470 C 660 620, 520 700, 420 790" fill="none" stroke="url(#g2)" stroke-width="18" stroke-linecap="round" filter="url(#bl)"/>
+    <path d="M330 0 C 230 120, 300 290, 520 330 C 700 360, 790 300, 720 470 C 660 620, 520 700, 420 790" fill="none" stroke="#d9f4f6" stroke-opacity=".18" stroke-width="1.5"/>
+   </svg>
+  </div>
+  <div class="wrap">
+   <p class="eyebrow"><span class="dot"></span>Pensamento independente. Tecnologia ligada.</p>
+   <div class="hgrid">
+    <h1 lang="en"><em>building what</em><span>comes next.</span></h1>
+    <div>
+     <p class="lead">Transformamos ideias ambiciosas em plataformas, aplicações e SaaS. Feitas com propósito. Pensadas para as pessoas. Prontas para um mundo sem fronteiras.</p>
+     <a class="under" href="#capacidades">Explorar o nosso mundo <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5"/></svg></a>
+    </div>
+   </div>
+   <div class="hfoot"><span>Uma plataforma para criar plataformas.</span><span class="eyebrow">Internacional de raiz <span class="star" aria-hidden="true">✳</span></span></div>
+  </div>
+ </section>
+
+ <section class="sec" id="capacidades">
+  <div class="wrap">
+   <div class="shead rv">
+    <p class="eyebrow">01 / O que construímos</p>
+    <h2>Ideias em <em>possibilidades.</em></h2>
+    <p class="side">Uma visão ligada.<br>Muitas formas de a pôr de pé.</p>
+   </div>
+   <div class="rows rv">
+    <div class="row"><span class="n">01</span><div><h3>Plataformas digitais</h3><p class="tags">Ecossistemas / Integrações / Experiências</p></div><p>Ecossistemas ligados que juntam pessoas, serviços e ideias.</p><span></span></div>
+    <div class="row"><span class="n">02</span><div><h3>Aplicações</h3><p class="tags">Web / Telemóvel / Design centrado nas pessoas</p></div><p>Experiências na web e no telemóvel que tornam simples o que é complexo.</p><span></span></div>
+    <div class="row"><span class="n">03</span><div><h3>Software como serviço</h3><p class="tags">Estratégia de produto / Desenvolvimento / Evolução</p></div><p>Software feito à medida, pensado para crescer de uma primeira ideia até algo que se usa todos os dias.</p><span></span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec" id="solucoes" style="padding-top:0">
+  <div class="wrap">
+   <div class="shead rv">
+    <p class="eyebrow cy">02 / Em Portugal</p>
+    <h2>Soluções prontas para <em>pequenos negócios.</em></h2>
+    <p class="side">O que já construímos, testado primeiro nas nossas casas, na Serra do Caramulo.</p>
+   </div>
+   <div class="rows rv">
+    <a class="row" href="/pt/solucoes/"><span class="n">01</span><div><h3>Assistentes de IA <span class="badge">Disponível</span></h3><p class="tags">Site / WhatsApp / Base de conhecimento</p></div><p>Um assistente que responde pelo seu negócio, a qualquer hora, só com a informação que lhe ensinou.</p><svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a>
+    <a class="row" href="/pt/alojamento-local/"><span class="n">02</span><div><h3>Alojamento local e turismo rural</h3><p class="tags">Site / Pedidos de estadia / Assistente</p></div><p>Site da sua casa, pedidos de estadia no seu email e um assistente para os hóspedes, montados por quem também tem casas para alugar.</p><svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a>
+    <a class="row" href="/pt/escritorio/"><span class="n">03</span><div><h3>Escritório no telemóvel <span class="badge">Piloto</span></h3><p class="tags">Assistente no computador / Comando à distância</p></div><p>Um assistente de IA no seu computador, que comanda pelo telemóvel. O que é importante espera pela sua aprovação.</p><svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a>
+    <a class="row" href="/pt/visita-virtual/"><span class="n">04</span><div><h3>Visita virtual <span class="badge">Ensaio</span></h3><p class="tags">3D / Fotografias / Planta</p></div><p>Uma casa em três dimensões, feita a partir de fotografias comuns e de uma planta simples.</p><svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 15 15 3M6 3h9v9"/></svg></a>
+   </div>
+   <p class="proof rv">Veja a funcionar na <a href="https://fox-in.com/fox-village" rel="noopener">Fox Village</a>, que é do mesmo dono: faça uma pergunta à Alexa Fox, a assistente do site.</p>
+  </div>
+ </section>
+
+ <section class="sec" id="nora" style="padding-top:0">
+  <div class="wrap nora">
+   <div class="frame rv">
+    <video id="noraVid" autoplay muted loop playsinline preload="metadata" poster="/nora/nora-loop-poster.webp" aria-label="A Nora, personagem de inteligência artificial da Nexora, em animação">
+     <source src="/nora/nora-loop.webm" type="video/webm">
+     <source src="/nora/nora-loop.mp4" type="video/mp4">
+     <img src="/nora/nora-loop-poster.webp" alt="A Nora, personagem de inteligência artificial da Nexora">
+    </video>
+    <button class="play" id="playBtn" aria-label="Pausar a animação da Nora"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3" height="10"/><rect x="7" y="1" width="3" height="10"/></svg></button>
+    <div class="cap"><span><span class="dot"></span>NORA / UMA INTELIGÊNCIA NEXORA</span><span>01</span></div>
+   </div>
+   <div class="rv">
+    <p class="eyebrow cy">03 / O rosto da Nexora</p>
+    <h2><em>Tecnologia,</em><br>com um lado humano.</h2>
+    <p class="big">Conheça a Nora. A nossa personagem de inteligência artificial, a identidade da marca e uma forma mais natural de falar com a tecnologia.</p>
+    <p class="sm">Mais do que um rosto num ecrã. A Nora dá uma presença reconhecível às plataformas que construímos e transforma uma interface numa experiência próxima, ligada e com o cunho da Nexora. É uma IA, e di-lo sempre.</p>
+    <blockquote>«Observo os humanos. Tomo notas. Às vezes, partilho.»</blockquote>
+    <a class="under" href="#contacto">Criar a pensar na Nora <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec" id="estudio" style="padding-top:0">
+  <div class="wrap">
+   <div class="mbar rv"><p class="eyebrow">04 / A forma de pensar Nexora</p><p class="eyebrow">Propósito antes do código.</p></div>
+   <div class="mbox rv">
+    <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+    <h2><em>Ideias independentes.</em><br>Possibilidades partilhadas.</h2>
+    <div>
+     <p>A Nexora é um estúdio internacional de desenvolvimento e uma plataforma para criar plataformas. Juntamos visão de produto, design e tecnologia para construir negócios digitais com identidade própria.</p>
+     <p>Da primeira pergunta à próxima evolução, acreditamos que a melhor tecnologia tem um propósito claro e põe as pessoas no centro.</p>
+    </div>
+   </div>
+   <div class="mfoot rv"><p class="eyebrow">Pensar mais longe.</p><p class="eyebrow">Construir com propósito.</p><p class="eyebrow">Continuar a evoluir.</p></div>
+  </div>
+ </section>
+
+ <section class="contact" id="contacto">
+  <div class="orbit" aria-hidden="true"></div><div class="orbit two" aria-hidden="true"></div>
+  <div class="wrap in rv">
+   <p class="eyebrow">A seguir / A sua ideia</p>
+   <h2><em>As grandes coisas começam</em>com uma conversa.</h2>
+   <p>Uma ideia, uma pergunta, uma nova possibilidade. Estamos a ouvir.</p>
+   <a class="cta" href="mailto:mail@nexora-labs.tech?subject=Uma%20ideia%20para%20a%20Nexora">Começar algo <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a>
+   <div class="links">
+    <a href="mailto:mail@nexora-labs.tech">mail@nexora-labs.tech →</a>
+    <a href="https://wa.me/351910121249?text=Ol%C3%A1%21%20Venho%20do%20site%20da%20Nexora." rel="noopener">Falar pelo WhatsApp →</a>
+    <a href="/pt/solucoes/#contacto">Pedir análise gratuita →</a>
+   </div>
+   <p class="note">Ao email responde a Nora, a nossa assistente de inteligência artificial, com uma pessoa por trás. O WhatsApp aparece com o nome Fox e responde a Alexa, assistente de IA da Fox Village.</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+ <div class="ft">
+  <div><img src="/pt/apresentacao/logo.svg" alt="Nexora" width="131" height="18"><p style="color:var(--mu)">Pensamento independente.<br>Tecnologia ligada.</p></div>
+  <div><h4>Nexora</h4><ul><li><a href="#estudio">O estúdio</a></li><li><a href="#capacidades">O que construímos</a></li><li><a href="#nora">A Nora</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+  <div><h4>Soluções</h4><ul><li><a href="/pt/solucoes/">Assistentes de IA</a></li><li><a href="/pt/alojamento-local/">Alojamento local</a></li><li><a href="/pt/escritorio/">Escritório no telemóvel</a></li><li><a href="/pt/visita-virtual/">Visita virtual</a></li></ul></div>
+  <div><h4>Informação</h4><ul><li><a href="/pt/informacao-legal">Informação legal</a></li><li><a href="/pt/privacidade">Privacidade</a></li><li><a href="https://www.livroreclamacoes.pt/Inicio/" rel="noopener">Livro de Reclamações</a></li><li><a href="/" hreflang="en" lang="en">English</a></li></ul></div>
+ </div>
+ <div class="fb"><span>© 2026 Nexora</span><a href="#topo">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var h=document.getElementById('hdr');function s(){h.classList.toggle('solid',window.scrollY>30)}s();addEventListener('scroll',s,{passive:true});
+ var b=document.getElementById('burger'),d=document.getElementById('drawer');
+ b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
+ d.addEventListener('click',function(e){if(e.target.tagName==='A'){d.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+ var v=document.getElementById('noraVid'),p=document.getElementById('playBtn');
+ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function icon(){p.innerHTML=v.paused?'<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 1l8 5-8 5z"/></svg>':'<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3" height="10"/><rect x="7" y="1" width="3" height="10"/></svg>';p.setAttribute('aria-label',v.paused?'Reproduzir a animação da Nora':'Pausar a animação da Nora')}
+ if(reduce){v.removeAttribute('autoplay');v.pause()}
+ p.addEventListener('click',function(){v.paused?v.play():v.pause();icon()});v.addEventListener('play',icon);v.addEventListener('pause',icon);icon();
+ var els=document.querySelectorAll('.rv');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('on')})}
+})();
+</script>
+</body>
+</html>
