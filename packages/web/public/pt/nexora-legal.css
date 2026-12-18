@@ -1,0 +1,24 @@
+/* Páginas legais: mesma linguagem da página inicial */
+@font-face{font-family:"Poppins";src:url(/fonts/poppins-regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(/fonts/poppins-medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(/fonts/cormorant-italic.ttf) format("truetype");font-style:italic;font-weight:400;font-display:swap}
+html,body{background:#060709!important;color:#F3F2EE!important}
+body,body *{font-family:Poppins,system-ui,sans-serif!important}
+.site-header{background:transparent!important;border-bottom:1px solid #25272A!important}
+.site-header .wrap,.site-footer .wrap,main.wrap{max-width:1300px!important;padding-left:clamp(20px,5vw,72px)!important;padding-right:clamp(20px,5vw,72px)!important}
+.header-inner{height:88px!important}
+.brand img{height:20px!important;width:auto!important}
+main.policy{padding-top:clamp(70px,9vw,120px)!important;padding-bottom:clamp(80px,10vw,140px)!important}
+main.policy>*{max-width:760px}
+.back-link{font-size:11px!important;letter-spacing:.22em!important;text-transform:uppercase!important;color:#A2A4AA!important;font-weight:400!important}
+.back-link:hover{color:#F3F2EE!important}
+main.policy h1{font-weight:400!important;font-size:clamp(40px,5.4vw,76px)!important;letter-spacing:-.035em!important;line-height:1!important;margin:28px 0 46px!important}
+main.policy section{border-top:1px solid #25272A!important;padding:32px 0!important}
+main.policy h2{font-weight:400!important;font-size:clamp(22px,2.2vw,28px)!important;letter-spacing:-.02em!important;margin-bottom:12px!important}
+main.policy p,main.policy address{color:#C9CACD!important;font-size:14px!important;line-height:1.75!important;font-style:normal!important}
+main.policy a{color:#F3F2EE!important;border-bottom:1px solid #4a4c50;text-decoration:none!important}
+main.policy a:hover{border-color:#53DCE9}
+.nif{display:inline-block;background:transparent!important;border:1px solid #25272A!important;border-radius:99px!important;padding:4px 12px!important;font-size:11px!important;letter-spacing:.14em!important;color:#BDF069!important}
+.site-footer{border-top:1px solid #25272A!important;background:transparent!important}
+.site-footer,.site-footer a{color:#A2A4AA!important;font-size:12.5px!important;font-weight:400!important}
+.site-footer a:hover{color:#F3F2EE!important}
