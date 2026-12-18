@@ -5,6 +5,7 @@ import { AgentFeedback } from "@runablehq/website-runtime";
 import AdminDashboard from './pages/admin-dashboard';
 import AdminQuote from './pages/admin-quote';
 import AdminSettings from './pages/admin-settings';
+import AdminPhotos from './pages/admin-photos';
 import PublicProposal from './pages/public-proposal';
 import EmailSignature from './pages/email-signature';
 
@@ -18,6 +19,7 @@ function App() {
         <Route path="/admin" component={AdminDashboard}/>
         <Route path="/backoffice/new" component={AdminQuote}/>
         <Route path="/backoffice/settings" component={AdminSettings}/>
+        <Route path="/backoffice/fotografias" component={AdminPhotos}/>
         <Route path="/backoffice/quotes/:id" component={AdminQuote}/>
         <Route path="/proposal/:token" component={PublicProposal}/>
         <Route><div className="bo-screen"><h1>Page not found</h1><a href="/">Return to Nexora</a></div></Route>

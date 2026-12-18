@@ -14,5 +14,8 @@ export const schemaStatements: string[] = [
  "CREATE UNIQUE INDEX IF NOT EXISTS `user_email_unique` ON `user` (`email`);",
  "CREATE TABLE IF NOT EXISTS `verification` (\n\t`id` text PRIMARY KEY NOT NULL,\n\t`identifier` text NOT NULL,\n\t`value` text NOT NULL,\n\t`expires_at` integer NOT NULL,\n\t`created_at` integer NOT NULL,\n\t`updated_at` integer NOT NULL\n);",
  "CREATE INDEX IF NOT EXISTS `verification_identifier_idx` ON `verification` (`identifier`);",
- "CREATE TABLE IF NOT EXISTS `app_secrets` (`name` text PRIMARY KEY NOT NULL, `value` text NOT NULL);"
+ "CREATE TABLE IF NOT EXISTS `app_secrets` (`name` text PRIMARY KEY NOT NULL, `value` text NOT NULL);",
+ "CREATE TABLE IF NOT EXISTS `photo_houses` (`name` text PRIMARY KEY NOT NULL, `rooms` text NOT NULL, `updated_at` integer NOT NULL);",
+ "CREATE TABLE IF NOT EXISTS `photos` (`id` text PRIMARY KEY NOT NULL, `house` text NOT NULL, `room` text NOT NULL, `name` text NOT NULL, `mime` text NOT NULL, `w` integer, `h` integer, `size` integer, `ai_room` text, `ai_conf` real, `data` blob NOT NULL, `created_at` integer NOT NULL);",
+ "CREATE INDEX IF NOT EXISTS `photos_house_idx` ON `photos` (`house`);"
 ];

@@ -8,3 +8,7 @@ compatibility_flags = ["nodejs_compat"]
 binding = "DB"
 database_name = "nexora"
 database_id = "9d1ca794-7a82-4b54-b919-d1608ec45930"
+
+# Workers AI (gratuito até ao limite diário): sugere a divisão de cada fotografia no backoffice
+[ai]
+binding = "AI"

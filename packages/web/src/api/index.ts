@@ -4,6 +4,7 @@ import { ping } from "./routes/ping";
 import { backoffice } from './routes/backoffice';
 import { proposals } from './routes/proposals';
 import { auth } from './auth';
+import { registerPhotos } from './routes/photos';
 
 // API features are oRPC procedures, one file per feature in ./routes/,
 // composed into this router — typed end-to-end via the clients
@@ -23,6 +24,7 @@ export type AppRouterClient = RouterClient<AppRouter>;
 
 const app = createApp(router);
 app.on(['GET','POST'], '/api/auth/*', (c)=>auth.handler(c.req.raw));
+registerPhotos(app as any);
 // Rare plain-HTTP endpoints (webhooks, streaming, the Better Auth handler)
 // register here with full paths, e.g. app.post("/api/webhooks/example", ...)
 
