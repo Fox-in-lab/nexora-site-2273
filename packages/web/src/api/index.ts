@@ -25,19 +25,6 @@ export type AppRouterClient = RouterClient<AppRouter>;
 const app = createApp(router);
 app.on(['GET','POST'], '/api/auth/*', (c)=>auth.handler(c.req.raw));
 registerPhotos(app as any);
-// diagnóstico temporário: só devolve mensagens de erro, sem dados
-app.get('/api/diag-7f3', async (c) => {
-  const { db } = await import('./database');
-  const sch = await import('./database/schema');
-  const out: Record<string, string> = {};
-  for (const [k, f] of Object.entries({
-    quotes: () => db.select().from(sch.quotes).limit(1),
-    settings: () => db.select().from(sch.pricingSettings).limit(1),
-    ledger: () => db.select().from(sch.ledger).limit(1),
-    shares: () => db.select().from(sch.proposalShares).limit(1),
-  })) { try { const r = await f(); out[k] = 'ok ' + r.length; } catch (e) { out[k] = String((e as any)?.message ?? e) + ' | ' + String((e as any)?.cause?.message ?? ''); } }
-  return c.json(out);
-});
 // Rare plain-HTTP endpoints (webhooks, streaming, the Better Auth handler)
 // register here with full paths, e.g. app.post("/api/webhooks/example", ...)
 

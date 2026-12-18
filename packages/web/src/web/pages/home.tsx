@@ -30,9 +30,9 @@ export default function Home() {
         <a href="#studio" onClick={() => setMenuOpen(false)}>{copy.nav.studio}</a>
         <a href="#capabilities" onClick={() => setMenuOpen(false)}>{copy.nav.capabilities}</a>
         <a href="#nora" onClick={() => setMenuOpen(false)}>{copy.nav.nora}</a>
-        <a href="/pt/" hrefLang="pt-PT" lang="pt-PT">Português</a>
         <button className="nav-contact" onClick={openContact}>{copy.nav.contact}<ArrowUpRight size={15} /></button>
       </nav>
+      <div className="langs"><a href="/pt/" hrefLang="pt-PT" lang="pt-PT" aria-label="Português"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="12" height="20" fill="#046A38"/><rect x="12" width="18" height="20" fill="#DA291C"/><circle cx="12" cy="10" r="4.4" fill="none" stroke="#FFE900" strokeWidth="1.4"/><path d="M10 7.6h4v3.6a2 2 0 0 1-4 0z" fill="#fff" stroke="#DA291C" strokeWidth=".9"/></svg></a><a href="/" hrefLang="en" lang="en" aria-label="English" aria-current="page"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uke"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30M60 0L0 30" stroke="#fff" strokeWidth="6"/><path d="M0 0l60 30M60 0L0 30" clipPath="url(#uke)" stroke="#C8102E" strokeWidth="4"/><path d="M30 0v30M0 15h60" stroke="#fff" strokeWidth="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" strokeWidth="6"/></svg></a></div>
       <button className="mobile-menu icon-button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
     </header>
     <main id="main" tabIndex={-1}>

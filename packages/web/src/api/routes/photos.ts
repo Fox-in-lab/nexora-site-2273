@@ -6,7 +6,9 @@ import { auth, adminEmail } from "../auth";
 type Env = { DB?: any; AI?: any };
 
 async function isAdmin(headers: Headers) {
-  const s = await auth.api.getSession({ headers });
+  let s;
+  try { s = await auth.api.getSession({ headers }); }
+  catch { const h = new Headers(headers); h.delete("authorization"); s = await auth.api.getSession({ headers: h }); }
   return !!s && s.user.email.toLowerCase() === adminEmail && !!s.user.emailVerified;
 }
 
