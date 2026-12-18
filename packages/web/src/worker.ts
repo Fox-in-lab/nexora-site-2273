@@ -2,6 +2,8 @@
 import { drizzle } from "drizzle-orm/d1";
 import * as schema from "./api/database/schema";
 import { setDb } from "./api/database";
+import { schemaStatements } from "./d1-schema";
+let schemaReady = false;
 
 type Env = { DB: any; ASSETS: { fetch: (r: Request) => Promise<Response> } } & Record<string, unknown>;
 let app: { fetch: (r: Request, env?: unknown, ctx?: unknown) => Response | Promise<Response> } | undefined;
@@ -21,10 +23,10 @@ export default {
 
 // Secrets are generated inside the worker and kept in D1, so no person or tool ever handles them.
 async function ensureSecrets(env: Env, origin: string) {
+  if (!schemaReady) { await env.DB.batch(schemaStatements.map((q) => env.DB.prepare(q))); schemaReady = true; }
   const p = (globalThis as any).process?.env ?? {};
   if (!p.WEBSITE_URL || p.WEBSITE_URL === "undefined") p.WEBSITE_URL = String(env.WEBSITE_URL ?? origin);
   if (p.BETTER_AUTH_SECRET && p.SETUP_TOKEN) { env.SETUP_TOKEN ??= p.SETUP_TOKEN; return; }
-  await env.DB.prepare("CREATE TABLE IF NOT EXISTS app_secrets (name text PRIMARY KEY NOT NULL, value text NOT NULL)").run();
   for (const name of ["BETTER_AUTH_SECRET", "SETUP_TOKEN"]) {
     if (p[name] || env[name]) { p[name] ??= env[name]; continue; }
     const fresh = [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, "0")).join("");
