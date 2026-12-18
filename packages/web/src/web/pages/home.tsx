@@ -12,7 +12,7 @@ const VILLAGE = [
   { src: '/aldeia/altar.jpg', label: 'Casa do Altar · stone courtyard' },
   { src: '/aldeia/domingos.jpg', label: 'Casa S. Domingos' },
 ];
-const FUTURE = typeof location !== 'undefined' && /[?&]futuro\b/.test(location.search);
+const FUTURE = typeof location === 'undefined' || !/[?&]classico\b/.test(location.search);
 import { NoraPortrait } from '../components/nora-portrait';
 import { NexoraMark } from '../components/nexora-mark';
 import { BrandEntrance, shouldShowEntrance } from '../components/brand-entrance';

@@ -1,0 +1,21 @@
+/* ensaio «design de futuro» (?futuro) */
+.future-scene{position:fixed;inset:0;z-index:0;pointer-events:none}.future-scene canvas{display:block;width:100%;height:100%;transition:opacity .2s}
+main section:not(.hero){background:linear-gradient(180deg,rgba(6,7,9,0),rgba(6,7,9,.55) 12%,rgba(6,7,9,.55) 88%,rgba(6,7,9,0))}
+.nora-particles{position:relative;aspect-ratio:3/4;min-width:0;cursor:crosshair}.nora-particles canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.nora-sub{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:12px;letter-spacing:.06em;color:#d7f6f8;margin:0;pointer-events:none;min-height:1.6em}.nora-sub span{color:#53dce9;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.nora-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;-webkit-mask:radial-gradient(ellipse 78% 82% at 50% 45%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 78% 82% at 50% 45%,#000 62%,transparent 100%);filter:saturate(1.05) contrast(1.04)}
+.nora-particles canvas{z-index:1}.nora-glow{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:calc(var(--reveal,0)*1);background:linear-gradient(115deg,transparent 40%,rgba(190,248,255,.16) 50%,transparent 60%) 0 0/260% 100% no-repeat;mix-blend-mode:screen;animation:noraSweep 6.5s ease-in-out infinite}.nora-sub{z-index:3}
+@keyframes noraSweep{0%{background-position:130% 0}60%,100%{background-position:-130% 0}}
+.evolve-section{display:grid;grid-template-columns:1fr 1.35fr;gap:70px;align-items:center;padding-bottom:140px}.evolve-copy h2{font-size:37px;letter-spacing:-1.2px;margin:22px 0}.evolve-copy .lead{font-size:13px;line-height:1.9;color:#c9ccd0;margin-bottom:14px}.evolve-copy p{font-size:12px;line-height:1.9;color:#9aa1a6;max-width:420px}
+.evolve-nora{display:flex;align-items:center;gap:16px;margin-top:30px}.evolve-nora figure{margin:0;width:92px}.evolve-nora img{display:block;width:92px;aspect-ratio:3/4;object-fit:cover;border:1px solid #1d272c}.evolve-nora figcaption{font-size:9px;letter-spacing:1.6px;color:#868e92;margin-top:8px;text-transform:uppercase}.evolve-nora>span{color:#53dce9}
+.img-particles{position:relative;width:100%;min-width:0}.img-particles canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}.img-particles-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;-webkit-mask:radial-gradient(ellipse 85% 85% at 50% 50%,#000 70%,transparent 100%);mask:radial-gradient(ellipse 85% 85% at 50% 50%,#000 70%,transparent 100%)}.img-particles-label{position:absolute;left:0;bottom:-30px;margin:0;font-size:9px;letter-spacing:1.8px;text-transform:uppercase;color:#868e92}
+@media(max-width:760px){.evolve-section{grid-template-columns:1fr;gap:40px;padding-bottom:90px}.evolve-copy h2{font-size:31px}}
+.bp{position:relative;width:100%;min-width:0;overflow:hidden;border:1px solid #16242a}.bp canvas{display:block;width:100%;height:100%}
+.bp-hud{position:absolute;inset:0;pointer-events:none;font-size:8.5px;letter-spacing:1.8px;color:#9fe9ef;text-transform:uppercase}.bp-c{position:absolute;width:16px;height:16px;border-color:#53dce9;border-style:solid;opacity:.8}.bp-c.tl{left:12px;top:12px;border-width:1px 0 0 1px}.bp-c.tr{right:12px;top:12px;border-width:1px 1px 0 0}.bp-c.bl{left:12px;bottom:12px;border-width:0 0 1px 1px}.bp-c.br{right:12px;bottom:12px;border-width:0 1px 1px 0}
+.bp-top{position:absolute;left:38px;top:15px}.bp-mode{position:absolute;right:38px;top:15px;display:flex;align-items:center;gap:7px}.bp-mode i{width:6px;height:6px;border-radius:50%;background:#bdf069;animation:blink 1.4s steps(1) infinite}.bp-label{position:absolute;left:38px;bottom:15px;color:#e8f6f7}
+.bp-cross{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;opacity:.55;background:linear-gradient(#53dce9,#53dce9) 50% 0/1px 7px no-repeat,linear-gradient(#53dce9,#53dce9) 50% 100%/1px 7px no-repeat,linear-gradient(#53dce9,#53dce9) 0 50%/7px 1px no-repeat,linear-gradient(#53dce9,#53dce9) 100% 50%/7px 1px no-repeat}
+@media(max-width:760px){.bp-top{display:none}}
+
+/* página portuguesa */
+body{background:#060709}#hdr{z-index:60}main{position:relative;z-index:1}.hero h1{text-shadow:0 0 40px rgba(6,7,9,.6)}
+@keyframes blink{50%{opacity:0}}
+.evolve-section{padding-bottom:0}.evolve-copy h2 em{display:inline}
