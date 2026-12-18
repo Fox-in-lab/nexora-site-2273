@@ -75,3 +75,6 @@ details p{color:#C9CACD;font-size:14px;max-width:66ch;margin-top:12px}
  .shead{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}
  .row{grid-template-columns:40px 1fr}.row p{grid-column:2/3}
 }
+
+/* mais fino, como a versão inglesa */
+@media(min-width:901px){.eyebrow{font-size:9px;letter-spacing:.2em}h1{font-size:clamp(40px,5.2vw,82px)}h2{font-size:clamp(30px,2.9vw,42px);letter-spacing:-.03em}.lead{font-size:13px;line-height:1.9;color:#b5b9bd}.side{font-size:11px;color:#b5b9bd}.under{font-size:11px}.cta{font-size:12px}.fine{font-size:11px}}
