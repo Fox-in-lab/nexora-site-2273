@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { Link } from "wouter";
 import { useQueryClient } from "@tanstack/react-query";
 import { authClient, captureSession } from "../lib/auth";
-import { LayoutDashboard, FileText, Settings, LogOut, ArrowUpRight, Images } from "lucide-react";
+import { LayoutDashboard, FileText, Settings, LogOut, ArrowUpRight, Images, BarChart3 } from "lucide-react";
 
 export function usePrivateMetadata(title: string) {
   useEffect(() => {
@@ -66,6 +66,10 @@ export function AdminShell({ children }: { children: ReactNode }) {
           <Link href="/backoffice/settings">
             <Settings size={17} />
             Preços e regras
+          </Link>
+          <Link href="/backoffice/analise">
+            <BarChart3 size={17} />
+            Análise
           </Link>
           <Link href="/backoffice/fotografias">
             <Images size={17} />

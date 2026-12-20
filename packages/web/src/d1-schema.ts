@@ -17,5 +17,7 @@ export const schemaStatements: string[] = [
  "CREATE TABLE IF NOT EXISTS `app_secrets` (`name` text PRIMARY KEY NOT NULL, `value` text NOT NULL);",
  "CREATE TABLE IF NOT EXISTS `photo_houses` (`name` text PRIMARY KEY NOT NULL, `rooms` text NOT NULL, `updated_at` integer NOT NULL);",
  "CREATE TABLE IF NOT EXISTS `photos` (`id` text PRIMARY KEY NOT NULL, `house` text NOT NULL, `room` text NOT NULL, `name` text NOT NULL, `mime` text NOT NULL, `w` integer, `h` integer, `size` integer, `ai_room` text, `ai_conf` real, `data` blob NOT NULL, `created_at` integer NOT NULL);",
+ "CREATE TABLE IF NOT EXISTS `page_events` (`id` integer PRIMARY KEY AUTOINCREMENT, `ts` integer NOT NULL, `vid` text NOT NULL, `kind` text NOT NULL, `path` text NOT NULL, `title` text, `ref` text, `src` text, `utm_m` text, `utm_c` text, `country` text, `device` text, `lang` text, `extra` text, `secs` integer);",
+ "CREATE INDEX IF NOT EXISTS `page_events_ts_idx` ON `page_events` (`ts`);",
  "CREATE INDEX IF NOT EXISTS `photos_house_idx` ON `photos` (`house`);"
 ];
