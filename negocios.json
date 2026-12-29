@@ -1,0 +1,85 @@
+[
+ {
+  "region": "lisboa",
+  "category": "gastronomia",
+  "slug": "conserveira-de-lisboa",
+  "name": "Conserveira de Lisboa",
+  "address": "Rua dos Bacalhoeiros 34, 1100-071 Lisboa",
+  "phone": "",
+  "website": "https://www.conserveiradelisboa.pt",
+  "tags": [
+   "conservas",
+   "loja histórica"
+  ],
+  "added": "2026-12-29",
+  "source": "https://www.comerciocomhistoria.gov.pt/en/?p=21874",
+  "desc": {
+   "pt": "Loja aberta em 1930, primeiro como mercearia. Doze anos depois passou a dedicar-se quase só às conservas de peixe, que ainda hoje vende na Baixa.",
+   "en": "A shop opened in 1930, first as a grocery. Twelve years later it turned almost entirely to tinned fish, which it still sells in the Baixa district.",
+   "es": "Tienda abierta en 1930, primero como ultramarinos. Doce años después pasó a dedicarse casi solo a las conservas de pescado, que sigue vendiendo en la Baixa.",
+   "fr": "Boutique ouverte en 1930, d'abord comme épicerie. Douze ans plus tard, elle s'est consacrée presque uniquement aux conserves de poisson, qu'elle vend toujours dans la Baixa."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "gastronomia",
+  "slug": "maria-da-apresentacao-da-cruz",
+  "name": "Maria da Apresentação da Cruz, Herdeiros",
+  "address": "Rua de Coimbra 5, 3810-094 Aveiro",
+  "phone": "+351 234 049 454",
+  "website": "http://www.m1882.com",
+  "tags": [
+   "ovos-moles",
+   "doçaria"
+  ],
+  "added": "2026-12-29",
+  "source": "https://postodeturismo.pt/en/doces-fabricantes/aveiro/doces-tradicionais-maria-da-apresentacao-da-cruz-e-herdeiros",
+  "desc": {
+   "pt": "Casa de doces tradicionais de Aveiro, em atividade desde 1882. Faz ovos-moles, raivas e outros biscoitos da região.",
+   "en": "A traditional sweet shop in Aveiro, in business since 1882. It makes ovos-moles, raivas and other local biscuits.",
+   "es": "Casa de dulces tradicionales de Aveiro, en actividad desde 1882. Elabora ovos-moles, raivas y otras galletas de la región.",
+   "fr": "Maison de douceurs traditionnelles d'Aveiro, en activité depuis 1882. Elle prépare des ovos-moles, des raivas et d'autres biscuits de la région."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "gastronomia",
+  "slug": "restaurante-3-pipos",
+  "name": "Restaurante 3 Pipos",
+  "address": "Rua de Santo Amaro 966, Tonda, 3460-479 Tondela",
+  "phone": "+351 232 816 851",
+  "website": "https://www.3pipos.pt",
+  "tags": [
+   "cozinha regional"
+  ],
+  "added": "2026-12-29",
+  "source": "https://guide.michelin.com/br/pt_BR/viseu-region/tonda/restaurant/3-pipos",
+  "desc": {
+   "pt": "Restaurante de cozinha regional em Tonda, no concelho de Tondela, entre Viseu e a Serra do Caramulo.",
+   "en": "A restaurant serving regional cooking in Tonda, near Tondela, between Viseu and the Serra do Caramulo.",
+   "es": "Restaurante de cocina regional en Tonda, cerca de Tondela, entre Viseu y la Serra do Caramulo.",
+   "fr": "Restaurant de cuisine régionale à Tonda, près de Tondela, entre Viseu et la Serra do Caramulo."
+  }
+ },
+ {
+  "region": "braga",
+  "category": "gastronomia",
+  "slug": "docaria-cruz-de-pedra",
+  "name": "Doçaria Cruz de Pedra",
+  "address": "Rua Beato Miguel de Carvalho 156, 4710-356 Braga",
+  "phone": "+351 253 261 087",
+  "website": "https://www.facebook.com/DocariaCruzDePedra",
+  "tags": [
+   "doçaria",
+   "pudim Abade de Priscos"
+  ],
+  "added": "2026-12-29",
+  "source": "https://www.comerciocomhistoria.gov.pt/en/?p=704264",
+  "desc": {
+   "pt": "Doçaria fundada em 1922 e mantida pela mesma família há quatro gerações. Faz pudim Abade de Priscos, fidalguinhos e toucinho do céu.",
+   "en": "A confectioner's founded in 1922 and run by the same family for four generations. It makes Abade de Priscos pudding, fidalguinhos and toucinho do céu.",
+   "es": "Dulcería fundada en 1922 y mantenida por la misma familia desde hace cuatro generaciones. Elabora pudin Abade de Priscos, fidalguinhos y toucinho do céu.",
+   "fr": "Pâtisserie fondée en 1922 et tenue par la même famille depuis quatre générations. Elle prépare le pudding Abade de Priscos, les fidalguinhos et le toucinho do céu."
+  }
+ }
+]
