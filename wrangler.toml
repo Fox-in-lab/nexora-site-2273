@@ -12,3 +12,14 @@ database_id = "9d1ca794-7a82-4b54-b919-d1608ec45930"
 # Workers AI (gratuito até ao limite diário): sugere a divisão de cada fotografia no backoffice
 [ai]
 binding = "AI"
+
+# Aplicações próprias, chamadas por dentro da Cloudflare (ver PAINEIS em packages/web/src/worker.ts)
+[[services]]
+binding = "FEEDABLE"
+service = "agenda-redes"
+entrypoint = "Painel"
+
+[[services]]
+binding = "ASKORA"
+service = "nexora-whatsapp"
+entrypoint = "Nexora"

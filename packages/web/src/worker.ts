@@ -5,12 +5,39 @@ import { setDb } from "./api/database";
 import { schemaStatements } from "./d1-schema";
 let schemaReady = false;
 
+// Painéis das aplicações próprias. Cada uma é um worker à parte, com uma entrada privada que só este site alcança.
+const PAINEIS: Record<string, string> = { "/pt/feedable/painel": "FEEDABLE", "/pt/askora/painel": "ASKORA" };
+const recusa = (erro: string, status: number) => new Response(JSON.stringify({ erro }), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+
+async function painel(request: Request, env: Env, url: URL, base: string) {
+  const app = env[PAINEIS[base]] as { fetch: (r: Request) => Promise<Response> } | undefined;
+  if (!app) return recusa("Painel por ligar", 503);
+  const resto = url.pathname.slice(base.length);
+  if (!resto) return Response.redirect(url.origin + base + "/" + url.search, 308);
+  const dados = resto.startsWith("/api/");
+  if (dados) {
+    if (!env.DB) return recusa("Base de dados por ligar", 503);
+    if (request.method !== "GET" && request.headers.get("origin") !== url.origin) return recusa("Pedido recusado", 403);
+    setDb(drizzle(env.DB, { schema }));
+    await ensureSecrets(env, url.origin);
+    const { auth, adminEmail } = await import("./api/auth");
+    const s = await auth.api.getSession({ headers: request.headers }).catch(() => null);
+    if (!s) return recusa("Sessão terminada", 401);
+    if (s.user.email.toLowerCase() !== adminEmail || !s.user.emailVerified) return recusa("Esta conta não tem acesso", 403);
+  } else if (request.method !== "GET" && request.method !== "HEAD") return new Response(null, { status: 405 });
+  const headers = new Headers(request.headers);
+  headers.delete("cookie"); headers.delete("authorization");
+  return app.fetch(new Request("https://app" + resto + url.search, { method: request.method, headers, body: dados && request.method !== "GET" ? await request.arrayBuffer() : undefined, redirect: "manual" }));
+}
+
 type Env = { DB: any; ASSETS: { fetch: (r: Request) => Promise<Response> } } & Record<string, unknown>;
 let app: { fetch: (r: Request, env?: unknown, ctx?: unknown) => Response | Promise<Response> } | undefined;
 
 export default {
   async fetch(request: Request, env: Env, ctx: unknown) {
     const url = new URL(request.url);
+    const base = Object.keys(PAINEIS).find((b) => url.pathname === b || url.pathname.startsWith(b + "/"));
+    if (base) return painel(request, env, url, base);
     if (!url.pathname.startsWith("/api/") && url.pathname !== "/configurar-conta") return env.ASSETS.fetch(request);
     if (!env.DB) return new Response(JSON.stringify({ error: "database not bound" }), { status: 503, headers: { "content-type": "application/json" } });
     setDb(drizzle(env.DB, { schema }));

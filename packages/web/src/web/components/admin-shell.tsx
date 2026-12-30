@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { Link } from "wouter";
 import { useQueryClient } from "@tanstack/react-query";
 import { authClient, captureSession } from "../lib/auth";
-import { LayoutDashboard, FileText, Settings, LogOut, ArrowUpRight, Images, BarChart3 } from "lucide-react";
+import { LayoutDashboard, FileText, Settings, LogOut, ArrowUpRight, Images, BarChart3, CalendarClock, MessagesSquare } from "lucide-react";
 
 export function usePrivateMetadata(title: string) {
   useEffect(() => {
@@ -75,6 +75,14 @@ export function AdminShell({ children }: { children: ReactNode }) {
             <Images size={17} />
             Fotografias
           </Link>
+          <a href="/pt/feedable/painel/">
+            <CalendarClock size={17} />
+            Feedable
+          </a>
+          <a href="/pt/askora/painel/">
+            <MessagesSquare size={17} />
+            Askora
+          </a>
         </nav>
         <div className="bo-sidebar-bottom">
           <a href="/">
