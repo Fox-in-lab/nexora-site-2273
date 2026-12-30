@@ -8,8 +8,8 @@
 - [Assistente virtual para alojamento local](https://www.nexora-labs.tech/pt/solucoes/): o que a Nexora faz
 - [Escritório no telemóvel](https://www.nexora-labs.tech/pt/escritorio/): assistente de IA no computador, comandado pelo telemóvel
 - [Visita virtual 3D](https://www.nexora-labs.tech/pt/visita-virtual/): visita a uma casa feita a partir de fotografias
-- [Ponteiro](https://www.nexora-labs.tech/pt/ponteiro/): agendador de publicações para Instagram e Facebook, em uso interno
-- [Sineta](https://www.nexora-labs.tech/pt/sineta/): atendimento por IA no WhatsApp, em ensaio
+- [Feedable](https://www.nexora-labs.tech/pt/feedable/): agendador de publicações para Instagram e Facebook, em uso interno
+- [Askora](https://www.nexora-labs.tech/pt/askora/): atendimento por IA no WhatsApp, em ensaio
 - [Guia: registo de alojamento local](https://www.nexora-labs.tech/pt/guias/registo-alojamento-local/)
 - [Guia: gestão de alojamento local, o que dá para automatizar](https://www.nexora-labs.tech/pt/guias/gestao-alojamento-local/)
 
