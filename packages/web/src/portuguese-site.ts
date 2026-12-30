@@ -12,6 +12,9 @@ const pages = new Map([
   ["/pt/escritorio/", "escritorio/index.html"],
   ["/pt/escritorio/nora.jpg", "escritorio/nora.jpg"],
   ["/pt/solucoes/", "solucoes/index.html"],
+  ["/pt/ponteiro/", "ponteiro/index.html"],
+  ["/pt/sineta/", "sineta/index.html"],
+  ["/pt/sineta/nora.jpg", "sineta/nora.jpg"],
 ]);
 
 const contentTypes: Record<string, string> = {
@@ -42,6 +45,9 @@ export async function servePortugueseSite(url: URL, method: string, staticRoot: 
   }
   if (pathname === "/pt/escritorio") {
     return new Response(null, { status: 308, headers: { Location: `/pt/escritorio/${search}` } });
+  }
+  if (pathname === "/pt/ponteiro" || pathname === "/pt/sineta") {
+    return new Response(null, { status: 308, headers: { Location: `${pathname}/${search}` } });
   }
   if (pathname === "/pt/solucoes") {
     return new Response(null, { status: 308, headers: { Location: `/pt/solucoes/${search}` } });

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponteiro: publicações a horas no Instagram e no Facebook | Nexora</title>
+<meta name="description" content="O agendador da Nexora para o Instagram e o Facebook. Cada publicação sai à hora marcada e nunca a dobrar. Em uso interno.">
+<link rel="canonical" href="https://www.nexora-labs.tech/pt/ponteiro/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Ponteiro: publicações a horas no Instagram e no Facebook | Nexora">
+<meta property="og:description" content="O agendador da Nexora para o Instagram e o Facebook. Cada publicação sai à hora marcada e nunca a dobrar. Em uso interno.">
+<meta property="og:url" content="https://www.nexora-labs.tech/pt/ponteiro/">
+<meta property="og:image" content="https://www.nexora-labs.tech/images/nexora-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nexora">
+<link rel="preload" href="/fonts/poppins-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/pt/nexora-theme.css?v=2">
+<link rel="stylesheet" href="/pt/nexora-page.css?v=2">
+<link rel="stylesheet" href="/pt/futuro/futuro.css?v=2">
+<script defer src="/nx-a.js"></script>
+<style>
+.dial{border:1px solid var(--ln);background:linear-gradient(160deg,#0d1012,#0a0c0e 60%,#0e1214);padding:clamp(22px,3vw,38px)}
+.dial svg{display:block;width:100%;max-width:380px;margin:0 auto;overflow:visible}.dial text{font:400 12px Poppins,system-ui,sans-serif;fill:#A2A4AA;letter-spacing:.08em}
+.dial .hand{transform-origin:200px 200px;stroke:var(--li);stroke-width:1.5}.dial .pt{fill:#0a0c0e;stroke:#A2A4AA;stroke-width:1.4;transition:fill .4s,stroke .4s}.dial .pt.on{fill:var(--li);stroke:var(--li)}
+.dial .hora{font:italic 400 58px Cormorant,Georgia,serif;fill:var(--tx);letter-spacing:-.01em}
+.dial ul{list-style:none;margin-top:26px;border-top:1px solid var(--ln)}.dial li{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--ln);font-size:13.5px;color:#C9CACD}
+.dial li span{color:var(--mu);font-variant-numeric:tabular-nums}.dial li b{font-weight:400}.dial li i{font-style:normal;font-size:12px;color:var(--mu);transition:color .4s}.dial li.on i{color:var(--li)}
+.dial .note{margin-top:16px}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header id="hdr">
+ <div class="hwrap">
+  <a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/logo-fino.svg" alt="Nexora" width="153" height="22"></a>
+  <nav class="main" aria-label="Navegação principal"><a href="/pt/">Início</a><a href="#como">Como funciona</a><a href="#cuidados">Cuidados</a><a href="#perguntas">Perguntas</a><a class="hpill" href="#falar">Quero ser avisado <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a></nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+ </div>
+ <div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="#como">Como funciona</a><a href="#cuidados">Cuidados</a><a href="#perguntas">Perguntas</a><a href="#falar">Quero ser avisado</a></div>
+</header>
+<main id="conteudo">
+<section class="ihero" aria-label="Apresentação">
+ <div class="wrap grid">
+  <div class="rv">
+   <p class="eyebrow"><span class="dot"></span>Ponteiro · em uso interno</p>
+   <h1>Chega a hora.<em>A publicação sai.</em></h1>
+   <p class="lead">O Ponteiro guarda as publicações do seu Instagram e do seu Facebook e põe cada uma no ar à hora marcada, com o computador desligado e o telemóvel no bolso.</p>
+   <div class="acts"><a class="cta" href="#falar">Quero ser avisado <span aria-hidden="true">→</span></a><a class="under" href="#como">Ver como funciona <span aria-hidden="true">↓</span></a></div>
+   <p class="fine">Feito pela Nexora. Ainda não está aberto a clientes.</p>
+  </div>
+  <div class="dial rv" aria-label="Exemplo de um dia: quatro publicações marcadas num relógio de 24 horas">
+   <svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="186" fill="none" stroke="#25272A"/><line x1="200.0" y1="14.0" x2="200.0" y2="28.0" stroke="#6b6f76"/><line x1="212.2" y1="14.4" x2="211.9" y2="18.4" stroke="#33363b"/><line x1="224.3" y1="15.6" x2="223.8" y2="19.6" stroke="#33363b"/><line x1="236.3" y1="17.6" x2="235.5" y2="21.5" stroke="#33363b"/><line x1="248.1" y1="20.3" x2="246.1" y2="28.1" stroke="#6b6f76"/><line x1="259.8" y1="23.9" x2="258.5" y2="27.7" stroke="#33363b"/><line x1="271.2" y1="28.2" x2="269.6" y2="31.9" stroke="#33363b"/><line x1="282.3" y1="33.2" x2="280.5" y2="36.8" stroke="#33363b"/><line x1="293.0" y1="38.9" x2="289.0" y2="45.8" stroke="#6b6f76"/><line x1="303.3" y1="45.3" x2="301.1" y2="48.7" stroke="#33363b"/><line x1="313.2" y1="52.4" x2="310.8" y2="55.6" stroke="#33363b"/><line x1="322.6" y1="60.2" x2="320.0" y2="63.2" stroke="#33363b"/><line x1="331.5" y1="68.5" x2="325.9" y2="74.1" stroke="#6b6f76"/><line x1="339.8" y1="77.4" x2="336.8" y2="80.0" stroke="#33363b"/><line x1="347.6" y1="86.8" x2="344.4" y2="89.2" stroke="#33363b"/><line x1="354.7" y1="96.7" x2="351.3" y2="98.9" stroke="#33363b"/><line x1="361.1" y1="107.0" x2="354.2" y2="111.0" stroke="#6b6f76"/><line x1="366.8" y1="117.7" x2="363.2" y2="119.5" stroke="#33363b"/><line x1="371.8" y1="128.8" x2="368.1" y2="130.4" stroke="#33363b"/><line x1="376.1" y1="140.2" x2="372.3" y2="141.5" stroke="#33363b"/><line x1="379.7" y1="151.9" x2="371.9" y2="153.9" stroke="#6b6f76"/><line x1="382.4" y1="163.7" x2="378.5" y2="164.5" stroke="#33363b"/><line x1="384.4" y1="175.7" x2="380.4" y2="176.2" stroke="#33363b"/><line x1="385.6" y1="187.8" x2="381.6" y2="188.1" stroke="#33363b"/><line x1="386.0" y1="200.0" x2="372.0" y2="200.0" stroke="#6b6f76"/><line x1="385.6" y1="212.2" x2="381.6" y2="211.9" stroke="#33363b"/><line x1="384.4" y1="224.3" x2="380.4" y2="223.8" stroke="#33363b"/><line x1="382.4" y1="236.3" x2="378.5" y2="235.5" stroke="#33363b"/><line x1="379.7" y1="248.1" x2="371.9" y2="246.1" stroke="#6b6f76"/><line x1="376.1" y1="259.8" x2="372.3" y2="258.5" stroke="#33363b"/><line x1="371.8" y1="271.2" x2="368.1" y2="269.6" stroke="#33363b"/><line x1="366.8" y1="282.3" x2="363.2" y2="280.5" stroke="#33363b"/><line x1="361.1" y1="293.0" x2="354.2" y2="289.0" stroke="#6b6f76"/><line x1="354.7" y1="303.3" x2="351.3" y2="301.1" stroke="#33363b"/><line x1="347.6" y1="313.2" x2="344.4" y2="310.8" stroke="#33363b"/><line x1="339.8" y1="322.6" x2="336.8" y2="320.0" stroke="#33363b"/><line x1="331.5" y1="331.5" x2="325.9" y2="325.9" stroke="#6b6f76"/><line x1="322.6" y1="339.8" x2="320.0" y2="336.8" stroke="#33363b"/><line x1="313.2" y1="347.6" x2="310.8" y2="344.4" stroke="#33363b"/><line x1="303.3" y1="354.7" x2="301.1" y2="351.3" stroke="#33363b"/><line x1="293.0" y1="361.1" x2="289.0" y2="354.2" stroke="#6b6f76"/><line x1="282.3" y1="366.8" x2="280.5" y2="363.2" stroke="#33363b"/><line x1="271.2" y1="371.8" x2="269.6" y2="368.1" stroke="#33363b"/><line x1="259.8" y1="376.1" x2="258.5" y2="372.3" stroke="#33363b"/><line x1="248.1" y1="379.7" x2="246.1" y2="371.9" stroke="#6b6f76"/><line x1="236.3" y1="382.4" x2="235.5" y2="378.5" stroke="#33363b"/><line x1="224.3" y1="384.4" x2="223.8" y2="380.4" stroke="#33363b"/><line x1="212.2" y1="385.6" x2="211.9" y2="381.6" stroke="#33363b"/><line x1="200.0" y1="386.0" x2="200.0" y2="372.0" stroke="#6b6f76"/><line x1="187.8" y1="385.6" x2="188.1" y2="381.6" stroke="#33363b"/><line x1="175.7" y1="384.4" x2="176.2" y2="380.4" stroke="#33363b"/><line x1="163.7" y1="382.4" x2="164.5" y2="378.5" stroke="#33363b"/><line x1="151.9" y1="379.7" x2="153.9" y2="371.9" stroke="#6b6f76"/><line x1="140.2" y1="376.1" x2="141.5" y2="372.3" stroke="#33363b"/><line x1="128.8" y1="371.8" x2="130.4" y2="368.1" stroke="#33363b"/><line x1="117.7" y1="366.8" x2="119.5" y2="363.2" stroke="#33363b"/><line x1="107.0" y1="361.1" x2="111.0" y2="354.2" stroke="#6b6f76"/><line x1="96.7" y1="354.7" x2="98.9" y2="351.3" stroke="#33363b"/><line x1="86.8" y1="347.6" x2="89.2" y2="344.4" stroke="#33363b"/><line x1="77.4" y1="339.8" x2="80.0" y2="336.8" stroke="#33363b"/><line x1="68.5" y1="331.5" x2="74.1" y2="325.9" stroke="#6b6f76"/><line x1="60.2" y1="322.6" x2="63.2" y2="320.0" stroke="#33363b"/><line x1="52.4" y1="313.2" x2="55.6" y2="310.8" stroke="#33363b"/><line x1="45.3" y1="303.3" x2="48.7" y2="301.1" stroke="#33363b"/><line x1="38.9" y1="293.0" x2="45.8" y2="289.0" stroke="#6b6f76"/><line x1="33.2" y1="282.3" x2="36.8" y2="280.5" stroke="#33363b"/><line x1="28.2" y1="271.2" x2="31.9" y2="269.6" stroke="#33363b"/><line x1="23.9" y1="259.8" x2="27.7" y2="258.5" stroke="#33363b"/><line x1="20.3" y1="248.1" x2="28.1" y2="246.1" stroke="#6b6f76"/><line x1="17.6" y1="236.3" x2="21.5" y2="235.5" stroke="#33363b"/><line x1="15.6" y1="224.3" x2="19.6" y2="223.8" stroke="#33363b"/><line x1="14.4" y1="212.2" x2="18.4" y2="211.9" stroke="#33363b"/><line x1="14.0" y1="200.0" x2="28.0" y2="200.0" stroke="#6b6f76"/><line x1="14.4" y1="187.8" x2="18.4" y2="188.1" stroke="#33363b"/><line x1="15.6" y1="175.7" x2="19.6" y2="176.2" stroke="#33363b"/><line x1="17.6" y1="163.7" x2="21.5" y2="164.5" stroke="#33363b"/><line x1="20.3" y1="151.9" x2="28.1" y2="153.9" stroke="#6b6f76"/><line x1="23.9" y1="140.2" x2="27.7" y2="141.5" stroke="#33363b"/><line x1="28.2" y1="128.8" x2="31.9" y2="130.4" stroke="#33363b"/><line x1="33.2" y1="117.7" x2="36.8" y2="119.5" stroke="#33363b"/><line x1="38.9" y1="107.0" x2="45.8" y2="111.0" stroke="#6b6f76"/><line x1="45.3" y1="96.7" x2="48.7" y2="98.9" stroke="#33363b"/><line x1="52.4" y1="86.8" x2="55.6" y2="89.2" stroke="#33363b"/><line x1="60.2" y1="77.4" x2="63.2" y2="80.0" stroke="#33363b"/><line x1="68.5" y1="68.5" x2="74.1" y2="74.1" stroke="#6b6f76"/><line x1="77.4" y1="60.2" x2="80.0" y2="63.2" stroke="#33363b"/><line x1="86.8" y1="52.4" x2="89.2" y2="55.6" stroke="#33363b"/><line x1="96.7" y1="45.3" x2="98.9" y2="48.7" stroke="#33363b"/><line x1="107.0" y1="38.9" x2="111.0" y2="45.8" stroke="#6b6f76"/><line x1="117.7" y1="33.2" x2="119.5" y2="36.8" stroke="#33363b"/><line x1="128.8" y1="28.2" x2="130.4" y2="31.9" stroke="#33363b"/><line x1="140.2" y1="23.9" x2="141.5" y2="27.7" stroke="#33363b"/><line x1="151.9" y1="20.3" x2="153.9" y2="28.1" stroke="#6b6f76"/><line x1="163.7" y1="17.6" x2="164.5" y2="21.5" stroke="#33363b"/><line x1="175.7" y1="15.6" x2="176.2" y2="19.6" stroke="#33363b"/><line x1="187.8" y1="14.4" x2="188.1" y2="18.4" stroke="#33363b"/><text x="200.0" y="46.0" text-anchor="middle" dominant-baseline="central">00</text><text x="354.0" y="200.0" text-anchor="middle" dominant-baseline="central">06</text><text x="200.0" y="354.0" text-anchor="middle" dominant-baseline="central">12</text><text x="46.0" y="200.0" text-anchor="middle" dominant-baseline="central">18</text><circle class="pt" data-h="9.5" cx="313.2" cy="347.6" r="5"/><circle class="pt" data-h="12" cx="200.0" cy="386.0" r="5"/><circle class="pt" data-h="18.5" cx="15.6" cy="175.7" r="5"/><circle class="pt" data-h="20" cx="38.9" cy="107.0" r="5"/><line class="hand" id="mao" x1="200" y1="126" x2="200" y2="22"/><text class="hora" id="hora" x="200" y="204" text-anchor="middle" dominant-baseline="central">08:00</text></svg>
+   <ul id="dia"><li data-h="9.5"><span>09:30</span><b>Story</b><i>marcada</i></li><li data-h="12"><span>12:00</span><b>Publicação</b><i>marcada</i></li><li data-h="18.5"><span>18:30</span><b>Reel</b><i>marcada</i></li><li data-h="20"><span>20:00</span><b>Carrossel</b><i>marcada</i></li></ul>
+   <p class="note">Exemplo de um dia. As horas são as que escolher.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec tint" id="como">
+ <div class="wrap">
+  <div class="shead rv"><p class="eyebrow">01 / Como funciona</p><h2>Marca-se uma vez. <em>O resto é com ele.</em></h2><p class="side">Publica pela ligação oficial da Meta, a empresa do Instagram e do Facebook.</p></div>
+  <div class="grid3 rv"><div><span class="n">01 /</span><h3 style="margin-top:14px">Prepara-se</h3><p class="note" style="font-size:14px;color:#C9CACD">A imagem ou o vídeo, o texto, a hora e as redes. Publicações, carrosséis, Reels e stories.</p></div><div><span class="n">02 /</span><h3 style="margin-top:14px">Confirma-se</h3><p class="note" style="font-size:14px;color:#C9CACD">Antes de aceitar, vê se falta alguma coisa: medidas, texto e se já há uma publicação à mesma hora.</p></div><div><span class="n">03 /</span><h3 style="margin-top:14px">Sai à hora</h3><p class="note" style="font-size:14px;color:#C9CACD">Verifica a agenda a cada minuto. Depois de publicar, guarda a ligação para a poder abrir.</p></div></div>
+ </div>
+</section>
+
+<section class="sec" id="cuidados">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">02 / Cuidados</p><h2 style="margin-top:26px">Mais vale não sair <em>do que sair a dobrar.</em></h2><p class="lead">Numa página de um negócio, um engano fica à vista de toda a gente. As regras foram escritas a pensar nisso.</p></div>
+  <div class="box rv">
+   <ul class="list"><li>Se a rede falhar a meio, pergunta primeiro se já saiu</li><li>Passadas seis horas da hora marcada, já não publica</li><li>Recusa se a conta não for a que está prevista</li><li>Põe a etiqueta de IA no Instagram quando a imagem a leva</li><li>Junta a descrição da imagem para quem não a vê</li></ul>
+   <h3 style="margin-top:38px">Não faz</h3>
+   <ul class="list no"><li>Não responde a comentários nem a mensagens</li><li>Não faz anúncios nem gasta dinheiro</li><li>Não publica no TikTok, por agora</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec tint">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">03 / Em que ponto está</p><h2 style="margin-top:26px">Primeiro, <em>nas nossas páginas.</em></h2></div>
+  <div class="rv" style="color:#C9CACD;font-size:15px;display:flex;flex-direction:column;gap:18px;padding-top:8px">
+   <p>Construímo-lo para deixar de pagar uma ferramenta de agendamento. A primeira publicação saiu a 30 de dezembro de 2026, e estamos a passar as nossas marcas uma a uma.</p>
+   <p>Para publicar nas páginas de clientes, a Meta tem de aprovar a aplicação. Só o abrimos depois disso e de algumas semanas sem falhas do nosso lado.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="perguntas">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">04 / Perguntas</p><h2 style="margin-top:26px">Antes de <em>perguntar.</em></h2></div>
+  <div class="rv"><details><summary>Também escreve as publicações?</summary><p>O Ponteiro só trata da hora. Os textos e as imagens podem ser seus ou preparados por nós, no módulo Redes do alojamento.</p></details><details><summary>Preciso de dar a minha palavra-passe?</summary><p>Não. A ligação faz-se por uma autorização da Meta, que pode retirar quando quiser.</p></details><details><summary>Que contas servem?</summary><p>Uma página de Facebook e uma conta profissional de Instagram ligada a essa página.</p></details><details><summary>Quanto vai custar?</summary><p>Ainda não está decidido. Quando abrir, o preço vem por escrito antes de começar.</p></details></div>
+ </div>
+</section>
+
+<section class="contact" id="falar">
+ <div class="orbit" aria-hidden="true"></div><div class="orbit two" aria-hidden="true"></div>
+ <div class="wrap in rv">
+  <p class="eyebrow"><span class="dot"></span>Falar connosco</p>
+  <h2>Avisamos quando <em>chegar a sua hora.</em></h2>
+  <p>Escreva-nos e diga que redes tem. Responde a Nora, a nossa assistente de IA, com uma pessoa por trás.</p>
+  <div class="acts"><a class="cta" href="mailto:mail@nexora-labs.tech?subject=Ponteiro">mail@nexora-labs.tech <span aria-hidden="true">→</span></a></div>
+  <p class="note" style="margin-top:26px">O Ponteiro é independente da Meta. Instagram e Facebook são marcas da Meta.</p>
+ </div>
+</section>
+</main>
+<footer class="nx-foot">
+ <div class="fwrap">
+ <div class="ft">
+  <div><a href="/pt/"><img src="/pt/logo-fino.svg" alt="Nexora" width="137" height="20"></a><p style="color:var(--mu)">Pensamento independente.<br>Tecnologia ligada.</p></div>
+  <div><h4>Nexora</h4><ul><li><a href="/pt/#estudio">O estúdio</a></li><li><a href="/pt/#capacidades">O que construímos</a></li><li><a href="/pt/#nora">A Nora</a></li><li><a href="/pt/#contacto">Contacto</a></li></ul></div>
+  <div><h4>Soluções</h4><ul><li><a href="/pt/solucoes/">Assistentes de IA</a></li><li><a href="/pt/alojamento-local/">Alojamento local</a></li><li><a href="/pt/escritorio/">Escritório no telemóvel</a></li><li><a href="/pt/visita-virtual/">Visita virtual</a></li><li><a href="/pt/ponteiro/">Ponteiro</a></li><li><a href="/pt/sineta/">Sineta</a></li><li><a href="/pt/guias/registo-alojamento-local/">Guia: registo de AL</a></li><li><a href="/pt/guias/gestao-alojamento-local/">Guia: gestão de AL</a></li></ul></div>
+  <div><h4>Informação</h4><ul><li><a href="/pt/informacao-legal">Informação legal</a></li><li><a href="/pt/privacidade">Privacidade</a></li><li><a href="https://www.livroreclamacoes.pt/Inicio/" rel="noopener">Livro de Reclamações</a></li><li><a href="/" hreflang="en" lang="en">English</a></li></ul></div>
+ </div>
+ <div class="fb"><span>© 2026 Nexora</span><a href="#">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
+<script src="/pt/nexora-theme.js?v=2"></script>
+<script src="/pt/secret-logo.js?v=1"></script>
+<script type="module" src="/pt/futuro/future-inner.js?v=1"></script>
+<script>
+(function(){var R=matchMedia('(prefers-reduced-motion: reduce)').matches,m=document.getElementById('mao'),t=document.getElementById('hora'),L=[].slice.call(document.querySelectorAll('.dial [data-h]')),h0=8,h1=21,D=16000,P=3500,s,u='';
+function f(h){m.style.transform='rotate('+h*15+'deg)';var q=Math.floor(h*12)*5,x=('0'+Math.floor(q/60)).slice(-2)+':'+('0'+q%60).slice(-2);if(x!==u){u=x;t.textContent=x;L.forEach(function(e){var o=h>=+e.dataset.h;if(e.classList.contains('on')!==o){e.classList.toggle('on',o);var i=e.querySelector('i');if(i)i.textContent=o?'saiu':'marcada'}})}}
+if(R){f(h1);return}
+function g(a){s=s||a;var k=(a-s)%(D+P);f(h0+(h1-h0)*Math.min(k/D,1));requestAnimationFrame(g)}requestAnimationFrame(g)})();
+</script>
+</body>
+</html>
