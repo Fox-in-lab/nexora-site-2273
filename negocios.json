@@ -81,5 +81,195 @@
    "es": "Dulcería fundada en 1922 y mantenida por la misma familia desde hace cuatro generaciones. Elabora pudin Abade de Priscos, fidalguinhos y toucinho do céu.",
    "fr": "Pâtisserie fondée en 1922 et tenue par la même famille depuis quatre générations. Elle prépare le pudding Abade de Priscos, les fidalguinhos et le toucinho do céu."
   }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "pontos-de-interesse",
+  "slug": "museu-do-caramulo",
+  "name": "Museu do Caramulo",
+  "address": "Rua Jean Lurçat 42, 3475-031 Caramulo",
+  "phone": "+351 232 861 270",
+  "website": "https://museudocaramulo.pt",
+  "tags": [
+   "museu",
+   "automóveis",
+   "arte"
+  ],
+  "added": "2026-12-30",
+  "source": "https://museudocaramulo.pt/en/contacts/",
+  "desc": {
+   "pt": "Museu no Caramulo com coleções de arte, automóveis, motociclos, bicicletas e brinquedos.",
+   "en": "A museum in Caramulo with collections of art, cars, motorcycles, bicycles and toys.",
+   "es": "Museo en Caramulo con colecciones de arte, automóviles, motocicletas, bicicletas y juguetes.",
+   "fr": "Musée à Caramulo avec des collections d'art, d'automobiles, de motos, de vélos et de jouets."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "trilhos-natureza",
+  "slug": "sportnatura",
+  "name": "Sportnatura",
+  "address": "2.ª Travessa da Rua das Pereiras 100, Quinta das Pereiras, 3475-205 Caramulo",
+  "phone": "",
+  "website": "https://www.sportnatura.pt",
+  "tags": [
+   "ar livre",
+   "aventura"
+  ],
+  "added": "2026-12-30",
+  "source": "https://www.sportnatura.pt/",
+  "desc": {
+   "pt": "Empresa de atividades ao ar livre no Caramulo, com propostas em terra, água e ar, animação para crianças e programas para equipas.",
+   "en": "An outdoor activities company in Caramulo, with land, water and air activities, children's entertainment and team programmes.",
+   "es": "Empresa de actividades al aire libre en Caramulo, con propuestas en tierra, agua y aire, animación infantil y programas para equipos.",
+   "fr": "Entreprise d'activités de plein air à Caramulo : activités sur terre, dans l'eau et dans les airs, animations pour enfants et programmes d'équipe."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "trilhos-natureza",
+  "slug": "nomadas-turismo-de-aventura",
+  "name": "Nómadas, Turismo de Aventura",
+  "address": "Parque Industrial Monte Cavalo, 3670-273 Vouzela",
+  "phone": "+351 965 044 202",
+  "website": "",
+  "tags": [
+   "aventura",
+   "desporto"
+  ],
+  "added": "2026-12-30",
+  "source": "https://turismodocentro.pt/entidade/nomadas-turismo-de-aventura/",
+  "desc": {
+   "pt": "Empresa de Vouzela dedicada ao turismo de aventura e ao desporto, que também dá formação nestas atividades.",
+   "en": "A company in Vouzela devoted to adventure tourism and sport, which also offers training in these activities.",
+   "es": "Empresa de Vouzela dedicada al turismo de aventura y al deporte, que también imparte formación en estas actividades.",
+   "fr": "Entreprise de Vouzela consacrée au tourisme d'aventure et au sport, qui propose aussi des formations à ces activités."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "gastronomia",
+  "slug": "a-barrica",
+  "name": "A Barrica, Casa dos Ovos Moles",
+  "address": "Rua João Mendonça 25, 3800-273 Aveiro",
+  "phone": "+351 234 426 768",
+  "website": "https://www.abarrica.com",
+  "tags": [
+   "ovos-moles",
+   "doçaria"
+  ],
+  "added": "2026-12-30",
+  "source": "https://www.abarrica.com/contactos/",
+  "desc": {
+   "pt": "Casa de Aveiro dedicada aos ovos-moles, o doce tradicional da cidade, na Rua João Mendonça.",
+   "en": "An Aveiro shop devoted to ovos-moles, the city's traditional sweet, on Rua João Mendonça.",
+   "es": "Casa de Aveiro dedicada a los ovos-moles, el dulce tradicional de la ciudad, en la Rua João Mendonça.",
+   "fr": "Maison d'Aveiro consacrée aux ovos-moles, la douceur traditionnelle de la ville, dans la Rua João Mendonça."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "trilhos-natureza",
+  "slug": "aveiro-no-coracao",
+  "name": "Aveiro no Coração",
+  "address": "Cais dos Botirões, Cais n.º 18, 3800-350 Aveiro",
+  "phone": "",
+  "website": "https://passeiosbarcoaveiro.pt",
+  "tags": [
+   "moliceiro",
+   "ria"
+  ],
+  "added": "2026-12-30",
+  "source": "https://passeiosbarcoaveiro.pt/",
+  "desc": {
+   "pt": "Passeios guiados de moliceiro pelos canais urbanos de Aveiro e, em parte do ano, pela ria entre antigas salinas.",
+   "en": "Guided moliceiro boat trips along Aveiro's city canals and, for part of the year, on the lagoon among old salt pans.",
+   "es": "Paseos guiados en moliceiro por los canales urbanos de Aveiro y, parte del año, por la ría entre antiguas salinas.",
+   "fr": "Balades guidées en moliceiro sur les canaux d'Aveiro et, une partie de l'année, sur la lagune parmi d'anciens marais salants."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "pontos-de-interesse",
+  "slug": "salinas-aveiro",
+  "name": "Salinas Aveiro",
+  "address": "Rua João Mendonça 7, 1.º Trás, 3800-214 Aveiro",
+  "phone": "",
+  "website": "https://salinasaveiro.com",
+  "tags": [
+   "salinas",
+   "visitas guiadas"
+  ],
+  "added": "2026-12-30",
+  "source": "https://salinasaveiro.com/contactos/",
+  "desc": {
+   "pt": "Visitas guiadas às marinhas de sal de Aveiro, com atividades para escolas e experiências ligadas ao trabalho do marnoto.",
+   "en": "Guided visits to the Aveiro salt pans, with school activities and hands-on experiences of the salt worker's trade.",
+   "es": "Visitas guiadas a las salinas de Aveiro, con actividades escolares y experiencias sobre el trabajo del salinero.",
+   "fr": "Visites guidées des marais salants d'Aveiro, avec des activités scolaires et des expériences autour du métier de saunier."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "quinta-de-lemos",
+  "name": "Quinta de Lemos",
+  "address": "Passos de Silgueiros, Viseu",
+  "phone": "+351 232 951 748",
+  "website": "https://www.quintadelemos.com",
+  "tags": [
+   "vinho do Dão",
+   "adega"
+  ],
+  "added": "2026-12-30",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Quinta produtora de vinho do Dão em Passos de Silgueiros, com visitas à adega, provas e restaurante na propriedade.",
+   "en": "A Dão wine estate in Passos de Silgueiros, with cellar visits, tastings and a restaurant on the property.",
+   "es": "Finca productora de vino del Dão en Passos de Silgueiros, con visitas a la bodega, catas y restaurante en la propiedad.",
+   "fr": "Domaine viticole du Dão à Passos de Silgueiros, avec visites du chai, dégustations et un restaurant sur place."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "quinta-do-perdigao",
+  "name": "Quinta do Perdigão",
+  "address": "Rua do Santíssimo Sacramento, Pindelo de Silgueiros, 3500-543 Silgueiros, Viseu",
+  "phone": "",
+  "website": "https://www.quintadoperdigao.com",
+  "tags": [
+   "vinho do Dão",
+   "adega"
+  ],
+  "added": "2026-12-30",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Produtor de vinho do Dão em Silgueiros, com visitas guiadas à vinha e à adega, mediante marcação.",
+   "en": "A Dão wine producer in Silgueiros, offering guided visits to the vineyard and cellar by prior booking.",
+   "es": "Productor de vino del Dão en Silgueiros, con visitas guiadas al viñedo y a la bodega con reserva previa.",
+   "fr": "Producteur de vin du Dão à Silgueiros, avec visites guidées des vignes et du chai sur réservation."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "udaca-adegas-cooperativas-do-dao",
+  "name": "UDACA - União das Adegas Cooperativas do Dão",
+  "address": "Estrada Principal, Parque Industrial de Coimbrões, 3500-322 Viseu",
+  "phone": "+351 232 467 060",
+  "website": "https://udaca.pt",
+  "tags": [
+   "vinho do Dão",
+   "cooperativa"
+  ],
+  "added": "2026-12-30",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "União das adegas cooperativas do Dão, em Viseu, com visita guiada ao museu sobre a sua história e prova de vinhos.",
+   "en": "The union of Dão cooperative wineries, in Viseu, with a guided visit to its history museum and wine tasting.",
+   "es": "Unión de las bodegas cooperativas del Dão, en Viseu, con visita guiada al museo sobre su historia y cata de vinos.",
+   "fr": "Union des caves coopératives du Dão, à Viseu, avec visite guidée du musée de son histoire et dégustation de vins."
+  }
  }
 ]
