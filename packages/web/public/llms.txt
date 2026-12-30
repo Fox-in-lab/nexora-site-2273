@@ -1,11 +1,11 @@
 # Nexora
 
-> Nexora (nexora-labs.tech) is a studio that builds platforms, apps and AI assistants. In Portugal it makes websites and AI assistants that answer guests for small lodgings (alojamento local and turismo rural). Its public face is Nora, an AI, always identified as an AI.
+> Nexora (nexora-labs.tech) is a studio that builds platforms, apps and AI assistants. In Portugal it makes websites and AI assistants for small businesses of any kind. It started with its own small lodgings (alojamento local) in Serra do Caramulo. Its public face is Nora, an AI, always identified as an AI.
 
 ## Português (Portugal)
-- [Nexora em português](https://www.nexora-labs.tech/pt/): assistentes de IA para alojamento local
+- [Nexora em português](https://www.nexora-labs.tech/pt/): assistentes de IA para pequenos negócios
 - [Gestão de alojamento local e turismo rural com IA](https://www.nexora-labs.tech/pt/alojamento-local/): site, pedidos de estadia e assistente que responde aos hóspedes
-- [Assistente virtual para alojamento local](https://www.nexora-labs.tech/pt/solucoes/): o que a Nexora faz
+- [Assistente virtual para pequenos negócios](https://www.nexora-labs.tech/pt/solucoes/): o que a Nexora faz
 - [Escritório no telemóvel](https://www.nexora-labs.tech/pt/escritorio/): assistente de IA no computador, comandado pelo telemóvel
 - [Visita virtual 3D](https://www.nexora-labs.tech/pt/visita-virtual/): visita a uma casa feita a partir de fotografias
 - [Feedable](https://www.nexora-labs.tech/pt/feedable/): agendador de publicações para Instagram e Facebook, em uso interno
