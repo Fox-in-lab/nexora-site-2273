@@ -271,5 +271,173 @@
    "es": "Unión de las bodegas cooperativas del Dão, en Viseu, con visita guiada al museo sobre su historia y cata de vinos.",
    "fr": "Union des caves coopératives du Dão, à Viseu, avec visite guidée du musée de son histoire et dégustation de vins."
   }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "pontos-de-interesse",
+  "slug": "museu-terras-de-besteiros",
+  "name": "Museu Municipal Terras de Besteiros",
+  "address": "Solar de Santa Ana, Rua Dr. Simões de Carvalho, 3460-588 Tondela",
+  "phone": "+351 232 811 125",
+  "website": "https://www.cm-tondela.pt/index.php/servicos/museu-terra-de-besteiros",
+  "tags": [
+   "museu",
+   "Tondela"
+  ],
+  "added": "2026-12-31",
+  "source": "https://turismodocentro.pt/artigo/museus-de-viseu-dao-lafoes/",
+  "desc": {
+   "pt": "Museu municipal de Tondela, instalado no Solar de Santa Ana, uma boa porta de entrada para conhecer as Terras de Besteiros.",
+   "en": "Tondela's municipal museum, housed in the Solar de Santa Ana, a good way into the story of the Terras de Besteiros area.",
+   "es": "Museo municipal de Tondela, instalado en el Solar de Santa Ana, una buena puerta de entrada para conocer las Terras de Besteiros.",
+   "fr": "Musée municipal de Tondela, installé au Solar de Santa Ana, une belle porte d'entrée pour découvrir les Terras de Besteiros."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "pontos-de-interesse",
+  "slug": "museu-municipal-de-vouzela",
+  "name": "Museu Municipal de Vouzela",
+  "address": "Praça Morais de Carvalho, Vouzela",
+  "phone": "+351 232 740 579",
+  "website": "https://www.cm-vouzela.pt",
+  "tags": [
+   "museu",
+   "Vouzela"
+  ],
+  "added": "2026-12-31",
+  "source": "https://turismodocentro.pt/artigo/museus-de-viseu-dao-lafoes/",
+  "desc": {
+   "pt": "Museu municipal de Vouzela, instalado no antigo Tribunal Judicial, na Praça Morais de Carvalho.",
+   "en": "Vouzela's municipal museum, housed in the former law court building on Praça Morais de Carvalho.",
+   "es": "Museo municipal de Vouzela, instalado en el antiguo Tribunal Judicial, en la Praça Morais de Carvalho.",
+   "fr": "Musée municipal de Vouzela, installé dans l'ancien tribunal, sur la Praça Morais de Carvalho."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "pontos-de-interesse",
+  "slug": "museu-municipal-oliveira-de-frades",
+  "name": "Museu Municipal de Oliveira de Frades - Museu de Técnicas Rurais",
+  "address": "Praça Luís Bandeira, 25, Oliveira de Frades",
+  "phone": "+351 232 763 789",
+  "website": "",
+  "tags": [
+   "museu",
+   "técnicas rurais"
+  ],
+  "added": "2026-12-31",
+  "source": "https://turismodocentro.pt/artigo/museus-de-viseu-dao-lafoes/",
+  "desc": {
+   "pt": "Museu municipal de Oliveira de Frades dedicado às técnicas rurais, na Praça Luís Bandeira.",
+   "en": "The municipal museum of Oliveira de Frades, devoted to rural techniques, on Praça Luís Bandeira.",
+   "es": "Museo municipal de Oliveira de Frades dedicado a las técnicas rurales, en la Praça Luís Bandeira.",
+   "fr": "Musée municipal d'Oliveira de Frades consacré aux techniques rurales, sur la Praça Luís Bandeira."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "trilhos-natureza",
+  "slug": "sterna-aveiro-ria-tours",
+  "name": "Sterna - Aveiro Ria Tours & Birdwatching",
+  "address": "Rua Almirante Cândido dos Reis, 96, 1.º, 3800-096 Aveiro",
+  "phone": "+351 916 780 198",
+  "website": "https://sterna.pt",
+  "tags": [
+   "ria de Aveiro",
+   "observação de aves"
+  ],
+  "added": "2026-12-31",
+  "source": "https://centerofportugal.com/entity/sterna-aveiro-ria-tours-birdwatching",
+  "desc": {
+   "pt": "Passeios na Ria de Aveiro num barco silencioso movido a energia solar, com observação de aves e da natureza.",
+   "en": "Tours of the Ria de Aveiro lagoon on a silent solar-powered boat, with birdwatching and nature observation.",
+   "es": "Paseos por la Ría de Aveiro en un barco silencioso de energía solar, con observación de aves y naturaleza.",
+   "fr": "Balades sur la Ria de Aveiro à bord d'un bateau silencieux à énergie solaire, avec observation des oiseaux et de la nature."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "trilhos-natureza",
+  "slug": "viva-a-ria",
+  "name": "Viva a Ria",
+  "address": "Rua Trindade Coelho, 16, 3800-274 Aveiro",
+  "phone": "+351 969 008 687",
+  "website": "https://aveiroemotions.com/pt",
+  "tags": [
+   "moliceiro",
+   "passeios de barco"
+  ],
+  "added": "2026-12-31",
+  "source": "https://www.centerofportugal.com/pt/entity/viva-a-ria",
+  "desc": {
+   "pt": "Operador de passeios de barco nos tradicionais moliceiros pelos canais e pela Ria de Aveiro.",
+   "en": "A boat tour operator offering trips on traditional moliceiro boats through the Aveiro lagoon.",
+   "es": "Operador de paseos en barco en los tradicionales moliceiros por la Ría de Aveiro.",
+   "fr": "Opérateur de promenades en bateau sur les moliceiros traditionnels de la Ria de Aveiro."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "quinta-dos-roques",
+  "name": "Quinta dos Roques",
+  "address": "Rua da Paz, Abrunhosa do Mato, 3530-050 Cunha Baixa, Mangualde",
+  "phone": "+351 232 614 500",
+  "website": "https://www.quintaroques.pt",
+  "tags": [
+   "vinho do Dão",
+   "família"
+  ],
+  "added": "2026-12-31",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Produtor familiar de vinho do Dão em Mangualde, com vinhos tranquilos, espumantes e monocastas.",
+   "en": "A family-run Dão wine producer in Mangualde, making still, sparkling and single-variety wines.",
+   "es": "Productor familiar de vino del Dão en Mangualde, con vinos tranquilos, espumosos y monovarietales.",
+   "fr": "Producteur familial de vin du Dão à Mangualde, avec des vins tranquilles, effervescents et de monocépage."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "santar-vila-jardim",
+  "name": "Santar Vila Jardim",
+  "address": "Avenida Viscondessa de Taveiro, 3520-127 Santar, Nelas",
+  "phone": "+351 232 942 937",
+  "website": "https://santarvilajardim.pt",
+  "tags": [
+   "jardins",
+   "vinho do Dão"
+  ],
+  "added": "2026-12-31",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Projeto na vila histórica de Santar que abre à visita a Casa dos Condes de Santar e Magalhães, os jardins e a adega.",
+   "en": "A project in the historic village of Santar opening the house of the Counts of Santar e Magalhães, its gardens and winery to visitors.",
+   "es": "Proyecto en la villa histórica de Santar que abre a las visitas la Casa de los Condes de Santar y Magalhães, sus jardines y la bodega.",
+   "fr": "Projet dans le village historique de Santar qui ouvre à la visite la maison des comtes de Santar e Magalhães, ses jardins et son chai."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "trilhos-natureza",
+  "slug": "montes-de-animacao",
+  "name": "Montes de Animação",
+  "address": "Avenida José Vaz, 2, 3660-427 São Pedro do Sul",
+  "phone": "+351 232 728 199",
+  "website": "",
+  "tags": [
+   "animação turística",
+   "São Pedro do Sul"
+  ],
+  "added": "2026-12-31",
+  "source": "https://www.visitviseudaolafoes.pt/operadores-turisticos/",
+  "desc": {
+   "pt": "Empresa de animação turística de São Pedro do Sul, entre os operadores que atuam na região Viseu Dão Lafões.",
+   "en": "A tourist activities company from São Pedro do Sul, one of the operators working in the Viseu Dão Lafões region.",
+   "es": "Empresa de animación turística de São Pedro do Sul, entre los operadores de la región de Viseu Dão Lafões.",
+   "fr": "Entreprise d'animation touristique de São Pedro do Sul, parmi les opérateurs de la région Viseu Dão Lafões."
+  }
  }
 ]
