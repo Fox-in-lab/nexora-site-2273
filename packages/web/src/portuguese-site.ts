@@ -15,6 +15,9 @@ const pages = new Map([
   ["/pt/feedable/", "feedable/index.html"],
   ["/pt/homeward/", "homeward/index.html"],
   ["/pt/steward/", "steward/index.html"],
+  ["/pt/homeward/app/", "homeward/app/index.html"],
+  ["/pt/steward/app/", "steward/app/index.html"],
+  ["/pt/contas-local.js", "contas-local.js"],
   ["/pt/askora/", "askora/index.html"],
   ["/pt/askora/nora.jpg", "askora/nora.jpg"],
 ]);
