@@ -109,6 +109,10 @@ a.row:hover .arrow{transform:translate(3px,-3px);color:var(--cy)}
 .frame .cap{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-between;font-size:9.5px;letter-spacing:.18em;color:#d8d9db}
 .play{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.35);color:#fff;cursor:pointer;display:grid;place-items:center}
 .nora h2{margin:28px 0 30px}
+.nora-film{position:relative;width:min(100%,430px);aspect-ratio:9/16;margin-inline:auto;border:1px solid var(--ln);overflow:hidden;background:#050609}
+.nora-film video{width:100%;height:100%;object-fit:cover;display:block}
+.nora-film button{position:absolute;right:14px;bottom:14px;width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(243,242,238,.35);border-radius:50%;background:rgba(5,6,9,.55);color:#f3f2ee;cursor:pointer}
+.nora-film button:focus-visible{outline:2px solid #53dce9;outline-offset:3px}
 .nora p.big{font-size:16px;line-height:1.7;margin-bottom:22px}
 .nora p.sm{color:var(--mu);font-size:13.5px;line-height:1.8}
 blockquote{margin:34px 0;padding-left:18px;border-left:1px solid #4a4c50;font-family:Cormorant,Georgia,serif;font-style:italic;font-size:22px;color:#C9CACD}
@@ -255,7 +259,7 @@ h2{font-size:clamp(30px,2.8vw,40px);letter-spacing:-.03em}.row h3,.row h4{font-s
 
  <section class="sec" id="nora" style="padding-top:0">
   <div class="wrap nora">
-   <div id="nora-px" class="rv"></div>
+   <div class="nora-film rv"><video id="noraVid" muted loop playsinline preload="none" poster="/nora/nora-apresenta.webp" width="720" height="1280" aria-label="Vídeo sem som, com legendas: a Nora, personagem de inteligência artificial, apresenta-se e mostra o que a Nexora faz"><source src="/nora/nora-apresenta.mp4" type="video/mp4"></video><button id="playBtn" type="button" aria-label="Reproduzir a animação da Nora"></button></div>
    <div class="rv">
     <p class="eyebrow cy">03 / O rosto da Nexora</p>
     <h2><em>Tecnologia,</em><br>com um lado humano.</h2>
@@ -334,7 +338,7 @@ h2{font-size:clamp(30px,2.8vw,40px);letter-spacing:-.03em}.row h3,.row h4{font-s
  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  function icon(){p.innerHTML=v.paused?'<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 1l8 5-8 5z"/></svg>':'<svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1" width="3" height="10"/><rect x="7" y="1" width="3" height="10"/></svg>';p.setAttribute('aria-label',v.paused?'Reproduzir a animação da Nora':'Pausar a animação da Nora')}
  if(reduce){v.removeAttribute('autoplay');v.pause()}
- p.addEventListener('click',function(){v.paused?v.play():v.pause();icon()});v.addEventListener('play',icon);v.addEventListener('pause',icon);icon();}
+ var mao=false;p.addEventListener('click',function(){mao=!v.paused;v.paused?v.play():v.pause();icon()});if(!reduce&&'IntersectionObserver' in window)new IntersectionObserver(function(es){if(es[0].isIntersecting){if(!mao)v.play().catch(function(){})}else v.pause()},{threshold:.35}).observe(v);v.addEventListener('play',icon);v.addEventListener('pause',icon);icon();}
  var els=document.querySelectorAll('.rv');
  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('on')})}
 })();
