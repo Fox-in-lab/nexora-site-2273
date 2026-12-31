@@ -19,6 +19,7 @@ const pages = new Map([
   ["/pt/steward/app/", "steward/app/index.html"],
   ["/pt/contas-local.js", "contas-local.js"],
   ["/pt/askora/", "askora/index.html"],
+  ["/pt/askora/privacidade/", "askora/privacidade/index.html"],
   ["/pt/askora/nora.jpg", "askora/nora.jpg"],
 ]);
 
@@ -51,7 +52,7 @@ export async function servePortugueseSite(url: URL, method: string, staticRoot: 
   if (pathname === "/pt/escritorio") {
     return new Response(null, { status: 308, headers: { Location: `/pt/escritorio/${search}` } });
   }
-  if (["/pt/feedable", "/pt/askora", "/pt/homeward", "/pt/steward"].includes(pathname)) {
+  if (["/pt/feedable", "/pt/askora", "/pt/askora/privacidade", "/pt/homeward", "/pt/steward"].includes(pathname)) {
     return new Response(null, { status: 308, headers: { Location: `${pathname}/${search}` } });
   }
   if (pathname === "/pt/solucoes") {
