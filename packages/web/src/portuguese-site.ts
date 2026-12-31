@@ -13,6 +13,8 @@ const pages = new Map([
   ["/pt/escritorio/nora.jpg", "escritorio/nora.jpg"],
   ["/pt/solucoes/", "solucoes/index.html"],
   ["/pt/feedable/", "feedable/index.html"],
+  ["/pt/homeward/", "homeward/index.html"],
+  ["/pt/steward/", "steward/index.html"],
   ["/pt/askora/", "askora/index.html"],
   ["/pt/askora/nora.jpg", "askora/nora.jpg"],
 ]);
@@ -46,7 +48,7 @@ export async function servePortugueseSite(url: URL, method: string, staticRoot: 
   if (pathname === "/pt/escritorio") {
     return new Response(null, { status: 308, headers: { Location: `/pt/escritorio/${search}` } });
   }
-  if (pathname === "/pt/feedable" || pathname === "/pt/askora") {
+  if (["/pt/feedable", "/pt/askora", "/pt/homeward", "/pt/steward"].includes(pathname)) {
     return new Response(null, { status: 308, headers: { Location: `${pathname}/${search}` } });
   }
   if (pathname === "/pt/solucoes") {

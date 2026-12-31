@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steward: contas a pagar e a receber de pequenos negócios | Nexora</title>
+<meta name="description" content="A aplicação da Nexora para as contas de um pequeno negócio: o que há a pagar, o que há a receber e o saldo previsto em cada conta. Em ensaio.">
+<link rel="canonical" href="https://www.nexora-labs.tech/pt/steward/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Steward: contas a pagar e a receber de pequenos negócios | Nexora">
+<meta property="og:description" content="A aplicação da Nexora para as contas de um pequeno negócio: o que há a pagar, o que há a receber e o saldo previsto em cada conta. Em ensaio.">
+<meta property="og:url" content="https://www.nexora-labs.tech/pt/steward/">
+<meta property="og:image" content="https://www.nexora-labs.tech/images/nexora-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nexora">
+<link rel="preload" href="/fonts/poppins-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/pt/nexora-theme.css?v=2">
+<link rel="stylesheet" href="/pt/nexora-page.css?v=2">
+<link rel="stylesheet" href="/pt/futuro/futuro.css?v=2">
+<script defer src="/nx-a.js"></script>
+<style>
+.vis{border:1px solid var(--ln);background:linear-gradient(160deg,#0d1012,#0a0c0e 60%,#0e1214);padding:clamp(22px,3vw,38px)}
+.vis .top{display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-size:13px;color:var(--mu)}.vis .top b{font:italic 400 40px/1 Cormorant,Georgia,serif;color:var(--tx)}
+.vis svg{display:block;width:100%;margin:22px 0 6px;overflow:visible}.vis text{font:400 12px Poppins,system-ui,sans-serif;fill:#A2A4AA}
+.orc{margin-top:18px;border-top:1px solid var(--ln)}.orc div{padding:12px 0;border-bottom:1px solid var(--ln);font-size:13.5px;color:#C9CACD}.orc p{display:flex;justify-content:space-between;gap:12px}.orc p span{color:var(--mu)}.orc i{display:block;height:3px;background:var(--ln);margin-top:9px}.orc i u{display:block;height:100%;background:var(--cy)}
+.vis table{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px;color:#C9CACD;font-variant-numeric:tabular-nums}.vis th{font-weight:400;font-size:11px;color:var(--mu);text-align:left;padding:0 0 10px}.vis td{border-top:1px solid var(--ln);padding:12px 8px 12px 0}.vis td:first-child{color:var(--mu);white-space:nowrap}.vis th:nth-child(n+3),.vis td:nth-child(n+3){text-align:right;white-space:nowrap;padding-right:0;padding-left:10px}.vis .in{color:var(--li)}.vis .min td{border-top-color:var(--cy)}.vis .min td:last-child{color:var(--cy)}
+@media(max-width:900px){.ihero .vis{margin-top:10px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<header id="hdr">
+ <div class="hwrap">
+  <a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/logo-fino.svg" alt="Nexora" width="153" height="22"></a>
+  <nav class="main" aria-label="Navegação principal"><a href="/pt/">Início</a><a href="#como">Como funciona</a><a href="#faz">O que faz</a><a href="#perguntas">Perguntas</a><a class="hpill" href="#falar">Quero ser avisado <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a></nav>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+ </div>
+ <div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="#como">Como funciona</a><a href="#faz">O que faz</a><a href="#perguntas">Perguntas</a><a href="#falar">Quero ser avisado</a></div>
+</header>
+<main id="conteudo">
+<section class="ihero" aria-label="Apresentação">
+ <div class="wrap grid">
+  <div class="rv">
+   <p class="eyebrow"><span class="dot"></span>Steward · em ensaio</p>
+   <h1 style="font-size:clamp(42px,5.4vw,82px)">O que entra.<br>O que sai.<em>O que fica.</em></h1>
+   <p class="lead">O Steward toma conta do dinheiro de um pequeno negócio: o que tem a pagar, o que tem a receber e com quanto fica em cada conta nas próximas semanas.</p>
+   <div class="acts"><a class="cta" href="#falar">Quero ser avisado <span aria-hidden="true">→</span></a><a class="under" href="#como">Ver como funciona <span aria-hidden="true">↓</span></a></div>
+   <p class="fine">Em ensaio nas nossas contas. Ainda não está aberto ao público.</p>
+  </div>
+  <div class="vis rv"><div class="top"><span>Saldo hoje</span><b>1&nbsp;240 €</b></div><table><thead><tr><th>Data</th><th>A pagar e a receber</th><th>Valor</th><th>Fica com</th></tr></thead><tbody><tr><td>dia 5</td><td>Renda do espaço</td><td>−450 €</td><td>790 €</td></tr><tr><td>dia 8</td><td>Cliente Almeida</td><td class="in">+320 €</td><td>1&nbsp;110 €</td></tr><tr><td>dia 12</td><td>Fornecedor</td><td>−610 €</td><td>500 €</td></tr><tr><td>dia 15</td><td>Eletricidade</td><td>−145 €</td><td>355 €</td></tr><tr class="min"><td>dia 20</td><td>Contabilista</td><td>−90 €</td><td>265 €</td></tr><tr><td>dia 22</td><td>Cliente Rocha</td><td class="in">+780 €</td><td>1&nbsp;045 €</td></tr></tbody></table><p class="note">Exemplo com contas inventadas. O ponto mais baixo é 265 €, no dia 20.</p></div>
+ </div>
+</section>
+
+<section class="sec tint" id="como">
+ <div class="wrap">
+  <div class="shead rv"><p class="eyebrow">01 / Como funciona</p><h2>Ver o aperto <em>antes de ele chegar.</em></h2><p class="side">Leve e prático, para quem gere o negócio sozinho ou quase.</p></div>
+  <div class="grid3 rv"><div><span class="n">01 /</span><h3 style="margin-top:14px">A pagar e a receber</h3><p class="note" style="font-size:14px;color:#C9CACD">O que está em atraso, os próximos 7 dias e os próximos 30, em lista ou em calendário.</p></div><div><span class="n">02 /</span><h3 style="margin-top:14px">Quem é quem</h3><p class="note" style="font-size:14px;color:#C9CACD">Cada cliente e cada fornecedor com contactos, NIF, total do ano e próximo pagamento.</p></div><div><span class="n">03 /</span><h3 style="margin-top:14px">Quanto fica</h3><p class="note" style="font-size:14px;color:#C9CACD">A previsão de cada conta, dia a dia, para decidir o que se paga hoje e o que pode esperar.</p></div></div>
+ </div>
+</section>
+
+<section class="sec" id="faz">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">02 / O que faz</p><h2 style="margin-top:26px">Só o que é preciso, <em>à mão.</em></h2><p class="lead">E as contas de casa? A <a href="/pt/homeward/" style="border-bottom:1px solid">Homeward</a> trata delas à parte. Um pagamento entre as duas lança-se uma vez e aparece nos dois lados.</p></div>
+  <div class="box rv"><h3>Já faz</h3><ul class="list"><li>Categorias à sua medida e despesas divididas por várias</li><li>Orçamento contra o que se gastou de facto</li><li>Relatórios: a quem paga, quem lhe paga, mês a mês</li><li>Orçamentos ligados a uma folha de Excel</li><li>No computador e no telemóvel</li></ul><h3 style="margin-top:38px">Não faz</h3><ul class="list no"><li>Não emite faturas nem substitui o contabilista</li><li>Não se liga ao banco nem pede os seus códigos</li><li>Não faz pagamentos</li></ul></div>
+ </div>
+</section>
+
+<section class="sec tint">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">03 / Em que ponto está</p><h2 style="margin-top:26px">Primeiro, <em>nas nossas contas.</em></h2></div>
+  <div class="rv" style="color:#C9CACD;font-size:15px;display:flex;flex-direction:column;gap:18px;padding-top:8px"><p>Construímo-lo para largar um programa de contas que já não evolui. Está a ser experimentado com as contas verdadeiras do nosso próprio negócio, ao lado do programa antigo.</p><p>Só o abrimos a outras pessoas depois de bater certo connosco durante algum tempo.</p></div>
+ </div>
+</section>
+
+<section class="sec" id="perguntas">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">04 / Perguntas</p><h2 style="margin-top:26px">Antes de <em>perguntar.</em></h2></div>
+  <div class="rv"><details><summary>Tenho de lançar tudo à mão?</summary><p>O que se repete marca-se uma vez. O resto lança-se em segundos.</p></details><details><summary>As contas desta página são de alguém?</summary><p>Não. São um exemplo inventado.</p></details><details><summary>Quanto vai custar?</summary><p>Ainda não está decidido. Quando abrir, o preço vem por escrito antes de começar.</p></details></div>
+ </div>
+</section>
+
+<section class="contact" id="falar">
+ <div class="orbit" aria-hidden="true"></div><div class="orbit two" aria-hidden="true"></div>
+ <div class="wrap in rv">
+  <p class="eyebrow"><span class="dot"></span>Falar connosco</p>
+  <h2>Sabe com quanto fica <em>no fim do mês?</em></h2>
+  <p>Escreva-nos e diga como faz hoje as contas do seu negócio. Responde a Nora, a nossa assistente de IA, com uma pessoa por trás.</p>
+  <div class="acts"><a class="cta" href="mailto:mail@nexora-labs.tech?subject=Steward">mail@nexora-labs.tech <span aria-hidden="true">→</span></a></div>
+ </div>
+</section>
+</main>
+<footer class="nx-foot">
+ <div class="fwrap">
+ <div class="ft">
+  <div><a href="/pt/"><img src="/pt/logo-fino.svg" alt="Nexora" width="137" height="20"></a><p style="color:var(--mu)">Pensamento independente.<br>Tecnologia ligada.</p></div>
+  <div><h4>Nexora</h4><ul><li><a href="/pt/#estudio">O estúdio</a></li><li><a href="/pt/#capacidades">O que construímos</a></li><li><a href="/pt/#nora">A Nora</a></li><li><a href="/pt/#contacto">Contacto</a></li></ul></div>
+  <div><h4>Soluções</h4><ul><li><a href="/pt/solucoes/">Assistentes de IA</a></li><li><a href="/pt/askora/">Askora</a></li><li><a href="/pt/escritorio/">Escritório no telemóvel</a></li><li><a href="/pt/visita-virtual/">Visita virtual</a></li><li><a href="/pt/feedable/">Feedable</a></li><li><a href="/pt/homeward/">Homeward</a></li><li><a href="/pt/steward/">Steward</a></li><li><a href="/pt/alojamento-local/">Alojamento local</a></li><li><a href="/pt/guias/registo-alojamento-local/">Guia: registo de AL</a></li><li><a href="/pt/guias/gestao-alojamento-local/">Guia: gestão de AL</a></li></ul></div>
+  <div><h4>Informação</h4><ul><li><a href="/pt/informacao-legal">Informação legal</a></li><li><a href="/pt/privacidade">Privacidade</a></li><li><a href="https://www.livroreclamacoes.pt/Inicio/" rel="noopener">Livro de Reclamações</a></li><li><a href="/" hreflang="en" lang="en">English</a></li></ul></div>
+ </div>
+ <div class="fb"><span>© 2026 Nexora</span><a href="#">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
+<script src="/pt/nexora-theme.js?v=2"></script>
+<script src="/pt/secret-logo.js?v=1"></script>
+<script type="module" src="/pt/futuro/future-inner.js?v=1"></script>
+</body>
+</html>

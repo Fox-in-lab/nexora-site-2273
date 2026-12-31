@@ -9,6 +9,8 @@
 - [Escritório no telemóvel](https://www.nexora-labs.tech/pt/escritorio/): assistente de IA no computador, comandado pelo telemóvel
 - [Visita virtual 3D](https://www.nexora-labs.tech/pt/visita-virtual/): visita a uma casa feita a partir de fotografias
 - [Feedable](https://www.nexora-labs.tech/pt/feedable/): agendador de publicações para Instagram e Facebook, em uso interno
+- [Homeward](https://www.nexora-labs.tech/pt/homeward/): contas da casa com previsão do mês, em ensaio
+- [Steward](https://www.nexora-labs.tech/pt/steward/): contas a pagar e a receber de pequenos negócios, em ensaio
 - [Askora](https://www.nexora-labs.tech/pt/askora/): atendimento por IA no WhatsApp, em ensaio
 - [Guia: registo de alojamento local](https://www.nexora-labs.tech/pt/guias/registo-alojamento-local/)
 - [Guia: gestão de alojamento local, o que dá para automatizar](https://www.nexora-labs.tech/pt/guias/gestao-alojamento-local/)
