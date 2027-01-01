@@ -57,6 +57,7 @@ export default {
       return (env.ASKORA as { fetch: (r: Request) => Promise<Response> }).fetch(new Request("https://app" + url.pathname.slice(3)));
     }
     if (url.pathname === "/pt/brandward/painel" || url.pathname === "/pt/brandward/painel/") return Response.redirect(url.origin + "/pt/askora/painel/brandward/" + url.search, 302);
+    if (url.pathname === "/pt/sayward/painel" || url.pathname === "/pt/sayward/painel/") return Response.redirect(url.origin + "/pt/askora/painel/sayward/" + url.search, 302);
     if (url.pathname === "/pt/reunioes" || url.pathname === "/pt/reunioes/") return Response.redirect(url.origin + "/pt/askora/painel/reunioes/" + url.search, 302);
     if (!url.pathname.startsWith("/api/") && !url.pathname.startsWith("/mcp/") && url.pathname !== "/configurar-conta") return env.ASSETS.fetch(request);
     if (!env.DB) return new Response(JSON.stringify({ error: "database not bound" }), { status: 503, headers: { "content-type": "application/json" } });
