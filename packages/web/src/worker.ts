@@ -30,6 +30,18 @@ async function painel(request: Request, env: Env, url: URL, base: string) {
   return app.fetch(new Request("https://app" + resto + url.search, { method: request.method, headers, body: dados && request.method !== "GET" ? await request.arrayBuffer() : undefined, redirect: "manual" }));
 }
 
+// Área dos clientes do Feedable. A sessão, as contas e os limites são da outra aplicação; aqui só passa o que lhe pertence.
+const DO_CLIENTE = /^\/(feedable|reunioes|fonts|api)\/|^\/favicon\.svg$/;
+async function clientes(request: Request, env: Env, url: URL) {
+  const app = env.CLIENTES as { fetch: (r: Request) => Promise<Response> } | undefined, resto = url.pathname.slice(4);
+  if (!app || !DO_CLIENTE.test(resto)) return new Response("Não encontrado", { status: 404 });
+  const headers = new Headers(request.headers), sessao = /(?:^|;\s*)(__Host-nx=[a-f0-9]{64})/.exec(headers.get("cookie") ?? "")?.[1];
+  headers.delete("cookie"); headers.delete("authorization");
+  if (sessao) headers.set("cookie", sessao);
+  const corpo = request.method === "GET" || request.method === "HEAD" ? undefined : await request.arrayBuffer();
+  return app.fetch(new Request(url.origin + resto + url.search, { method: request.method, headers, body: corpo, redirect: "manual" }));
+}
+
 type Env = { DB: any; ASSETS: { fetch: (r: Request) => Promise<Response> } } & Record<string, unknown>;
 let app: { fetch: (r: Request, env?: unknown, ctx?: unknown) => Response | Promise<Response> } | undefined;
 
@@ -38,6 +50,7 @@ export default {
     const url = new URL(request.url);
     const base = Object.keys(PAINEIS).find((b) => url.pathname === b || url.pathname.startsWith(b + "/"));
     if (base) return painel(request, env, url, base);
+    if (url.pathname.startsWith("/app/")) return clientes(request, env, url);
     // Propostas feitas nas Reuniões: quem tem a ligação vê a cópia publicada, sem sessão.
     if (url.pathname.startsWith("/pt/proposta/") && env.ASKORA) {
       if (request.method !== "GET" && request.method !== "HEAD") return new Response(null, { status: 405 });

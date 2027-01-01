@@ -23,3 +23,8 @@ entrypoint = "Painel"
 binding = "ASKORA"
 service = "nexora-whatsapp"
 entrypoint = "Nexora"
+
+# Contas dos clientes: a mesma aplicação da Askora, pela entrada pública, com a sessão de cada cliente (ver /app/)
+[[services]]
+binding = "CLIENTES"
+service = "nexora-whatsapp"
