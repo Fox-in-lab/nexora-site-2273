@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { Link } from "wouter";
 import { useQueryClient } from "@tanstack/react-query";
 import { authClient, captureSession } from "../lib/auth";
-import { LayoutDashboard, FileText, Settings, LogOut, ArrowUpRight, Images, BarChart3, CalendarClock, MessagesSquare } from "lucide-react";
+import { LayoutDashboard, FileText, Settings, LogOut, ArrowUpRight, Images, BarChart3, CalendarClock, MessagesSquare, Mic } from "lucide-react";
 
 export function usePrivateMetadata(title: string) {
   useEffect(() => {
@@ -82,6 +82,10 @@ export function AdminShell({ children }: { children: ReactNode }) {
           <a href="/pt/askora/painel/">
             <MessagesSquare size={17} />
             Askora
+          </a>
+          <a href="/pt/askora/painel/reunioes/">
+            <Mic size={17} />
+            Reuniões
           </a>
         </nav>
         <div className="bo-sidebar-bottom">
