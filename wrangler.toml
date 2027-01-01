@@ -7,6 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 # PayPal das subscrições: sandbox até o ensaio completo passar; só então "live" (ordem do Pedro).
 [vars]
 PAYPAL_ENV = "sandbox"
+PAYPAL_WEBHOOK_ID = "01G89196B90462932"
 
 [[d1_databases]]
 binding = "DB"
