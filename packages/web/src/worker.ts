@@ -38,7 +38,7 @@ export default {
     const url = new URL(request.url);
     const base = Object.keys(PAINEIS).find((b) => url.pathname === b || url.pathname.startsWith(b + "/"));
     if (base) return painel(request, env, url, base);
-    if (!url.pathname.startsWith("/api/") && url.pathname !== "/configurar-conta") return env.ASSETS.fetch(request);
+    if (!url.pathname.startsWith("/api/") && !url.pathname.startsWith("/mcp/") && url.pathname !== "/configurar-conta") return env.ASSETS.fetch(request);
     if (!env.DB) return new Response(JSON.stringify({ error: "database not bound" }), { status: 503, headers: { "content-type": "application/json" } });
     setDb(drizzle(env.DB, { schema }));
     await ensureSecrets(env, url.origin);
