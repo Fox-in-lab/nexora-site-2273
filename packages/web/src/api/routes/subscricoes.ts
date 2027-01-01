@@ -20,6 +20,7 @@ export const CATALOGO: { id: string; nome: string; resumo: string; centimos: num
   { id: "visita-virtual", nome: "Visita virtual", resumo: "Visita 3D feita a partir de fotografias. Paga-se só depois de a ver pronta.", centimos: 9000, modo: "pedido", unidade: "por casa, pagamento único", pagina: "/pt/visita-virtual/" },
   { id: "askora", nome: "Askora", resumo: "Assistente de IA no WhatsApp que já usa.", centimos: 5900, modo: "reservar", pagina: "/pt/askora/" },
   { id: "brandward", nome: "Brandward", resumo: "Anúncios, mensagens e artigos com a sua marca, prontos a aprovar.", centimos: 4900, modo: "reservar", pagina: "/pt/brandward/" },
+  { id: "piloto-anuncios", nome: "Piloto de anúncios (Brandward)", resumo: "Revisão diária dos anúncios no Facebook e no Instagram, com até três propostas por dia para aprovar com um toque. Escalões pelo gasto em anúncios: até 300 €/mês, 19 €; até 1.000 €, 39 €; acima, 79 €.", centimos: 1900, modo: "reservar", unidade: "a partir de", pagina: "/pt/brandward/#piloto" },
   { id: "dealward", nome: "Dealward", resumo: "Da reunião com o cliente à proposta.", centimos: 2900, modo: "reservar", pagina: "/pt/dealward/" },
   { id: "feedable", nome: "Feedable", resumo: "As suas publicações no Instagram e no Facebook à hora marcada.", centimos: 900, modo: "reservar", pagina: "/pt/feedable/" },
   { id: "tudo-junto", nome: "Pacote Tudo junto", resumo: "Site com assistente, Askora no WhatsApp, mensagens do Instagram e do Messenger; em alojamentos, Findable.", centimos: 8900, modo: "reservar", pagina: "/pt/solucoes/" },
