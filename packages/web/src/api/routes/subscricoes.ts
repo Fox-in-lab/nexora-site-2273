@@ -30,17 +30,17 @@ const DIAS_GRATIS = 14;
 type Env = { DB: any } & Record<string, any>;
 const P = () => ((globalThis as any).process?.env ?? {}) as Record<string, string | undefined>;
 // Chaves: em "live" usam-se PAYPAL_LIVE_CLIENT_ID / PAYPAL_LIVE_CLIENT_SECRET / PAYPAL_LIVE_WEBHOOK_ID; em "sandbox", as sem LIVE.
-function lerChaves(env: Env) {
+export function lerChaves(env: Env) {
   const live = String(env.PAYPAL_ENV ?? P().PAYPAL_ENV) === "live", k = (n: string) => String(env[live ? n.replace("PAYPAL_", "PAYPAL_LIVE_") : n] ?? "");
   P().PAYPAL_ENV = live ? "live" : "sandbox";
   for (const n of ["PAYPAL_CLIENT_ID", "PAYPAL_CLIENT_SECRET", "PAYPAL_WEBHOOK_ID"]) { const v = k(n); if (v) P()[n] = v; else delete P()[n]; }
 }
-const ambiente = () => (P().PAYPAL_ENV === "live" ? "live" : "sandbox");
-const configurado = () => !!(P().PAYPAL_CLIENT_ID && P().PAYPAL_CLIENT_SECRET);
+export const ambiente = () => (P().PAYPAL_ENV === "live" ? "live" : "sandbox");
+export const configurado = () => !!(P().PAYPAL_CLIENT_ID && P().PAYPAL_CLIENT_SECRET);
 const base = () => (ambiente() === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com");
 const euros = (c: number) => ({ currency_code: "EUR", value: (c / 100).toFixed(2) });
-const cortar = (v: unknown, n: number) => String(v ?? "").trim().slice(0, n);
-const rnd = (n = 16) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
+export const cortar = (v: unknown, n: number) => String(v ?? "").trim().slice(0, n);
+export const rnd = (n = 16) => [...crypto.getRandomValues(new Uint8Array(n))].map((b) => b.toString(16).padStart(2, "0")).join("");
 
 
 class ErroPP extends Error { constructor(m: string, public status: number, public issue: string | null) { super(m); } }
@@ -53,7 +53,7 @@ async function token() {
   tk = { v: j.access_token, exp: Date.now() + (j.expires_in ?? 3000) * 1000, amb: ambiente() };
   return tk.v;
 }
-async function pp(path: string, o: { method?: string; body?: unknown; idem?: string } = {}): Promise<any> {
+export async function pp(path: string, o: { method?: string; body?: unknown; idem?: string } = {}): Promise<any> {
   const r = await fetch(base() + path, { method: o.method ?? "GET", headers: { Authorization: "Bearer " + (await token()), "Content-Type": "application/json", Prefer: "return=representation", ...(o.idem ? { "PayPal-Request-Id": o.idem } : {}) }, body: o.body === undefined ? undefined : JSON.stringify(o.body) });
   if (r.status === 204) return {};
   const j: any = await r.json().catch(() => ({}));
@@ -83,7 +83,7 @@ async function plano(env: Env, prod: (typeof CATALOGO)[number]) {
   return pl.id as string;
 }
 
-async function eAdmin(headers: Headers) {
+export async function eAdmin(headers: Headers) {
   let s; try { s = await auth.api.getSession({ headers }); } catch { const h = new Headers(headers); h.delete("authorization"); s = await auth.api.getSession({ headers: h }).catch(() => null); }
   return !!s && s.user.email.toLowerCase() === adminEmail && !!s.user.emailVerified;
 }
@@ -105,8 +105,8 @@ async function notificar(env: Env, ref: string, momento: "novo" | "ativa", orige
     await Promise.all([avisarNovo(env, l, nome, origem), confirmarCliente(env, l, nome, origem)]);
   } catch (e) { console.error("[notificar]", e); }
 }
-const depois = (c: any, p: Promise<unknown>) => { try { c.executionCtx.waitUntil(p); } catch { /* sem contexto */ } };
-const abre = (url: URL) => ambiente() === "live" || url.searchParams.get("ensaio") === "1";
+export const depois = (c: any, p: Promise<unknown>) => { try { c.executionCtx.waitUntil(p); } catch { /* sem contexto */ } };
+export const abre = (url: URL) => ambiente() === "live" || url.searchParams.get("ensaio") === "1";
 
 export function registerSubscricoes(app: Hono) {
   app.get("/api/subscricoes/catalogo", (c) => {

@@ -2,13 +2,13 @@
 // Envio pela API da Resend (segredo RESEND_NEXORA_KEY na Cloudflare; RESEND_FROM opcional, p. ex. "Nora · Nexora <nora@nexora-labs.tech>").
 // Sem chave não se envia nada: o pedido fica no backoffice como sempre.
 type Env = Record<string, any>;
-const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
-const eur = (c: number) => (c / 100).toLocaleString("pt-PT", { minimumFractionDigits: 2 }) + " €";
+export const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+export const eur = (c: number) => (c / 100).toLocaleString("pt-PT", { minimumFractionDigits: 2 }) + " €";
 const data = (iso?: string | null) => (iso ? new Date(iso).toLocaleDateString("pt-PT", { day: "numeric", month: "long", year: "numeric" }) : "");
 
 export type Linha = { ref: string; token: string; produto: string; modo: string; centimos: number; nome: string; email: string; telefone?: string | null; negocio?: string | null; notas?: string | null; estado: string; proxima?: string | null; ambiente?: string | null };
 
-async function enviar(env: Env, o: { to: string; subject: string; text: string; html: string; replyTo?: string }) {
+export async function enviar(env: Env, o: { to: string; subject: string; text: string; html: string; replyTo?: string }) {
   const key = env.RESEND_NEXORA_KEY || env.RESEND_API_KEY;
   if (!key) { console.log("[email] sem chave Resend:", o.subject); return false; }
   const r = await fetch("https://api.resend.com/emails", {
@@ -20,7 +20,7 @@ async function enviar(env: Env, o: { to: string; subject: string; text: string; 
   return true;
 }
 
-const caixa = (titulo: string, corpo: string) => `<!doctype html><html lang="pt-PT"><body style="margin:0;background:#f3f2ee;font-family:Helvetica,Arial,sans-serif;color:#15161a">
+export const caixa = (titulo: string, corpo: string) => `<!doctype html><html lang="pt-PT"><body style="margin:0;background:#f3f2ee;font-family:Helvetica,Arial,sans-serif;color:#15161a">
 <div style="max-width:560px;margin:0 auto;padding:32px 20px"><div style="background:#060709;border-radius:18px;padding:26px 28px;color:#f3f2ee">
 <div style="font-size:13px;letter-spacing:.22em;color:#a2a4aa">NEXORA</div><h1 style="font-weight:300;font-size:26px;line-height:1.25;margin:16px 0 0">${titulo}</h1></div>
 <div style="background:#fff;border-radius:18px;padding:26px 28px;margin-top:12px;font-size:15px;line-height:1.65">${corpo}</div>
