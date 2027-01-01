@@ -16,6 +16,7 @@
 - [Guia: gestão de alojamento local, o que dá para automatizar](https://www.nexora-labs.tech/pt/guias/gestao-alojamento-local/)
 
 ## Para agentes de IA (reserva direta)
+- [In Love with Portugal, servidor MCP](https://www.nexora-labs.tech/mcp/in-love-with-portugal): alojamentos portugueses com reserva direta no site do dono, sem comissões; procura por datas, pessoas e zona. Privacidade: https://www.nexora-labs.tech/ilwp/privacidade/
 - [Fox Village, servidor MCP](https://www.nexora-labs.tech/mcp/fox-village): casas de pedra para férias na Serra do Caramulo (Portugal), disponibilidade e preços reais do site oficial, ligação de reserva direta. Transporte: Streamable HTTP, sem autenticação.
 - [Fox Village, OpenAPI](https://www.nexora-labs.tech/api/agentes/fox-village/openapi.json): a mesma informação em REST (GET /api/agentes/fox-village/disponibilidade?entrada=AAAA-MM-DD&saida=AAAA-MM-DD&pessoas=N).
 

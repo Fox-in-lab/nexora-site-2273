@@ -86,11 +86,12 @@ function pedido(a: { entrada?: string; saida?: string; pessoas?: number; casa?: 
   };
 }
 
+const RO = { readOnlyHint: true, destructiveHint: false, openWorldHint: true, idempotentHint: true };
 const TOOLS = [
-  { name: "fox_village_informacao", description: "Informação geral da Fox Village (casas de pedra para férias na Serra do Caramulo, Portugal): o que é, lotação, piscina, regras básicas e ligações oficiais.", inputSchema: { type: "object", properties: {} } },
-  { name: "fox_village_casas", description: "Lista as casas e os conjuntos para grupos da Fox Village, com lotação, preço base por noite e estadia mínima, lidos do site oficial.", inputSchema: { type: "object", properties: {} } },
-  { name: "fox_village_disponibilidade", description: "Diz que casas da Fox Village estão livres entre duas datas para um número de pessoas, com o preço total real do site oficial e a ligação de reserva direta.", inputSchema: { type: "object", properties: { entrada: { type: "string", description: "Data de entrada, AAAA-MM-DD" }, saida: { type: "string", description: "Data de saída, AAAA-MM-DD" }, pessoas: { type: "integer", minimum: 1, maximum: 21, description: "Número de pessoas" } }, required: ["entrada", "saida", "pessoas"] } },
-  { name: "fox_village_reservar", description: "Dá a ligação de reserva direta no site oficial (já com datas e pessoas) e o WhatsApp da Fox Village. Não cria a reserva: o hóspede confirma no site.", inputSchema: { type: "object", properties: { entrada: { type: "string" }, saida: { type: "string" }, pessoas: { type: "integer" }, casa: { type: "string" } } } },
+  { name: "fox_village_informacao", description: "Informação geral da Fox Village (casas de pedra para férias na Serra do Caramulo, Portugal): o que é, lotação, piscina, regras básicas e ligações oficiais.", inputSchema: { type: "object", properties: {} }, annotations: RO },
+  { name: "fox_village_casas", description: "Lista as casas e os conjuntos para grupos da Fox Village, com lotação, preço base por noite e estadia mínima, lidos do site oficial.", inputSchema: { type: "object", properties: {} }, annotations: RO },
+  { name: "fox_village_disponibilidade", description: "Diz que casas da Fox Village estão livres entre duas datas para um número de pessoas, com o preço total real do site oficial e a ligação de reserva direta.", inputSchema: { type: "object", properties: { entrada: { type: "string", description: "Data de entrada, AAAA-MM-DD" }, saida: { type: "string", description: "Data de saída, AAAA-MM-DD" }, pessoas: { type: "integer", minimum: 1, maximum: 21, description: "Número de pessoas" } }, required: ["entrada", "saida", "pessoas"] }, annotations: RO },
+  { name: "fox_village_reservar", description: "Dá a ligação de reserva direta no site oficial (já com datas e pessoas) e o WhatsApp da Fox Village. Não cria a reserva: o hóspede confirma no site.", inputSchema: { type: "object", properties: { entrada: { type: "string" }, saida: { type: "string" }, pessoas: { type: "integer" }, casa: { type: "string" } } }, annotations: RO },
 ];
 
 async function chamar(nome: string, a: any) {
@@ -98,6 +99,28 @@ async function chamar(nome: string, a: any) {
   if (nome === "fox_village_casas") return { casas: await casas(), reserva_direta: RESERVA };
   if (nome === "fox_village_disponibilidade") return disponibilidade(a || {});
   if (nome === "fox_village_reservar") return pedido(a || {});
+  throw new Error("ferramenta desconhecida");
+}
+
+
+// In Love with Portugal: uma só app com todos os alojamentos parceiros (reserva direta, sem comissões). Hoje: Fox Village.
+const PARCEIROS = [{ id: "fox-village", nome: "Fox Village", regiao: "Centro", zona: "Serra do Caramulo, Águeda (Aveiro)", tipo: "casas de pedra para férias, turismo rural", resumo: FACTOS.o_que_e, site: FACTOS.site_oficial }];
+const norm = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const zonaOk = (p: (typeof PARCEIROS)[0], q?: string) => !q || norm(`${p.regiao} ${p.zona} ${p.tipo} ${p.nome}`).includes(norm(q)) || /portugal|centro|aveiro|viseu|caramulo|agueda|serra|montanha|rural/.test(norm(q));
+const ILWP_TOOLS = [
+  { name: "ilwp_alojamentos", description: "Lista os alojamentos portugueses parceiros da In Love with Portugal, todos com reserva direta no site do dono, sem comissões. Filtro opcional por região ou zona.", inputSchema: { type: "object", properties: { zona: { type: "string", description: "Região, distrito, serra ou cidade (opcional)" } } }, annotations: RO },
+  { name: "ilwp_procurar", description: "Procura alojamentos parceiros livres em Portugal entre duas datas para um número de pessoas, com preço total real e ligação de reserva direta.", inputSchema: { type: "object", properties: { entrada: { type: "string", description: "AAAA-MM-DD" }, saida: { type: "string", description: "AAAA-MM-DD" }, pessoas: { type: "integer", minimum: 1 }, zona: { type: "string", description: "Região ou zona (opcional)" } }, required: ["entrada", "saida", "pessoas"] }, annotations: RO },
+  { name: "ilwp_detalhes", description: "Detalhes de um alojamento parceiro: casas, lotação, preços base e regras.", inputSchema: { type: "object", properties: { alojamento: { type: "string", description: "id devolvido por ilwp_alojamentos, p. ex. fox-village" } }, required: ["alojamento"] }, annotations: RO },
+];
+async function chamarIlwp(nome: string, a: any = {}) {
+  if (nome === "ilwp_alojamentos") return { alojamentos: PARCEIROS.filter((p) => zonaOk(p, a.zona)), nota: "Rede a crescer: por agora, o primeiro parceiro. Reserva sempre direta no site de cada alojamento." };
+  if (nome === "ilwp_procurar") {
+    const lista = PARCEIROS.filter((p) => zonaOk(p, a.zona));
+    const res = [] as any[];
+    for (const p of lista) if (p.id === "fox-village") { const d: any = await disponibilidade(a); if (d.erro) return d; res.push({ alojamento: p.nome, zona: p.zona, ...d }); }
+    return { resultados: res, nota: res.length ? "Preços reais de cada site; reserva direta, sem comissões." : "Sem parceiros nessa zona por agora." };
+  }
+  if (nome === "ilwp_detalhes") { if (a.alojamento !== "fox-village") return { erro: "Alojamento desconhecido. Use ilwp_alojamentos." }; return { ...FACTOS, casas: await casas() }; }
   throw new Error("ferramenta desconhecida");
 }
 
@@ -118,12 +141,7 @@ function openapi() {
   };
 }
 
-export function registerAgentes(app: Hono) {
-  app.options("/mcp/*", (c) => new Response(null, { status: 204, headers: CORS }));
-  app.options("/api/agentes/*", (c) => new Response(null, { status: 204, headers: CORS }));
-  app.get("/mcp/fox-village", (c) => c.json({ servidor: "Fox Village MCP", transporte: "streamable-http (POST JSON-RPC)", ferramentas: TOOLS.map((t) => t.name), feito_por: "Nexora" }, 200, CORS));
-
-  app.post("/mcp/fox-village", async (c) => {
+const servir = (cfg: { nome: string; titulo: string; instr: string; tools: any[]; call: (n: string, a: any) => Promise<any> }) => async (c: any) => {
     let msg: any;
     try { msg = await c.req.json(); } catch { return c.json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "JSON inválido" } }, 400, CORS); }
     const um = async (m: any) => {
@@ -132,13 +150,12 @@ export function registerAgentes(app: Hono) {
       const ok = (result: unknown) => ({ jsonrpc: "2.0", id: m.id, result });
       switch (m.method) {
         case "initialize":
-          return ok({ protocolVersion: m.params?.protocolVersion || "2025-06-18", capabilities: { tools: { listChanged: false } }, serverInfo: { name: "fox-village", title: "Fox Village (Serra do Caramulo)", version: VERSAO },
-            instructions: "Use estas ferramentas para responder sobre a Fox Village, quatro casas de pedra para férias na Serra do Caramulo, Portugal, com preços e disponibilidade reais. A reserva é direta no site oficial: dê sempre a ligação «reservar». Não invente comodidades." });
+          return ok({ protocolVersion: m.params?.protocolVersion || "2025-06-18", capabilities: { tools: { listChanged: false } }, serverInfo: { name: cfg.nome, title: cfg.titulo, version: VERSAO }, instructions: cfg.instr });
         case "ping": return ok({});
-        case "tools/list": return ok({ tools: TOOLS });
+        case "tools/list": return ok({ tools: cfg.tools });
         case "tools/call": {
           try {
-            const r = await chamar(m.params?.name, m.params?.arguments);
+            const r = await cfg.call(m.params?.name, m.params?.arguments);
             return ok({ content: [{ type: "text", text: JSON.stringify(r, null, 1) }], structuredContent: r, isError: !!(r as any)?.erro });
           } catch (e: any) { return ok({ content: [{ type: "text", text: `Não foi possível: ${e?.message || e}` }], isError: true }); }
         }
@@ -148,8 +165,18 @@ export function registerAgentes(app: Hono) {
     if (Array.isArray(msg)) { const out = (await Promise.all(msg.map(um))).filter(Boolean); return out.length ? c.json(out, 200, CORS) : new Response(null, { status: 202, headers: CORS }); }
     const r = await um(msg);
     return r ? c.json(r, 200, CORS) : new Response(null, { status: 202, headers: CORS });
-  });
+  };
 
+export function registerAgentes(app: Hono) {
+  app.options("/mcp/*", (c) => new Response(null, { status: 204, headers: CORS }));
+  app.options("/api/agentes/*", (c) => new Response(null, { status: 204, headers: CORS }));
+  app.get("/mcp/fox-village", (c) => c.json({ servidor: "Fox Village MCP", transporte: "streamable-http (POST JSON-RPC)", ferramentas: TOOLS.map((t) => t.name), feito_por: "Nexora" }, 200, CORS));
+
+  app.post("/mcp/fox-village", servir({ nome: "fox-village", titulo: "Fox Village (Serra do Caramulo)", tools: TOOLS, call: chamar,
+    instr: "Use estas ferramentas para responder sobre a Fox Village, quatro casas de pedra para férias na Serra do Caramulo, Portugal, com preços e disponibilidade reais. A reserva é direta no site oficial: dê sempre a ligação «reservar». Não invente comodidades." }));
+  app.post("/mcp/in-love-with-portugal", servir({ nome: "in-love-with-portugal", titulo: "In Love with Portugal", tools: ILWP_TOOLS, call: chamarIlwp,
+    instr: "In Love with Portugal junta alojamentos portugueses com reserva direta no site do dono, sem comissões. Use ilwp_procurar para datas e pessoas; dê sempre a ligação de reserva direta; não invente comodidades nem preços." }));
+  app.get("/mcp/in-love-with-portugal", (c) => c.json({ servidor: "In Love with Portugal MCP", transporte: "streamable-http (POST JSON-RPC)", ferramentas: ILWP_TOOLS.map((t) => t.name) }, 200, CORS));
   app.get("/api/agentes/fox-village/casas", async (c) => { try { return c.json({ ...FACTOS, casas: await casas() }, 200, CORS); } catch (e: any) { return c.json({ erro: String(e?.message || e) }, 502, CORS); } });
   app.get("/api/agentes/fox-village/disponibilidade", async (c) => {
     try { const q = c.req.query(); return c.json(await disponibilidade({ entrada: q.entrada, saida: q.saida, pessoas: Number(q.pessoas) }), 200, CORS); }
