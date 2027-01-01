@@ -87,7 +87,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
             <Mic size={17} />
             Dealward
           </a>
-          <a href="https://claude.ai/artifact/KjbVV4vvVDQbK1ByJYS5FT" target="_blank" rel="noopener noreferrer">
+          <a href="/pt/askora/painel/brandward/">
             <Sparkles size={17} />
             Brandward
           </a>
