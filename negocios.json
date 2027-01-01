@@ -439,5 +439,178 @@
    "es": "Empresa de animación turística de São Pedro do Sul, entre los operadores de la región de Viseu Dão Lafões.",
    "fr": "Entreprise d'animation touristique de São Pedro do Sul, parmi les opérateurs de la région Viseu Dão Lafões."
   }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "pontos-de-interesse",
+  "slug": "acert-tondela",
+  "name": "ACERT - Associação Cultural e Recreativa de Tondela",
+  "address": "Rua Dr. Ricardo Mota, Tondela",
+  "phone": "+351 232 814 400",
+  "website": "https://www.acert.pt",
+  "tags": [
+   "cultura",
+   "Tondela"
+  ],
+  "added": "2027-01-01",
+  "source": "https://turismodocentro.pt/wp-content/uploads/2024/02/Guia-Subregional-Viseu-Dao-Lafoes_2024.pdf",
+  "desc": {
+   "pt": "Associação cultural e recreativa com sede em Tondela, na Rua Dr. Ricardo Mota.",
+   "en": "A cultural and recreational association based in Tondela, on Rua Dr. Ricardo Mota.",
+   "es": "Asociación cultural y recreativa con sede en Tondela, en la Rua Dr. Ricardo Mota.",
+   "fr": "Association culturelle et récréative installée à Tondela, dans la Rua Dr. Ricardo Mota."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "pontos-de-interesse",
+  "slug": "tear-linho-burel-caramulo",
+  "name": "Tear - Centro Interpretativo do Linho e do Burel da Serra do Caramulo",
+  "address": "Sacorelhe, Ventosa, Vouzela",
+  "phone": "+351 232 740 740",
+  "website": "",
+  "tags": [
+   "linho",
+   "burel",
+   "Vouzela"
+  ],
+  "added": "2027-01-01",
+  "source": "https://turismodocentro.pt/wp-content/uploads/2024/02/Guia-Subregional-Viseu-Dao-Lafoes_2024.pdf",
+  "desc": {
+   "pt": "Centro interpretativo em Sacorelhe, Ventosa, dedicado ao linho e ao burel da Serra do Caramulo.",
+   "en": "An interpretation centre in Sacorelhe, Ventosa, devoted to the linen and burel wool cloth of the Serra do Caramulo.",
+   "es": "Centro de interpretación en Sacorelhe, Ventosa, dedicado al lino y al burel de la Serra do Caramulo.",
+   "fr": "Centre d'interprétation à Sacorelhe, Ventosa, consacré au lin et au burel de la Serra do Caramulo."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "servicos-locais",
+  "slug": "termas-de-sangemil",
+  "name": "Termas de Sangemil",
+  "address": "Sangemil, Lajeosa do Dão, Tondela",
+  "phone": "+351 232 672 460",
+  "website": "",
+  "tags": [
+   "termas",
+   "Tondela"
+  ],
+  "added": "2027-01-01",
+  "source": "https://turismodocentro.pt/wp-content/uploads/2024/02/Guia-Subregional-Viseu-Dao-Lafoes_2024.pdf",
+  "desc": {
+   "pt": "Estância termal em Sangemil, na zona de Lajeosa do Dão, no concelho de Tondela.",
+   "en": "A thermal spa in Sangemil, in the Lajeosa do Dão area of the municipality of Tondela.",
+   "es": "Balneario termal en Sangemil, en la zona de Lajeosa do Dão, municipio de Tondela.",
+   "fr": "Station thermale à Sangemil, dans le secteur de Lajeosa do Dão, commune de Tondela."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "gastronomia",
+  "slug": "salpoente",
+  "name": "Salpoente",
+  "address": "Cais de São Roque, 83, 3800-256 Aveiro",
+  "phone": "+351 234 382 674",
+  "website": "https://salpoente.pt",
+  "tags": [
+   "restaurante",
+   "antigo armazém de sal"
+  ],
+  "added": "2027-01-01",
+  "source": "https://guide.michelin.com/pt/pt_PT/aveiro-region/aveiro/restaurant/salpoente",
+  "desc": {
+   "pt": "Restaurante de cozinha moderna instalado num antigo armazém de sal, virado para o canal de São Roque.",
+   "en": "A modern cuisine restaurant set in a former salt warehouse facing the São Roque canal.",
+   "es": "Restaurante de cocina moderna en un antiguo almacén de sal, frente al canal de São Roque.",
+   "fr": "Restaurant de cuisine moderne installé dans un ancien entrepôt à sel, face au canal de São Roque."
+  }
+ },
+ {
+  "region": "aveiro",
+  "category": "pontos-de-interesse",
+  "slug": "museu-maritimo-de-ilhavo",
+  "name": "Museu Marítimo de Ílhavo",
+  "address": "Avenida Dr. Rocha Madahil, 193, 3830-193 Ílhavo",
+  "phone": "+351 234 329 990",
+  "website": "https://museumaritimo.cm-ilhavo.pt",
+  "tags": [
+   "museu",
+   "mar",
+   "Ílhavo"
+  ],
+  "added": "2027-01-01",
+  "source": "https://museumaritimo.cm-ilhavo.pt/museumaritimo/uploads/writer_file/document/1200/servico_educativo_e_mediacao_2025_2026.pdf",
+  "desc": {
+   "pt": "Museu de Ílhavo dedicado ao mar, com serviço educativo e outros polos na Gafanha da Nazaré e na cidade.",
+   "en": "A maritime museum in Ílhavo, with an education service and further sites in Gafanha da Nazaré and in the town.",
+   "es": "Museo de Ílhavo dedicado al mar, con servicio educativo y otras sedes en Gafanha da Nazaré y en la ciudad.",
+   "fr": "Musée d'Ílhavo consacré à la mer, avec un service éducatif et d'autres sites à Gafanha da Nazaré et en ville."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "palacio-dos-condes-de-anadia",
+  "name": "Palácio dos Condes de Anadia",
+  "address": "Largo Conde Anadia, 3530-129 Mangualde",
+  "phone": "+351 232 622 138",
+  "website": "https://www.palacioanadiamangualde.com",
+  "tags": [
+   "palácio",
+   "enoturismo",
+   "Mangualde"
+  ],
+  "added": "2027-01-01",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Palácio em Mangualde que integra o guia de enoturismo da região Viseu Dão Lafões.",
+   "en": "A palace in Mangualde featured in the wine tourism guide of the Viseu Dão Lafões region.",
+   "es": "Palacio de Mangualde incluido en la guía de enoturismo de la región de Viseu Dão Lafões.",
+   "fr": "Palais de Mangualde présenté dans le guide d'œnotourisme de la région Viseu Dão Lafões."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "quinta-da-boica",
+  "name": "Quinta da Boiça",
+  "address": "Quinta da Boiça, 3525-058 Canas de Senhorim",
+  "phone": "+351 232 671 397",
+  "website": "https://www.quintadaboica.com",
+  "tags": [
+   "vinho",
+   "Dão",
+   "Nelas"
+  ],
+  "added": "2027-01-01",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Quinta em Canas de Senhorim, no concelho de Nelas, que integra o guia de enoturismo de Viseu Dão Lafões.",
+   "en": "A wine estate in Canas de Senhorim, Nelas, featured in the Viseu Dão Lafões wine tourism guide.",
+   "es": "Finca vinícola en Canas de Senhorim, Nelas, incluida en la guía de enoturismo de Viseu Dão Lafões.",
+   "fr": "Domaine viticole à Canas de Senhorim, Nelas, présenté dans le guide d'œnotourisme de Viseu Dão Lafões."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "pontos-de-interesse",
+  "slug": "caminhos-cruzados",
+  "name": "Caminhos Cruzados",
+  "address": "Rua do Carvalhal, 50, 3520-011 Algeraz",
+  "phone": "+351 232 940 195",
+  "website": "https://www.caminhoscruzados.net",
+  "tags": [
+   "vinho",
+   "Dão",
+   "Nelas"
+  ],
+  "added": "2027-01-01",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_ENOTURISMO_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Produtor de vinho em Algeraz, no concelho de Nelas, com contacto próprio para visitas de enoturismo.",
+   "en": "A wine producer in Algeraz, Nelas, with its own contact for wine tourism visits.",
+   "es": "Productor de vino en Algeraz, Nelas, con contacto propio para visitas de enoturismo.",
+   "fr": "Producteur de vin à Algeraz, Nelas, avec un contact dédié aux visites d'œnotourisme."
+  }
  }
 ]
