@@ -165,6 +165,18 @@ export function registerSubscricoes(app: Hono) {
     return c.json({ subscricoes: results }, 200, { "cache-control": "no-store" });
   });
 
+  // Backoffice: cancelar uma subscrição a pedido do cliente (o estado chega depois pelo aviso do PayPal).
+  app.post("/api/subscricoes/cancelar", async (c) => {
+    if (!(await eAdmin(c.req.raw.headers))) return c.json({ erro: "Sem acesso" }, 403);
+    const env = c.env as Env; lerChaves(env);
+    const b: any = await c.req.json().catch(() => ({}));
+    const r = await env.DB.prepare("SELECT paypal_id FROM subscricoes WHERE ref=?").bind(String(b.ref ?? "")).first();
+    if (!r?.paypal_id) return c.json({ erro: "Subscrição não encontrada" }, 404);
+    await pp(`/v1/billing/subscriptions/${encodeURIComponent(r.paypal_id)}/cancel`, { method: "POST", body: { reason: String(b.motivo ?? "Pedido do cliente").slice(0, 120) } }).catch((e) => { if (!(e instanceof ErroPP && e.status === 422)) throw e; });
+    const s = await sincronizar(env, r.paypal_id);
+    return c.json({ ok: true, estado: s.status });
+  });
+
   // Uma vez por ambiente, no backoffice: regista o aviso de retorno no PayPal e devolve o id para PAYPAL_WEBHOOK_ID.
   app.post("/api/subscricoes/ligar-webhook", async (c) => {
     if (!(await eAdmin(c.req.raw.headers))) return c.json({ erro: "Sem acesso" }, 403);
