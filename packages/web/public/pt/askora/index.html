@@ -30,10 +30,10 @@
 <header id="hdr">
  <div class="hwrap">
   <a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/logo-fino.svg" alt="Nexora" width="153" height="22"></a>
-  <nav class="main" aria-label="Navegação principal"><a href="/pt/">Início</a><a href="#conversas">Conversas</a><a href="#como">Como trabalha</a><a href="#estado">Em que ponto está</a><a href="#perguntas">Perguntas</a><a class="hpill" href="#falar">Quero ser avisado <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a></nav>
+  <nav class="main" aria-label="Navegação principal"><a href="/pt/">Início</a><a href="#conversas">Conversas</a><a href="#como">Como trabalha</a><a href="#agenda">Agenda</a><a href="#estado">Em que ponto está</a><a href="#perguntas">Perguntas</a><a class="hpill" href="#falar">Quero ser avisado <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg></a></nav>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
  </div>
- <div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="#conversas">Conversas</a><a href="#como">Como trabalha</a><a href="#estado">Em que ponto está</a><a href="#perguntas">Perguntas</a><a href="#falar">Quero ser avisado</a></div>
+ <div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="#conversas">Conversas</a><a href="#como">Como trabalha</a><a href="#agenda">Agenda</a><a href="#estado">Em que ponto está</a><a href="#perguntas">Perguntas</a><a href="#falar">Quero ser avisado</a></div>
 </header>
 <main id="conteudo">
 <section class="ihero" aria-label="Apresentação">
@@ -67,22 +67,30 @@
  </div>
 </section>
 
-<section class="sec tint" id="estado">
+<section class="sec tint" id="agenda">
  <div class="wrap grid2">
-  <div class="rv"><p class="eyebrow">03 / Em que ponto está</p><h2 style="margin-top:26px">Em ensaio, <em>com a nossa casa.</em></h2><p class="lead">A Askora está montada com os conhecimentos da Fox Village, na Serra do Caramulo, que é do mesmo dono.</p></div>
+  <div class="rv"><p class="eyebrow">03 / Agenda · em ensaio</p><h2 style="margin-top:26px">Mostra as horas livres. <em>Regista o pedido.</em></h2><p class="lead">Quem quer marcar escolhe o serviço, o dia e a hora na própria conversa. Serve para oficinas, cabeleireiros, obras ao domicílio e qualquer negócio que trabalhe com hora marcada.</p>
+   <ul class="list"><li>Conta com a duração do serviço, o seu horário e os dias fechados</li><li>A hora pedida fica logo guardada, para não a dar a duas pessoas</li><li>Confirma ou recusa no painel, e a pessoa é avisada por WhatsApp</li><li>Se preferir, as marcações ficam confirmadas sozinhas</li><li>Junta à mão as marcações que recebe por telefone</li></ul></div>
+  <div class="box rv"><h3 style="margin-bottom:22px">Oficina: marcar uma revisão</h3><div class="chat"><p class="me">Boa noite. Têm vaga para uma revisão na terça?</p><p class="ia">Boa noite. Sou a assistente virtual da oficina. Na terça há às 09:00, às 11:00 e às 15:00. Qual lhe dá mais jeito?<small>Assistente · IA</small></p><p class="me">Às 15h. Chamo-me Ana.</p><p class="ia">O pedido ficou registado para terça, às 15:00. A oficina confirma por aqui.<small>Assistente · IA</small></p></div><p class="note">Conversa de exemplo. O aviso de confirmação segue pelo WhatsApp até 24 horas depois da última mensagem da pessoa; é uma regra da Meta. Lançamento previsto em breve.</p></div>
+ </div>
+</section>
+
+<section class="sec" id="estado">
+ <div class="wrap grid2">
+  <div class="rv"><p class="eyebrow">04 / Em que ponto está</p><h2 style="margin-top:26px">Em ensaio, <em>com a nossa casa.</em></h2><p class="lead">A Askora está montada com os conhecimentos da Fox Village, na Serra do Caramulo, que é do mesmo dono.</p></div>
   <div class="box rv">
    <h3>Já faz</h3>
    <ul class="list"><li>Responde a partir da base de conhecimento</li><li>Percebe mensagens de voz, fotografias e vídeos, e responde por escrito</li><li>Vê datas livres e preços reais da nossa aldeia, e deixa o pedido pronto para confirmar</li><li>Cala-se quando o dono responde</li><li>Avisa quando é preciso uma pessoa</li><li>Guarda os dados na União Europeia</li></ul>
    <h3 style="margin-top:38px">Em ensaio e a chegar</h3>
    <p style="color:#C9CACD;font-size:14px;margin:8px 0 14px">Lançamento previsto em breve.</p>
-   <ul class="list"><li>Atender no número que já usa, com a aplicação no telemóvel</li><li>Conversas reais, a começar pelas nossas casas</li><li>Instagram e Messenger</li></ul>
+   <ul class="list"><li>Atender no número que já usa, com a aplicação no telemóvel</li><li>Conversas reais, a começar pelas nossas casas</li><li>Agenda, com horas livres e pedidos de marcação</li><li>Instagram e Messenger</li></ul>
   </div>
  </div>
 </section>
 
-<section class="sec" id="custos">
+<section class="sec tint" id="custos">
  <div class="wrap grid2">
-  <div class="rv"><p class="eyebrow">04 / Serviço e custos</p><h2 style="margin-top:26px">Nós montamos. <em>Nós revemos.</em></h2><p class="lead">Não recebe um programa para aprender a usar. Tratamos da montagem e ficamos por perto depois.</p>
+  <div class="rv"><p class="eyebrow">05 / Serviço e custos</p><h2 style="margin-top:26px">Nós montamos. <em>Nós revemos.</em></h2><p class="lead">Não recebe um programa para aprender a usar. Tratamos da montagem e ficamos por perto depois.</p>
    <ul class="list"><li>Com a sua autorização, lemos conversas antigas do seu negócio para saber o que os clientes perguntam mesmo</li><li>Escrevemos a base de conhecimento consigo, sem nomes nem contactos de clientes</li><li>Testamos com vinte perguntas antes de alguém a ver</li><li>Revemos as respostas todas as semanas</li><li>A base de conhecimento é sua. Se um dia sair, leva-a consigo</li></ul></div>
   <div class="box rv">
    <h3>O que a Meta cobra à parte</h3>
@@ -93,10 +101,10 @@
  </div>
 </section>
 
-<section class="sec tint" id="perguntas">
+<section class="sec" id="perguntas">
  <div class="wrap grid2">
-  <div class="rv"><p class="eyebrow">05 / Perguntas</p><h2 style="margin-top:26px">Antes de <em>perguntar.</em></h2></div>
-  <div class="rv"><details><summary>Posso ficar com o meu número?</summary><p>É esse o objetivo. Confirmamo-lo consigo antes de mexer no seu número.</p></details><details><summary>Confirma reservas ou marcações?</summary><p>Não. Recolhe o que é preciso e passa-lhe o pedido. Reservas, marcações e pagamentos ficam consigo.</p></details><details><summary>E se ela se enganar?</summary><p>Pode acontecer. Por isso não inventa preços nem ligações, e pode desligá-la quando quiser.</p></details><details><summary>E se eu quiser sair?</summary><p>Entregamos-lhe a base de conhecimento num documento que pode abrir e usar noutro lado. O texto é seu desde o primeiro dia.</p></details><details><summary>O que muda para quem escreve?</summary><p>Nada. Escreve para o WhatsApp de sempre e é informado de que está a falar com uma IA.</p></details><details><summary>Quanto custa?</summary><p>Depende do caso. Recebe o preço por escrito antes de decidir, com uma estimativa do que a Meta cobra à parte. Num negócio com menos de 1.000 respostas por mês, essa parte costuma ser zero.</p></details><details><summary>Há fidelização?</summary><p>Não. Paga ao mês e pode parar quando quiser.</p></details></div>
+  <div class="rv"><p class="eyebrow">06 / Perguntas</p><h2 style="margin-top:26px">Antes de <em>perguntar.</em></h2></div>
+  <div class="rv"><details><summary>Posso ficar com o meu número?</summary><p>É esse o objetivo. Confirmamo-lo consigo antes de mexer no seu número.</p></details><details><summary>Confirma reservas ou marcações?</summary><p>Por regra, não: recolhe o que é preciso, passa-lhe o pedido e é você quem confirma. Com a agenda, pode escolher que as marcações fiquem confirmadas sozinhas. Reservas de estadia e pagamentos ficam sempre consigo.</p></details><details><summary>E se ela se enganar?</summary><p>Pode acontecer. Por isso não inventa preços nem ligações, e pode desligá-la quando quiser.</p></details><details><summary>E se eu quiser sair?</summary><p>Entregamos-lhe a base de conhecimento num documento que pode abrir e usar noutro lado. O texto é seu desde o primeiro dia.</p></details><details><summary>O que muda para quem escreve?</summary><p>Nada. Escreve para o WhatsApp de sempre e é informado de que está a falar com uma IA.</p></details><details><summary>Quanto custa?</summary><p>Depende do caso. Recebe o preço por escrito antes de decidir, com uma estimativa do que a Meta cobra à parte. Num negócio com menos de 1.000 respostas por mês, essa parte costuma ser zero.</p></details><details><summary>Há fidelização?</summary><p>Não. Paga ao mês e pode parar quando quiser.</p></details></div>
  </div>
 </section>
 
