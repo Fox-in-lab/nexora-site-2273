@@ -7,6 +7,7 @@
 import type { Hono } from "hono";
 import { auth, adminEmail } from "../auth";
 export { TABELAS } from "./subscricoes-tabelas";
+import { avisarNovo, confirmarCliente } from "./subscricoes-email";
 
 type Modo = "subscrever" | "reservar" | "pedido";
 export const CATALOGO: { id: string; nome: string; resumo: string; centimos: number; modo: Modo; unidade?: string; pagina?: string }[] = [
@@ -87,11 +88,24 @@ async function eAdmin(headers: Headers) {
   return !!s && s.user.email.toLowerCase() === adminEmail && !!s.user.emailVerified;
 }
 const estadoPP: Record<string, string> = { APPROVAL_PENDING: "a aguardar aprovação", APPROVED: "aprovada", ACTIVE: "ativa", SUSPENDED: "suspensa", CANCELLED: "cancelada", EXPIRED: "terminada" };
-async function sincronizar(env: Env, id: string) {
+async function sincronizar(env: Env, id: string, origem = "https://www.nexora-labs.tech") {
   const s = await pp(`/v1/billing/subscriptions/${encodeURIComponent(id)}`);
   await env.DB.prepare("UPDATE subscricoes SET estado=?, proxima=?, atualizado=? WHERE paypal_id=?").bind(estadoPP[s.status] ?? String(s.status).toLowerCase(), s.billing_info?.next_billing_time ?? null, Date.now(), id).run();
+  if (s.status === "ACTIVE" && s.custom_id) await notificar(env, s.custom_id, "ativa", origem);
   return s;
 }
+// Envia o aviso interno e a confirmação ao cliente uma só vez por referência e momento ("novo" ou "ativa").
+async function notificar(env: Env, ref: string, momento: "novo" | "ativa", origem: string) {
+  try {
+    const ok = await env.DB.prepare("INSERT OR IGNORE INTO subscricoes_avisos (ref, tipo, quando) VALUES (?,?,?)").bind(ref, momento, Date.now()).run();
+    if (!ok?.meta?.changes) return;
+    const l = await env.DB.prepare("SELECT * FROM subscricoes WHERE ref=?").bind(ref).first();
+    if (!l) return;
+    const nome = CATALOGO.find((p) => p.id === l.produto)?.nome ?? l.produto;
+    await Promise.all([avisarNovo(env, l, nome, origem), confirmarCliente(env, l, nome, origem)]);
+  } catch (e) { console.error("[notificar]", e); }
+}
+const depois = (c: any, p: Promise<unknown>) => { try { c.executionCtx.waitUntil(p); } catch { /* sem contexto */ } };
 const abre = (url: URL) => ambiente() === "live" || url.searchParams.get("ensaio") === "1";
 
 export function registerSubscricoes(app: Hono) {
@@ -115,7 +129,7 @@ export function registerSubscricoes(app: Hono) {
     const pagar = prod.modo === "subscrever" && configurado() && abre(u);
     await env.DB.prepare("INSERT INTO subscricoes (id, ref, token, produto, modo, centimos, nome, email, telefone, negocio, nif, notas, ambiente, estado, criado, atualizado) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)")
       .bind(id, ref, t, prod.id, pagar ? "subscrever" : prod.modo === "subscrever" ? "pedido" : prod.modo, prod.centimos, nome, email, cortar(b.telefone, 40) || null, cortar(b.negocio, 160) || null, cortar(b.nif, 20) || null, cortar(b.notas, 800) || null, pagar ? ambiente() : null, pagar ? "a aguardar aprovação" : prod.modo === "reservar" ? "lugar reservado" : "pedido recebido", agora, agora).run();
-    if (!pagar) return c.json({ ok: true, reserva: true, ref });
+    if (!pagar) { depois(c, notificar(env, ref, "novo", u.origin)); return c.json({ ok: true, reserva: true, ref }); }
     try {
       const planId = await plano(env, prod);
       const volta = `${u.origin}/api/subscricoes/retorno?ref=${ref}&t=${t}`;
@@ -138,7 +152,7 @@ export function registerSubscricoes(app: Hono) {
     const u = new URL(c.req.url), ref = u.searchParams.get("ref") ?? "", t = u.searchParams.get("t") ?? "";
     const row = await env.DB.prepare("SELECT paypal_id, token FROM subscricoes WHERE ref=?").bind(ref).first();
     if (!row || row.token !== t) return c.redirect("/pt/precos/", 302);
-    if (row.paypal_id) await sincronizar(env, row.paypal_id).catch(() => null);
+    if (row.paypal_id) await sincronizar(env, row.paypal_id, u.origin).catch(() => null);
     return c.redirect(`/pt/precos/obrigado/?ref=${encodeURIComponent(ref)}&t=${encodeURIComponent(t)}`, 302);
   });
 
