@@ -5,7 +5,7 @@
 ## Português (Portugal)
 - [Nexora em português](https://www.nexora-labs.tech/pt/): assistentes de IA para pequenos negócios
 - [Gestão de alojamento local e turismo rural com IA](https://www.nexora-labs.tech/pt/alojamento-local/): site, pedidos de estadia e assistente que responde aos hóspedes
-- [Assistente virtual para pequenos negócios](https://www.nexora-labs.tech/pt/solucoes/): o que a Nexora faz
+- [Soluções para pequenos negócios](https://www.nexora-labs.tech/pt/solucoes/): responder, aparecer e organizar; o que a Nexora faz
 - [Escritório no telemóvel](https://www.nexora-labs.tech/pt/escritorio/): assistente de IA no computador, comandado pelo telemóvel
 - [Visita virtual 3D](https://www.nexora-labs.tech/pt/visita-virtual/): visita a uma casa feita a partir de fotografias
 - [Feedable](https://www.nexora-labs.tech/pt/feedable/): agendador de publicações para Instagram e Facebook, em uso interno
