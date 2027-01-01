@@ -2,3 +2,5 @@
 /pt/ponteiro/* /pt/feedable/ 301
 /pt/sineta /pt/askora/ 301
 /pt/sineta/* /pt/askora/ 301
+/pt/reunioes-e-propostas /pt/dealward/ 301
+/pt/reunioes-e-propostas/* /pt/dealward/:splat 301

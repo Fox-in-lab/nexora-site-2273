@@ -85,7 +85,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
           </a>
           <a href="/pt/askora/painel/reunioes/">
             <Mic size={17} />
-            Reuniões
+            Dealward
           </a>
         </nav>
         <div className="bo-sidebar-bottom">
