@@ -13,6 +13,7 @@
 - [Steward](https://www.nexora-labs.tech/pt/steward/): contas a pagar e a receber de pequenos negócios, em ensaio
 - [Askora](https://www.nexora-labs.tech/pt/askora/): atendimento por IA no WhatsApp, com agenda para pedidos de marcação, em ensaio
 - [Findable](https://www.nexora-labs.tech/pt/findable/): alojamentos encontrados e reservados por assistentes de IA, com reserva direta; em piloto
+- [Reuniões e propostas](https://www.nexora-labs.tech/pt/reunioes-e-propostas/): grava a reunião com autorização, resume-a e prepara a proposta com os produtos e preços do negócio; em ensaio
 - [Guia: registo de alojamento local](https://www.nexora-labs.tech/pt/guias/registo-alojamento-local/)
 - [Guia: gestão de alojamento local, o que dá para automatizar](https://www.nexora-labs.tech/pt/guias/gestao-alojamento-local/)
 
