@@ -8,6 +8,7 @@ compatibility_flags = ["nodejs_compat"]
 [vars]
 PAYPAL_ENV = "live"
 PAYPAL_WEBHOOK_ID = "01G89196B90462932"
+PAYPAL_LIVE_WEBHOOK_ID = "3AL53226T26529048"
 
 [[d1_databases]]
 binding = "DB"
