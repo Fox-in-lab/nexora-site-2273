@@ -4,9 +4,9 @@ pages_build_output_dir = "packages/web/dist"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-# PayPal das subscrições: sandbox até o ensaio completo passar; só então "live" (ordem do Pedro).
+# PayPal das subscrições: ensaio sandbox aprovado a 01/01/2027; em "live" usa PAYPAL_LIVE_* (segredos na Cloudflare). PAYPAL_WEBHOOK_ID é o do sandbox.
 [vars]
-PAYPAL_ENV = "sandbox"
+PAYPAL_ENV = "live"
 PAYPAL_WEBHOOK_ID = "01G89196B90462932"
 
 [[d1_databases]]

@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Preços e subscrição | Nexora</title>
 <meta name="description" content="Preços mensais das soluções da Nexora, sem IVA (regime de isenção). Subscreva com PayPal, com 14 dias grátis, ou reserve lugar nas que estão em ensaio.">
-<meta name="robots" content="noindex">
 <link rel="canonical" href="https://www.nexora-labs.tech/pt/precos/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
@@ -39,7 +38,7 @@ dialog#fm::backdrop{background:rgba(0,0,0,.6)}dialog#fm h3{font-size:22px;margin
 <header id="hdr">
  <div class="hwrap">
   <a href="/pt/" aria-label="Nexora, página inicial"><img src="/pt/logo-fino.svg" alt="Nexora" width="153" height="22"></a>
-  <nav class="main" aria-label="Navegação principal"><a href="/pt/">Início</a><a href="/pt/solucoes/">Soluções</a><a href="#lista">Preços</a><a href="#perguntas">Perguntas</a></nav>
+  <nav class="main" aria-label="Navegação principal"><a href="/pt/">Início</a><a href="/pt/solucoes/">Soluções</a><a href="/pt/precos/">Preços</a><a href="#lista">Preços</a><a href="#perguntas">Perguntas</a></nav>
   <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
  </div>
  <div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="/pt/solucoes/">Soluções</a><a href="#lista">Preços</a><a href="#perguntas">Perguntas</a></div>
@@ -102,6 +101,7 @@ fx.onclick=()=>fm.close();f.addEventListener('submit',async ev=>{ev.preventDefau
  const x=await fetch('/api/subscricoes/pedido'+e,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(r=>r.json()).catch(()=>({erro:'Sem ligação. Tente de novo.'}));fb.disabled=false;
  if(x.aprovar){location.href=x.aprovar;return}if(x.erro){fe.textContent=x.erro;fe.hidden=false;return}
  fm.close();const a=document.getElementById(cur.id);a.querySelector('button').outerHTML='<p style="color:#bdf069;flex:none">Recebido. Enviamos-lhe um email em breve.</p>'});
+const h=location.hash.slice(1);if(h&&r.produtos.some(p=>p.id===h)){setTimeout(()=>{document.getElementById(h)?.scrollIntoView({block:'center'});document.querySelector(`[data-p="${h}"]`)?.click()},300)}
 if(q.get('cancelado'))iva.insertAdjacentHTML('afterend','<p class="fine">A subscrição no PayPal não foi concluída. Pode tentar de novo quando quiser.</p>')})();
 </script>
 </body>

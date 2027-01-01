@@ -28,7 +28,12 @@ const DIAS_GRATIS = 14;
 
 type Env = { DB: any } & Record<string, any>;
 const P = () => ((globalThis as any).process?.env ?? {}) as Record<string, string | undefined>;
-function lerChaves(env: Env) { for (const k of ["PAYPAL_ENV", "PAYPAL_CLIENT_ID", "PAYPAL_CLIENT_SECRET", "PAYPAL_WEBHOOK_ID"]) if (env[k] && !P()[k]) P()[k] = String(env[k]); }
+// Chaves: em "live" usam-se PAYPAL_LIVE_CLIENT_ID / PAYPAL_LIVE_CLIENT_SECRET / PAYPAL_LIVE_WEBHOOK_ID; em "sandbox", as sem LIVE.
+function lerChaves(env: Env) {
+  const live = String(env.PAYPAL_ENV ?? P().PAYPAL_ENV) === "live", k = (n: string) => String(env[live ? n.replace("PAYPAL_", "PAYPAL_LIVE_") : n] ?? "");
+  P().PAYPAL_ENV = live ? "live" : "sandbox";
+  for (const n of ["PAYPAL_CLIENT_ID", "PAYPAL_CLIENT_SECRET", "PAYPAL_WEBHOOK_ID"]) { const v = k(n); if (v) P()[n] = v; else delete P()[n]; }
+}
 const ambiente = () => (P().PAYPAL_ENV === "live" ? "live" : "sandbox");
 const configurado = () => !!(P().PAYPAL_CLIENT_ID && P().PAYPAL_CLIENT_SECRET);
 const base = () => (ambiente() === "live" ? "https://api-m.paypal.com" : "https://api-m.sandbox.paypal.com");
