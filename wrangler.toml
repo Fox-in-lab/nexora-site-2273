@@ -4,6 +4,10 @@ pages_build_output_dir = "packages/web/dist"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
+# PayPal das subscrições: sandbox até o ensaio completo passar; só então "live" (ordem do Pedro).
+[vars]
+PAYPAL_ENV = "sandbox"
+
 [[d1_databases]]
 binding = "DB"
 database_name = "nexora"
