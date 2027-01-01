@@ -70,7 +70,7 @@ async function disponibilidade(a: { entrada?: string; saida?: string; pessoas?: 
     total_pagando_ja_eur: r.quote.full?.totalCents ? eur(r.quote.full.totalCents) : undefined,
     reservar: ligacao(entrada, saida, pessoas),
   })).sort((x, y) => x.total_eur - y.total_eur);
-  const motivos = (j.results as any[]).filter((r) => r.brand === "fox-village" && !r.available).map((r) => ({ id: r.slug, nome: r.namePt, motivo: r.reason === "guests" ? "não cabe o grupo" : r.reason === "taken" ? "ocupada" : r.reason === "minNights" ? `mínimo de ${r.minNights} noites` : r.reason || "indisponível" }));
+  const motivos = (j.results as any[]).filter((r) => r.brand === "fox-village" && !r.available).map((r) => ({ id: r.slug, nome: r.namePt, motivo: r.reason === "guests" ? "não cabe o grupo" : "indisponível nestas datas" }));
   return {
     entrada, saida, pessoas, noites: j.nights, dia_entrada: j.checkInWeekday,
     disponiveis: opcoes, indisponiveis: motivos,
