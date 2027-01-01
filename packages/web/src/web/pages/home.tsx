@@ -74,7 +74,7 @@ export default function Home() {
 
       {FUTURE && <section className="evolve-section container" id="evolve">
         <div className="evolve-copy"><span className="eyebrow">NOW / EVOLVING, CONSTANTLY</span><h2><em>The village stays.</em><br />The technology moves.</h2>
-          <p className="lead">Fox Village, four stone houses in Portugal’s Serra do Caramulo and run by the same founder, is where we try everything first. The granite, the paths and the houses stay true to how they began.</p>
+          <p className="lead">Fox Village, four stone houses in Portugal’s Serra do Caramulo, is where we try everything first. The granite, the paths and the houses stay true to how they began.</p>
           <p>Around them, the tools change every month. We follow that pace on purpose, and we bring it to every project we build.</p>
           <div className="evolve-nora"><figure><img src="/nora/nora-loop-poster.webp" alt="Nora, first version" loading="lazy" /><figcaption>Nora · v1</figcaption></figure><span aria-hidden="true">→</span><figure><img src="/nora/nora-natural.jpg" alt="Nora, second version" loading="lazy" /><figcaption>Nora · v2</figcaption></figure><span aria-hidden="true">→</span><figure><img src="/nora/nora-v3.webp" alt="Nora, third version, almost human" loading="lazy" /><figcaption>Nora · v3 · today</figcaption></figure></div>
         </div>
