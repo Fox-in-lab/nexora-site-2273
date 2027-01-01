@@ -1,5 +1,6 @@
 /* Nexora — base partilhada pelas páginas em português (mesma linguagem da página inicial) */
 @font-face{font-family:"Poppins";src:url(/fonts/poppins-regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(/fonts/poppins-light.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:"Poppins";src:url(/fonts/poppins-medium.ttf) format("truetype");font-weight:500;font-display:swap}
 @font-face{font-family:"Cormorant";src:url(/fonts/cormorant-italic.ttf) format("truetype");font-style:italic;font-weight:400;font-display:swap}
 :root{--bg:#060709;--tx:#F3F2EE;--mu:#A2A4AA;--ln:#25272A;--cy:#53DCE9;--li:#BDF069;--pad:clamp(20px,5vw,72px)}
@@ -34,3 +35,13 @@
 .langs{display:flex;gap:8px;align-items:center;margin-left:22px}.langs a{display:block;width:24px;height:16px;border-radius:3px;overflow:hidden;opacity:.45;transition:opacity .2s}.langs a[aria-current]{opacity:1}.langs a:hover,.langs a:focus-visible{opacity:1}.langs svg{display:block;width:100%;height:100%}@media(max-width:900px){.langs{margin-left:auto;margin-right:10px}}
 
 @media(min-width:901px){#hdr nav.main{font-size:11px;gap:35px}#hdr .hpill{font-size:11px;padding:10px 18px;gap:18px}}
+
+/* Computador (01/01/2027): ecrãs de menor densidade engrossam a Poppins 400. Títulos em 300, letra pequena um pouco maior, como fica no telemóvel. */
+@media(min-width:901px){
+ body{font-synthesis:none;text-rendering:optimizeLegibility}
+ h1,h2,.hero h1,.evolve-copy h2{font-weight:300}
+ h1 em,h2 em{font-weight:400}
+ .lead,.evolve-copy .lead{font-size:14.5px;line-height:1.8}
+ .eyebrow{font-size:10px}
+ #hdr nav.main{font-size:12.5px}#hdr .hpill{font-size:12.5px}
+}

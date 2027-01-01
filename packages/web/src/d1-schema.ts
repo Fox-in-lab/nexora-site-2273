@@ -1,5 +1,6 @@
 // Generated from migrations-d1/0000_init.sql — applied once per worker start (idempotent).
-export const schemaStatements: string[] = [
+import { TABELAS } from './api/routes/subscricoes-tabelas';
+export const schemaStatements: string[] = [...TABELAS,
  "CREATE TABLE IF NOT EXISTS `project_ledger` (\n\t`id` text PRIMARY KEY NOT NULL,\n\t`quote_id` text NOT NULL,\n\t`kind` text NOT NULL,\n\t`category` text NOT NULL,\n\t`period` text DEFAULT 'development' NOT NULL,\n\t`description` text NOT NULL,\n\t`amount_cents` integer NOT NULL,\n\t`date` text NOT NULL,\n\t`created_at` integer NOT NULL,\n\tFOREIGN KEY (`quote_id`) REFERENCES `quotes`(`id`) ON UPDATE no action ON DELETE no action\n);",
  "CREATE TABLE IF NOT EXISTS `pricing_settings` (\n\t`id` text PRIMARY KEY NOT NULL,\n\t`data` text NOT NULL,\n\t`updated_at` integer NOT NULL\n);",
  "CREATE TABLE IF NOT EXISTS `proposal_shares` (\n\t`id` text PRIMARY KEY NOT NULL,\n\t`quote_id` text,\n\t`token_hash` text NOT NULL,\n\t`snapshot` text NOT NULL,\n\t`expires_at` integer NOT NULL,\n\t`revoked_at` integer,\n\t`created_at` integer NOT NULL,\n\tFOREIGN KEY (`quote_id`) REFERENCES `quotes`(`id`) ON UPDATE no action ON DELETE no action\n);",
