@@ -21,11 +21,10 @@
 <link rel="stylesheet" href="/pt/futuro/futuro.css?v=2">
 <script defer src="/nx-a.js"></script>
 <style>
-.vis{border:1px solid var(--ln);background:linear-gradient(160deg,#0d1012,#0a0c0e 60%,#0e1214);padding:clamp(22px,3vw,38px)}
-.vis .top{display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-size:13px;color:var(--mu)}.vis .top b{font:italic 400 40px/1 Cormorant,Georgia,serif;color:var(--tx)}
-.vis svg{display:block;width:100%;margin:22px 0 6px;overflow:visible}.vis text{font:400 12px Poppins,system-ui,sans-serif;fill:#A2A4AA}
-.orc{margin-top:18px;border-top:1px solid var(--ln)}.orc div{padding:12px 0;border-bottom:1px solid var(--ln);font-size:13.5px;color:#C9CACD}.orc p{display:flex;justify-content:space-between;gap:12px}.orc p span{color:var(--mu)}.orc i{display:block;height:3px;background:var(--ln);margin-top:9px}.orc i u{display:block;height:100%;background:var(--cy)}
-.vis table{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px;color:#C9CACD;font-variant-numeric:tabular-nums}.vis th{font-weight:400;font-size:11px;color:var(--mu);text-align:left;padding:0 0 10px}.vis td{border-top:1px solid var(--ln);padding:12px 8px 12px 0}.vis td:first-child{color:var(--mu);white-space:nowrap}.vis th:nth-child(n+3),.vis td:nth-child(n+3){text-align:right;white-space:nowrap;padding-right:0;padding-left:10px}.vis .in{color:var(--li)}.vis .min td{border-top-color:var(--cy)}.vis .min td:last-child{color:var(--cy)}
+.vis{border:1px solid var(--ln);background:linear-gradient(180deg,#0b1114,#070b0d);padding:clamp(22px,3vw,38px);border-radius:22px;overflow:hidden}
+.vis .fio{margin:6px calc(-1*clamp(22px,3vw,38px)) 0!important}.vis .fio{border-radius:0!important;background:radial-gradient(80% 70% at 58% 60%,#0a2429 0,#07101300 78%)!important}.vis .fio svg.g{width:100%;min-height:310px}
+.orc{margin-top:8px;border-top:1px solid var(--ln)}.orc div{padding:13px 0;font-size:13.5px;color:#C9CACD}.orc p{display:flex;justify-content:space-between;gap:12px}.orc p span{color:var(--mu)}.orc i{display:block;height:3px;border-radius:3px;background:#ffffff12;margin-top:10px}.orc i u{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#6fdedd2e,#6fdedd 78%,#f4fff9);box-shadow:0 0 14px -1px #6fdeddbf}.orc i u[style="width:0"]{box-shadow:none}
+.vis table{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px;color:#C9CACD;font-variant-numeric:tabular-nums}.vis th{font-weight:400;font-size:11px;color:var(--mu);text-align:left;padding:0 0 10px}.vis td{border-top:1px solid #ffffff12;padding:12px 8px 12px 0}.vis td:first-child{color:var(--mu);white-space:nowrap}.vis th:nth-child(n+3),.vis td:nth-child(n+3){text-align:right;white-space:nowrap;padding-right:0;padding-left:10px}.vis .in{color:var(--li)}.vis .min td{border-top-color:var(--cy)}.vis .min td:last-child{color:var(--cy)}
 @media(max-width:900px){.ihero .vis{margin-top:10px}}
 </style>
 </head>
@@ -49,7 +48,7 @@
    <div class="acts"><a class="cta" href="/pt/steward/app/">Experimentar o Steward <span aria-hidden="true">→</span></a><a class="under" href="/pt/steward/app/?exemplo">Ver com um exemplo <span aria-hidden="true">→</span></a></div>
    <p class="fine">Começa vazio, sem criar conta. O que escrever fica só no seu navegador.</p>
   </div>
-  <div class="vis rv"><div class="top"><span>Saldo hoje</span><b>1&nbsp;240 €</b></div><table><thead><tr><th>Data</th><th>A pagar e a receber</th><th>Valor</th><th>Fica com</th></tr></thead><tbody><tr><td>dia 5</td><td>Renda do espaço</td><td>−450 €</td><td>790 €</td></tr><tr><td>dia 8</td><td>Cliente Almeida</td><td class="in">+320 €</td><td>1&nbsp;110 €</td></tr><tr><td>dia 12</td><td>Fornecedor</td><td>−610 €</td><td>500 €</td></tr><tr><td>dia 15</td><td>Eletricidade</td><td>−145 €</td><td>355 €</td></tr><tr class="min"><td>dia 20</td><td>Contabilista</td><td>−90 €</td><td>265 €</td></tr><tr><td>dia 22</td><td>Cliente Rocha</td><td class="in">+780 €</td><td>1&nbsp;045 €</td></tr></tbody></table><p class="note">Exemplo com contas inventadas. O ponto mais baixo é 265 €, no dia 20.</p></div>
+  <div class="vis rv"><svg class="g" id="luz" role="img" aria-label="Saldo do mês: 1240 euros hoje, dia 3, desce até 265 euros a 20 e sobe para 1045 euros a 22" data-hoje="3" data-saldos='{"1":1240,"5":790,"8":1110,"12":500,"15":355,"20":265,"22":1045}'></svg><table><thead><tr><th>Data</th><th>A pagar e a receber</th><th>Valor</th><th>Fica com</th></tr></thead><tbody><tr><td>dia 5</td><td>Renda do espaço</td><td>−450 €</td><td>790 €</td></tr><tr><td>dia 8</td><td>Cliente Almeida</td><td class="in">+320 €</td><td>1&nbsp;110 €</td></tr><tr><td>dia 12</td><td>Fornecedor</td><td>−610 €</td><td>500 €</td></tr><tr><td>dia 15</td><td>Eletricidade</td><td>−145 €</td><td>355 €</td></tr><tr class="min"><td>dia 20</td><td>Contabilista</td><td>−90 €</td><td>265 €</td></tr><tr><td>dia 22</td><td>Cliente Rocha</td><td class="in">+780 €</td><td>1&nbsp;045 €</td></tr></tbody></table><p class="note">Exemplo com contas inventadas. O ponto mais baixo é 265 €, no dia 20.</p></div>
  </div>
 </section>
 
@@ -103,6 +102,7 @@
  </div>
 </footer>
 
+<script defer src="/pt/linha-de-luz.js?v=1"></script>
 <script src="/pt/nexora-theme.js?v=2"></script>
 <script src="/pt/secret-logo.js?v=1"></script>
 <script type="module" src="/pt/futuro/future-inner.js?v=1"></script>
