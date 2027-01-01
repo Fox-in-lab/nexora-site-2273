@@ -16,6 +16,7 @@
 - [LEVEL UP Sports](https://levelup-sportsfamily.online/): app da Nexora para desporto jovem (6 a 18 anos) que liga clube, treinador, fisioterapeuta, atleta e família; base grátis
 - [LEVEL UP Family](https://levelup-family.online/): app da Nexora que transforma as tarefas de casa em missões com XP aprovadas pelos pais; 14 dias grátis
 - [Dealward](https://www.nexora-labs.tech/pt/dealward/): grava a reunião com autorização, resume-a e prepara a proposta com os produtos e preços do negócio; em ensaio
+- [Brandward](https://www.nexora-labs.tech/pt/brandward/): propostas de marketing (anúncios, mensagens e e-mails) feitas a partir do site do negócio, para o dono aprovar; em ensaio
 - [Guia: registo de alojamento local](https://www.nexora-labs.tech/pt/guias/registo-alojamento-local/)
 - [Guia: gestão de alojamento local, o que dá para automatizar](https://www.nexora-labs.tech/pt/guias/gestao-alojamento-local/)
 
