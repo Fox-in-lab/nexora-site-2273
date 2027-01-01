@@ -1,5 +1,5 @@
 // Emails das subscrições: aviso interno para mail@nexora-labs.tech e confirmação ao cliente, assinada pela Nora (identificada como IA).
-// Envio pela API da Resend (segredo RESEND_API_KEY na Cloudflare; RESEND_FROM opcional, p. ex. "Nora · Nexora <nora@nexora-labs.tech>").
+// Envio pela API da Resend (segredo RESEND_NEXORA_KEY na Cloudflare; RESEND_FROM opcional, p. ex. "Nora · Nexora <nora@nexora-labs.tech>").
 // Sem chave não se envia nada: o pedido fica no backoffice como sempre.
 type Env = Record<string, any>;
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -9,8 +9,8 @@ const data = (iso?: string | null) => (iso ? new Date(iso).toLocaleDateString("p
 export type Linha = { ref: string; token: string; produto: string; modo: string; centimos: number; nome: string; email: string; telefone?: string | null; negocio?: string | null; notas?: string | null; estado: string; proxima?: string | null; ambiente?: string | null };
 
 async function enviar(env: Env, o: { to: string; subject: string; text: string; html: string; replyTo?: string }) {
-  const key = env.RESEND_API_KEY;
-  if (!key) { console.log("[email] sem RESEND_API_KEY:", o.subject); return false; }
+  const key = env.RESEND_NEXORA_KEY || env.RESEND_API_KEY;
+  if (!key) { console.log("[email] sem chave Resend:", o.subject); return false; }
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST", headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
     body: JSON.stringify({ from: env.RESEND_FROM || "Nora · Nexora <nora@nexora-labs.tech>", to: [o.to], subject: o.subject, text: o.text, html: o.html, reply_to: o.replyTo || "mail@nexora-labs.tech" }),
