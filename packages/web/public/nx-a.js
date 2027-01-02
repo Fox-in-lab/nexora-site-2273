@@ -1,8 +1,12 @@
-/* Nexora: contagem de visitas própria, sem cookies e sem guardar nada no aparelho do visitante. */
+/* Nexora: contagem de visitas própria, sem cookies e sem guardar nada no aparelho do visitante. Carrega também nx-sinais.js, que pede consentimento. */
 (function(){
   if (navigator.webdriver || /bot|crawl|spider|preview|lighthouse/i.test(navigator.userAgent)) return;
   var adm = /^\/(backoffice|admin|configurar-conta)/;
   try { if (adm.test(location.pathname)) { localStorage.setItem('nx_adm','1'); return; } if (localStorage.getItem('nx_adm')) return; } catch(e){}
+  // Píxel da Meta: só se carrega depois de a pessoa aceitar (ver nx-sinais.js e /pt/cookies/).
+  (function(){ var s = document.createElement('script'); s.src = '/nx-sinais.js?v=1';
+    var d = s.dataset; d.pixel = '1965113278236079'; d.hosts = 'www.nexora-labs.tech,nexora-labs.tech'; d.site = 'nexora'; d.politica = '/pt/cookies/'; d.cor = '#53dce9';
+    document.head.appendChild(s); })();
   var last = '', t0 = Date.now();
   function send(kind, extra){
     var q = new URLSearchParams(location.search), d = {
