@@ -16,6 +16,7 @@ const FUTURE = typeof location === 'undefined' || !/[?&]classico\b/.test(locatio
 import { NoraPortrait } from '../components/nora-portrait';
 import { NexoraMark } from '../components/nexora-mark';
 import { BrandEntrance, shouldShowEntrance } from '../components/brand-entrance';
+import { NoraDiary } from '../components/nora-diary';
 import { copy, contactEmail } from '../lib/content';
 
 export default function Home() {
@@ -66,6 +67,8 @@ export default function Home() {
           <span className="capability-number">{item.number}</span><div className="capability-name"><h3>{item.name}</h3><span>{item.tags}</span></div><p>{item.description}</p><ArrowUpRight className="capability-arrow" size={27} strokeWidth={1} />
         </article>)}</div>
       </section>
+
+      <NoraDiary />
 
       <section className="nora-section container" id="nora">
         {FUTURE ? <NoraParticles caption="Hello. I’m Nora, an AI. I observe humans." /> : <NoraPortrait />}
