@@ -612,5 +612,132 @@
    "es": "Productor de vino en Algeraz, Nelas, con contacto propio para visitas de enoturismo.",
    "fr": "Producteur de vin à Algeraz, Nelas, avec un contact dédié aux visites d'œnotourisme."
   }
+ },
+ {
+  "region": "aveiro",
+  "category": "gastronomia",
+  "slug": "dori-costa-nova",
+  "name": "Dóri",
+  "address": "Rua das Companhas, Costa Nova do Prado, Gafanha da Encarnação",
+  "phone": "+351 234 369 017",
+  "website": "",
+  "tags": [
+   "peixe",
+   "marisco",
+   "Costa Nova"
+  ],
+  "added": "2027-01-02",
+  "source": "https://guide.michelin.com/at/de/aveiro-region/gafanha-da-encarnacao_2419914/restaurant/dori",
+  "desc": {
+   "pt": "Restaurante de peixe e marisco na Costa Nova, num edifício envidraçado entre a Ria de Aveiro e o Atlântico.",
+   "en": "A fish and seafood restaurant in Costa Nova, in a glass building between the Ria de Aveiro and the Atlantic.",
+   "es": "Restaurante de pescado y marisco en Costa Nova, en un edificio acristalado entre la Ría de Aveiro y el Atlántico.",
+   "fr": "Restaurant de poisson et de fruits de mer à Costa Nova, dans un bâtiment vitré entre la Ria d'Aveiro et l'Atlantique."
+  }
+ },
+ {
+  "region": "serra-do-caramulo",
+  "category": "gastronomia",
+  "slug": "barba-azeda",
+  "name": "Barba Azeda",
+  "address": "Rua da Estação, Parada de Gonta, 3460-455 Tondela",
+  "phone": "+351 232 957 298",
+  "website": "",
+  "tags": [
+   "Ecopista do Dão",
+   "Tondela"
+  ],
+  "added": "2027-01-02",
+  "source": "https://www.ecopistadaoevouga.pt/informacoes-uteis/",
+  "desc": {
+   "pt": "Restaurante e bar em Parada de Gonta, no concelho de Tondela, indicado nas informações úteis da Ecopista do Dão.",
+   "en": "A restaurant and bar in Parada de Gonta, Tondela, listed in the visitor information for the Dão cycle path.",
+   "es": "Restaurante y bar en Parada de Gonta, Tondela, incluido en la información útil de la Ecopista del Dão.",
+   "fr": "Restaurant et bar à Parada de Gonta, Tondela, cité dans les informations pratiques de la voie verte du Dão."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "gastronomia",
+  "slug": "flora-viseu",
+  "name": "Flora",
+  "address": "Rua Grão Vasco, 21, 3500-138 Viseu",
+  "phone": "+351 232 104 683",
+  "website": "https://www.florarestaurante.pt",
+  "tags": [
+   "cozinha moderna",
+   "produtos regionais"
+  ],
+  "added": "2027-01-02",
+  "source": "https://guide.michelin.com/pt/pt_PT/viseu-region/viseu/restaurant/flora-1210835",
+  "desc": {
+   "pt": "Pequeno restaurante em Viseu com cozinha moderna feita com ingredientes da região e menus de degustação sazonais.",
+   "en": "A small restaurant in Viseu serving modern cooking with regional ingredients and seasonal tasting menus.",
+   "es": "Pequeño restaurante en Viseu con cocina moderna hecha con ingredientes de la región y menús de degustación de temporada.",
+   "fr": "Petit restaurant à Viseu proposant une cuisine moderne aux produits de la région et des menus dégustation de saison."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "servicos-locais",
+  "slug": "termas-de-alcafache",
+  "name": "Termas de Alcafache",
+  "address": "Rua do Balneário, Alcafache, Viseu",
+  "phone": "+351 232 479 797",
+  "website": "https://www.termasdealcafache.pt",
+  "tags": [
+   "termas",
+   "água sulfurosa"
+  ],
+  "added": "2027-01-02",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_TERMAS_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Termas de água sulfurosa em Alcafache, na região de Viseu, com balneário termal próprio.",
+   "en": "A sulphurous water thermal spa in Alcafache, in the Viseu area, with its own bathhouse.",
+   "es": "Termas de agua sulfurosa en Alcafache, en la zona de Viseu, con balneario propio.",
+   "fr": "Thermes à eau sulfureuse à Alcafache, dans la région de Viseu, avec leur propre établissement thermal."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "servicos-locais",
+  "slug": "termas-do-carvalhal",
+  "name": "Termas do Carvalhal",
+  "address": "Rua do Balneário, 125, 3600-398 Mamouros",
+  "phone": "+351 232 382 342",
+  "website": "https://www.termasdocarvalhal.com",
+  "tags": [
+   "termas",
+   "Castro Daire"
+  ],
+  "added": "2027-01-02",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_TERMAS_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Termas em Mamouros, no concelho de Castro Daire, incluídas no guia das termas de Viseu Dão Lafões.",
+   "en": "A thermal spa in Mamouros, Castro Daire, featured in the Viseu Dão Lafões guide to thermal spas.",
+   "es": "Termas en Mamouros, Castro Daire, incluidas en la guía de termas de Viseu Dão Lafões.",
+   "fr": "Thermes à Mamouros, Castro Daire, présentés dans le guide thermal de Viseu Dão Lafões."
+  }
+ },
+ {
+  "region": "viseu",
+  "category": "servicos-locais",
+  "slug": "termas-de-sao-pedro-do-sul",
+  "name": "Termas de São Pedro do Sul",
+  "address": "Praça Dr. António José de Almeida, 3660-692 Várzea",
+  "phone": "+351 232 720 300",
+  "website": "https://www.termas-spsul.com",
+  "tags": [
+   "termas",
+   "São Pedro do Sul"
+  ],
+  "added": "2027-01-02",
+  "source": "https://www.visitviseudaolafoes.pt/wp-content/uploads/2026/02/GUIA_TURISTICO_TERMAS_PORTUGUES.pdf",
+  "desc": {
+   "pt": "Estância termal em Várzea, no concelho de São Pedro do Sul, gerida pela Termalistur.",
+   "en": "A thermal spa resort in Várzea, São Pedro do Sul, run by Termalistur.",
+   "es": "Estación termal en Várzea, São Pedro do Sul, gestionada por Termalistur.",
+   "fr": "Station thermale à Várzea, São Pedro do Sul, gérée par Termalistur."
+  }
  }
 ]
