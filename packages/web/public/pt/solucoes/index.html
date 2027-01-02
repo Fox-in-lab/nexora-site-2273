@@ -239,6 +239,22 @@ main{padding-top:88px}
 </div></div>
 </div>
 
+<section id="nora-produtos">
+<div class="wrap np-grid">
+<div class="rv"><p class="eyebrow">Um minuto com a Nora</p><h2 style="margin-top:18px;max-width:560px">Tudo o que fazemos, <span class="it lima">num só vídeo.</span></h2>
+<p class="lead" style="max-width:520px">A Nora, a nossa assistente de inteligência artificial, passa por cada ferramenta da Nexora: do site e do WhatsApp às contas do negócio e de casa.</p>
+<p style="font-size:13px;letter-spacing:.12em;color:#8b8e94;margin-top:22px">VÍDEO E VOZ CRIADOS COM INTELIGÊNCIA ARTIFICIAL</p></div>
+<div class="np-film rv"><video id="npVid" muted playsinline preload="metadata" poster="/nora/nora-produtos.webp" width="720" height="1280" aria-label="Vídeo com legendas: a Nora apresenta as ferramentas da Nexora"><source src="/nora/nora-produtos.mp4" type="video/mp4"></video><button id="npSom" type="button">Ligar o som</button></div>
+</div>
+<style>.np-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.np-film{position:relative;max-width:380px;margin:0 auto;border:1px solid var(--ln,#25272A);border-radius:22px;overflow:hidden}.np-film video{display:block;width:100%;height:auto}#npSom{position:absolute;right:14px;bottom:14px;border:1px solid #53DCE9;color:#53DCE9;background:rgba(6,7,9,.7);border-radius:40px;padding:9px 16px;font:400 13px Poppins,system-ui,sans-serif;cursor:pointer}@media(max-width:820px){.np-grid{grid-template-columns:1fr;gap:32px}}</style>
+<script>(function(){var v=document.getElementById('npVid'),b=document.getElementById('npSom');if(!v)return;var calou=false;
+function rot(){b.textContent=v.muted?'Ligar o som':'Desligar o som'}
+function tocar(){if(!calou){v.muted=false;v.play().then(rot).catch(function(){v.muted=true;v.play().catch(function(){});rot()})}else{v.play().catch(function(){})}}
+new IntersectionObserver(function(e){e[0].isIntersecting?tocar():v.pause()},{threshold:.5}).observe(v);
+function gesto(){if(!calou&&v.muted){v.muted=false;rot()}}addEventListener('pointerdown',gesto,{once:true});addEventListener('keydown',gesto,{once:true});
+b.addEventListener('click',function(){v.muted=!v.muted;calou=v.muted;if(!v.muted&&v.paused)v.play();rot()});})();</script>
+</section>
+
 <section id="o-que-fazemos">
 <div class="wrap">
 <div class="rv"><p class="eyebrow">Três soluções</p><h2 style="margin-top:18px;max-width:820px">O que lhe custa <span class="it lima">mais?</span></h2></div>
